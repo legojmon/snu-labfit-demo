@@ -39,6 +39,10 @@
   function card(record) {
     const item = element("article", "lab-card");
     item.dataset.kind = record.kind;
+    const open = element("button", "lab-open");
+    open.type = "button";
+    open.setAttribute("aria-label", `${record.professor ? record.professor + " 교수 " : ""}${record.name} 자세히`);
+    open.addEventListener("click", () => window.LF?.student?.openLab(record));
     const visual = element("div", "lab-visual");
     if (record.photo) {
       visual.append(media(record.photo, record.professor ? `${record.professor} 교수` : "", "lab-portrait"));
@@ -55,6 +59,9 @@
     details.append(element("p", "lab-department", record.department || record.college),
       element("h2", "lab-name", lead));
     if (sub) details.append(element("p", "lab-group", sub));
+    const lab = window.LF?.labForRecord(record);
+    const count = lab ? window.LF.tasksByLab.get(lab)?.length : 0;
+    if (count) details.append(element("p", "lab-open-tasks", `동계 과제 ${count}건`));
     const footer = element("div", "lab-links");
     const url = record.website || record.source;
     if (url) {
@@ -72,7 +79,9 @@
     const download = packetLink(record);
     if (download) footer.append(download);
     details.append(footer);
-    item.append(visual, details);
+    open.append(visual);
+    item.append(open, details);
+    details.querySelector(".lab-name").addEventListener("click", () => open.click());
     return item;
   }
 
@@ -127,9 +136,11 @@
       function render() {
         const terms = search.value.replace(/교수(?:님)?(?=\s|$)/g, "").trim()
           .split(/\s+/).map(compact).filter(Boolean);
+        const onlyOpen = byId("directory-open").checked;
         const matches = withinCollege().filter(record => (!department.value || record.department === department.value) &&
+          (!onlyOpen || window.LF?.labForRecord(record)) &&
           terms.every(term => record.tokens.includes(term)));
-        const sorted = orderLabs(matches, !college.value && !department.value && !terms.length);
+        const sorted = orderLabs(matches, !college.value && !department.value && !terms.length && !onlyOpen);
         const pages = Math.ceil(sorted.length / pageSize);
         page = Math.max(0, Math.min(page, pages - 1));
         const label = kind === "lab" ? "연구실" : "연구기관";
@@ -170,6 +181,7 @@
         resetPage();
       });
       department.addEventListener("change", resetPage);
+      byId("directory-open").addEventListener("change", resetPage);
       pager.addEventListener("click", event => {
         const move = event.target.closest("[data-directory-page]")?.dataset.directoryPage;
         if (!move) return;

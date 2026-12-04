@@ -1,0 +1,1 @@
+{"papers":[{"title":"REST: Performance Improvement of a Black Box Model via RL-based Spatial Transformation","year":"2020","doi":"","url":"https://arxiv.org/abs/2002.06610","source":"https://arxiv.org/abs/2002.06610","venue":"","relationship":"official_lab","summary":"이미지 분류기를 다시 훈련하지 않고, 사진의 방향과 모양을 먼저 보정하는 모듈을 앞단에 추가했습니다. 실험에서는 학습 때 보지 못한 기하학적 변형에 대한 일반화가 개선됐습니다."}]}

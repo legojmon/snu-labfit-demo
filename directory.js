@@ -25,6 +25,17 @@
     return node;
   }
 
+  function packetLink(record) {
+    const { path, filename } = record.packet || {};
+    if (record.kind !== "lab" || typeof path !== "string" || typeof filename !== "string" ||
+        !/^catalog\/packets\/(?:[\w-]+\/)*[\w.-]+\.md$/i.test(path) || !filename.trim()) return null;
+    const link = element("a", "", "AI용 MD 다운로드");
+    link.href = "./" + path;
+    link.download = filename;
+    link.setAttribute("aria-label", `${record.name} AI용 MD 다운로드`);
+    return link;
+  }
+
   function card(record) {
     const item = element("article", "lab-card");
     item.dataset.kind = record.kind;
@@ -58,6 +69,8 @@
       link.setAttribute("aria-label", `${record.name} ${label}`);
       footer.append(link);
     }
+    const download = packetLink(record);
+    if (download) footer.append(download);
     details.append(footer);
     item.append(visual, details);
     return item;
@@ -93,6 +106,7 @@
   }
 
   window.LabDirectory = {
+    packetLink,
     init(records) {
       const grid = byId("directory-grid");
       const search = byId("directory-search");

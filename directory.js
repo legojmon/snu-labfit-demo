@@ -25,25 +25,28 @@
     return node;
   }
 
-  function packetLink(record) {
-    const { path, filename } = record.packet || {};
+  function packetLink(record, format = "md") {
+    const archive = format === "zip";
+    const { path, filename } = (archive ? record.packet?.archive : record.packet) || {};
+    const extension = archive ? /\.zip$/i : /\.md$/i;
     if (record.kind !== "lab" || typeof path !== "string" || typeof filename !== "string" ||
-        !/^catalog\/packets\/(?:[\w-]+\/)*[\w.-]+\.md$/i.test(path) || !filename.trim()) return null;
-    const link = element("a", "", "AI용 MD 다운로드");
+        !/^catalog\/packets\/(?:[\w-]+\/)*[\w.-]+$/i.test(path) || !extension.test(path) || !filename.trim()) return null;
+    const label = archive ? "전체 자료 ZIP 다운로드" : "AI용 MD 다운로드";
+    const link = element("a", "", label);
     link.href = "./" + path;
     link.download = filename;
-    link.setAttribute("aria-label", `${record.name} AI용 MD 다운로드`);
+    link.setAttribute("aria-label", `${record.name} ${label}`);
     return link;
   }
 
-  function card(record) {
+  function card(record, openKey) {
     const item = element("article", "lab-card");
     item.dataset.kind = record.kind;
     const open = element("button", "lab-open");
     open.type = "button";
     open.setAttribute("aria-label", `${record.professor ? record.professor + " 교수 " : ""}${record.name} 자세히`);
-    open.addEventListener("click", () => window.LF?.student?.openLab(record));
-    const visual = element("div", "lab-visual");
+    open.addEventListener("click", () => window.LF?.student?.openLab(typeof openKey === "string" ? openKey : record));
+    const visual = element("span", "lab-visual");
     if (record.photo) {
       visual.append(media(record.photo, record.professor ? `${record.professor} 교수` : "", "lab-portrait"));
     }
@@ -53,35 +56,17 @@
       visual.append(media(record.logo, `${record.name} 로고`, logoClass));
     }
     if (!record.photo && !record.logo) visual.classList.add("lab-visual-empty");
-    const details = element("div", "lab-meta");
+    const details = element("span", "lab-meta");
     const lead = record.professor || record.name;
     const sub = record.professor ? record.name : "";
-    details.append(element("p", "lab-department", record.department || record.college),
-      element("h2", "lab-name", lead));
-    if (sub) details.append(element("p", "lab-group", sub));
+    details.append(element("span", "lab-department", record.department || record.college),
+      element("span", "lab-name", lead));
+    if (sub) details.append(element("span", "lab-group", sub));
     const lab = window.LF?.labForRecord(record);
     const count = lab ? window.LF.tasksByLab.get(lab)?.length : 0;
-    if (count) details.append(element("p", "lab-open-tasks", `동계 과제 ${count}건`));
-    const footer = element("div", "lab-links");
-    const url = record.website || record.source;
-    if (url) {
-      const linkNames = { profile: "교수 프로필", directory: "학과 목록", "department-lab": "학과 연구실" };
-      const label = record.website
-        ? linkNames[record.websiteType] || "홈페이지"
-        : "출처";
-      const link = element("a", "", label);
-      link.href = url;
-      link.target = "_blank";
-      link.rel = "noopener noreferrer";
-      link.setAttribute("aria-label", `${record.name} ${label}`);
-      footer.append(link);
-    }
-    const download = packetLink(record);
-    if (download) footer.append(download);
-    details.append(footer);
-    open.append(visual);
-    item.append(open, details);
-    details.querySelector(".lab-name").addEventListener("click", () => open.click());
+    if (count) details.append(element("span", "lab-open-tasks", `동계 과제 ${count}건`));
+    open.append(visual, details);
+    item.append(open);
     return item;
   }
 
@@ -115,6 +100,7 @@
   }
 
   window.LabDirectory = {
+    card,
     packetLink,
     init(records) {
       const grid = byId("directory-grid");
@@ -125,6 +111,9 @@
       const pager = byId("directory-pages");
       let kind = "lab";
       let page = 0;
+      let profileKey = "";
+      let automaticDepartment = "";
+      let pendingDepartment = "";
       const catalog = records.map(record => ({
         ...record,
         tokens: compact([record.name, record.professor, record.department, record.college].join(" "))
@@ -160,8 +149,33 @@
       }
 
       function refreshColleges() {
-        setOptions(college, sortNames(withinKind().map(row => row.college)), "모든 대학");
+        setOptions(college, sortNames(withinKind().map(row => row.college)), "모든 소속");
         refreshDepartments();
+      }
+
+      function applyProfileDepartment() {
+        if (kind !== "lab" || !pendingDepartment) return;
+        const available = withinKind().filter(row => compact(row.department) === compact(pendingDepartment));
+        pendingDepartment = "";
+        if (!available.length) return;
+        if (college.value && !available.some(row => row.college === college.value)) college.value = "";
+        refreshDepartments();
+        const match = available.find(row => !college.value || row.college === college.value);
+        department.value = match.department;
+        automaticDepartment = department.value;
+      }
+
+      function followProfile() {
+        const person = window.LF?.profile?.();
+        const identity = person ? JSON.stringify([person.provider, person.id || person.uid || person.email || person.name, person.department]) : "";
+        if (identity === profileKey) return false;
+        profileKey = identity;
+        if (automaticDepartment && department.value === automaticDepartment) department.value = "";
+        automaticDepartment = "";
+        pendingDepartment = person?.department || "";
+        applyProfileDepartment();
+        resetPage();
+        return true;
       }
 
       function resetPage() {
@@ -173,14 +187,20 @@
         kind = button.dataset.directoryKind;
         tabs.forEach(tab => tab.setAttribute("aria-pressed", String(tab === button)));
         refreshColleges();
+        if (kind === "lab" && automaticDepartment) pendingDepartment = automaticDepartment;
+        applyProfileDepartment();
         resetPage();
       });
       search.addEventListener("input", resetPage);
       college.addEventListener("change", () => {
+        automaticDepartment = pendingDepartment = "";
         refreshDepartments();
         resetPage();
       });
-      department.addEventListener("change", resetPage);
+      department.addEventListener("change", () => {
+        automaticDepartment = pendingDepartment = "";
+        resetPage();
+      });
       byId("directory-open").addEventListener("change", resetPage);
       pager.addEventListener("click", event => {
         const move = event.target.closest("[data-directory-page]")?.dataset.directoryPage;
@@ -190,7 +210,8 @@
         byId("directory-count").scrollIntoView({ block: "start" });
       });
       refreshColleges();
-      render();
+      if (!followProfile()) render();
+      window.LF?.on?.("profile", followProfile);
     }
   };
 })();

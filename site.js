@@ -13,9 +13,15 @@
     const role = LF.state.role;
     if (role === "student") {
       const me = LF.profile();
+      const name = me?.name.replace(/\s*\(가상\)/, "") || "";
+      const departmentSuffix = me?.department ? `(${me.department})` : "";
+      const shortName = departmentSuffix && name.endsWith(departmentSuffix)
+        ? name.slice(0, -departmentSuffix.length).trim() || name : name;
+      const accountDetails = [me?.department, me?.year ? me.year + "학년" : "", me?.provider === "google" ? "SNU Google" : ""]
+        .filter(Boolean).join(" · ");
       node.innerHTML = me
-        ? `<a href="#me" class="account-name">${esc(me.name.replace(/\s*\(가상\)/, ""))}</a><span class="muted">${esc(me.department.replace("공학부", ""))} ${esc(me.year)}학년</span>`
-        : '<button type="button" class="login-button" data-action="login">SNU 로그인</button>';
+        ? `<a href="#me" class="account-name">${esc(shortName)}</a><span class="muted">${esc(accountDetails)}</span>`
+        : '<button type="button" class="login-button" data-action="login">로그인</button>';
     } else if (role === "lab") {
       const task = LF.tasksByLab.get(LF.state.selectedLab)?.[0];
       node.innerHTML = `<span class="account-name">${esc(task?.professor || "")} 교수 연구실</span><span class="muted">담당조교 ${LF.sampleLabel}</span>`;
@@ -52,7 +58,9 @@
     if (role !== LF.state.role) setRole(role, { navigate: false });
     for (const tab of tabs) {
       const active = tab.dataset.view === view;
-      byId(tab.dataset.view + "-view").hidden = !active;
+      const section = byId(tab.dataset.view + "-view");
+      section.hidden = !active;
+      section.classList.toggle("view-visible", active);
       if (active) tab.setAttribute("aria-current", "page"); else tab.removeAttribute("aria-current");
     }
     document.body.dataset.view = view;
@@ -68,9 +76,10 @@
     const target = event.target.closest("button, a");
     if (!target) return;
     const data = target.dataset;
-    if (data.action === "login") return LF.student.openLogin();
+    if (data.action === "login") return window.LabFitAuth.open();
+    if (data.action === "department") return window.LabFitAuth.openDepartment();
     if (data.action === "login-confirm") return LF.student.signIn();
-    if (data.action === "logout") return LF.student.signOut();
+    if (data.action === "logout") return window.LabFitAuth.signOut();
     if (data.openTask) return LF.student.openTask(data.openTask);
     if (data.ask) return LF.student.openAsk(data.ask, data.field);
     if (data.openLab) return LF.student.openLab(data.openLab);
@@ -92,8 +101,8 @@
     if (data.compareLab && !target.closest("#chat-view")) {
       const added = LF.toggleCompare(data.compareLab);
       target.setAttribute("aria-pressed", String(added));
-      target.textContent = added ? "비교에서 빼기" : "비교에 추가";
-      LF.toast(added ? "비교에 추가했습니다" : "비교에서 뺐습니다");
+      target.textContent = added ? "비교함에서 빼기" : "비교에 담기";
+      LF.toast(added ? "비교에 담았습니다" : "비교함에서 뺐습니다");
     }
   });
 

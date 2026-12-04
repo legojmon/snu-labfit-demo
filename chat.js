@@ -36,7 +36,7 @@
   function renderEmpty() {
     const signedIn = LF.state.signedIn;
     logNode.innerHTML = `<div class="chat-empty">
-      <ul class="suggestions">${suggestions().map(text => `<li><button type="button" data-suggest="${esc(text)}">${esc(text)}</button></li>`).join("")}</ul>
+      <ul class="suggestions">${suggestions().map(text => `<li><button type="button" data-suggest="${esc(text)}">${esc(text.length > 46 ? "이수 과목과 시간으로 찾기" : text)}</button></li>`).join("")}</ul>
       ${signedIn ? "" : '<button type="button" class="text-button" data-action="login">가상 학생으로 로그인</button>'}
     </div>`;
     byId("chat-reset").hidden = true;
@@ -46,6 +46,10 @@
     const bar = byId("chat-profile");
     const me = LF.profile();
     if (!me) { bar.innerHTML = ""; return; }
+    if (me.provider === "google") {
+      bar.innerHTML = '<span>SNU Google · 학사 정보 -</span>';
+      return;
+    }
     const applied = current || me;
     bar.innerHTML = LF.state.useProfile
       ? current && !current.fromProfile
@@ -116,14 +120,13 @@
       <button type="button" class="task-row" data-toggle-task aria-expanded="false">
         <span class="task-head"><span class="task-lab">${esc(task.professor)} · ${esc(task.lab)}</span>
         <span class="task-title">${esc(task.title)}</span></span>
-        ${LF.statusText(result.status)}
+        <span class="task-result">${window.LabFitUI.fitStrip(result)}${LF.statusText(result.status)}</span>
       </button>
       <div class="task-more" hidden>
         <div class="table-wrap"><table class="judge-table"><thead><tr><th scope="col">요건</th><th scope="col">제안표</th><th scope="col">내 조건</th><th scope="col">판정</th></tr></thead><tbody>${table}</tbody></table></div>
         <div class="row-actions">
           <button type="button" data-open-task="${task.id}">과제 카드</button>
-          <button type="button" data-compare-lab="${esc(task.lab)}" aria-pressed="${inCompare}">${inCompare ? "비교에서 빼기" : "비교에 추가"}</button>
-          <button type="button" data-ask="${task.id}">질문하기</button>
+          <button type="button" data-compare-lab="${esc(task.lab)}" aria-pressed="${inCompare}">${inCompare ? "비교함에서 빼기" : "비교에 담기"}</button>
         </div>
       </div>
     </li>`;
@@ -143,8 +146,9 @@
     attempt("과목 대조 빼기", "", { checkCourses: false });
     const near = LF.runLookup(conditions, { checkCourses: false, checkHours: false }).matches;
     const reasons = near.map(task => {
-      const failures = LF.evaluateTask(task, conditions).rows.filter(item => item.status === "fail");
-      return failures.length ? `<li><span class="task-title">${esc(task.title)}</span> <span class="muted">${esc(task.professor)}</span><br><span class="status-fail">${failures.map(item => esc(item.detail)).join(" · ")}</span></li>` : "";
+      const result = LF.evaluateTask(task, conditions);
+      const failures = result.rows.filter(item => item.status === "fail");
+      return failures.length ? `<li><div class="reason-head"><span class="task-title">${esc(task.title)}</span>${window.LabFitUI.fitStrip(result)}</div><span class="status-fail">${failures.map(item => esc(item.detail)).join(" · ")}</span></li>` : "";
     }).filter(Boolean).slice(0, 5);
     return `${reasons.length ? `<ul class="reason-list">${reasons.join("")}</ul>` : ""}
       ${tries.length ? `<div class="relax">${tries.map((item, index) => `<button type="button" data-relax="${index}">${esc(item.label)} → ${item.count}건</button>`).join("")}</div>` : ""}`;
@@ -192,7 +196,7 @@
     }
     const { matches, params, ms } = LF.runLookup(conditions);
     LF.log({
-      text, count: matches.length, ms: Math.round(ms * 10) / 10, params,
+      text, count: matches.length, ms: Math.round(ms * 10) / 10, params, sql: LF.sql,
       conditions: { lab: conditions.lab, courses: conditions.courses, pending: conditions.pending || [], hours: conditions.hours,
         days: conditions.days, requirement: conditions.requirement, topics: conditions.topics, fromProfile: Boolean(conditions.fromProfile) },
       failures: failureSummary(conditions),
@@ -408,8 +412,8 @@
     if (target.dataset.compareLab) {
       const added = LF.toggleCompare(target.dataset.compareLab);
       target.setAttribute("aria-pressed", String(added));
-      target.textContent = added ? "비교에서 빼기" : "비교에 추가";
-      LF.toast(added ? "비교에 추가했습니다" : "비교에서 뺐습니다");
+      target.textContent = added ? "비교함에서 빼기" : "비교에 담기";
+      LF.toast(added ? "비교에 담았습니다" : "비교함에서 뺐습니다");
     }
   });
 
@@ -420,6 +424,9 @@
   LF.on("profile", () => {
     renderProfileBar();
     if (!latest) renderEmpty();
+  });
+  LF.on("card", ({ rules } = {}) => {
+    if (rules && current && latest) latest.innerHTML = answerHtml(current);
   });
 
   LF.chat = {

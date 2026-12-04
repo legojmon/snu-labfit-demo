@@ -141,13 +141,13 @@
     view.innerHTML = `
       <div class="view-bar"><h1>조회 기록</h1><span class="muted small">이 브라우저에 저장 · SQLite ${esc(LF.sqliteVersion)}</span>${logs.length ? '<button type="button" class="text-button" data-clear-log>비우기</button>' : ""}</div>
       ${logs.length ? `<div class="table-wrap"><table class="log-table">
-        <thead><tr><th scope="col">시각</th><th scope="col">학생 문장</th><th scope="col">추출 조건</th><th scope="col">결과</th><th scope="col">SQL</th></tr></thead>
+        <thead><tr><th scope="col">시각</th><th scope="col">입력</th><th scope="col">적용 조건</th><th scope="col">결과</th><th scope="col">근거</th></tr></thead>
         <tbody>${logs.map((entry, index) => `<tr>
           <td class="nowrap">${esc(LF.timeLabel(entry.at))}</td>
           <td>${esc(entry.text)}</td>
           <td>${entry.intent ? `<span class="muted">${esc(entry.intent)}</span>` : esc(conditionText(entry.conditions))}</td>
           <td class="nowrap">${entry.count == null ? "—" : entry.count + "건"}${entry.ms != null ? `<div class="muted small">${entry.ms}ms</div>` : ""}</td>
-          <td>${entry.params ? `<button type="button" class="text-button" data-sql="${index}">보기</button>` : ""}</td>
+          <td>${entry.params ? `<button type="button" class="text-button" data-sql="${index}">조회 근거</button>` : "-"}</td>
         </tr>`).join("")}</tbody></table></div>`
         : '<p class="empty">학생 화면의 과제 찾기에서 조회하면 이곳에 쌓입니다.</p>'}
       ${evaluation ? `<section class="eval">
@@ -174,10 +174,37 @@
     }
     if (button.dataset.sql != null) {
       const entry = LF.state.logs[Number(button.dataset.sql)];
-      LF.openDialog("modal", `
-        <div class="modal-head"><div><p class="muted">${esc(entry.text)}</p><h2 id="modal-title">실행한 SQL</h2></div>
+      if (!entry?.params) return;
+      const statement = entry.sql || LF.sql;
+      const dialog = LF.openDialog("modal", `
+        <div class="modal-head"><h2 id="modal-title">조회 근거</h2>
           <button type="button" class="close" data-close aria-label="닫기">×</button></div>
-        <div class="modal-body"><pre class="code">${esc(LF.sql)}</pre><h3>바인딩 값</h3><pre class="code">${esc(JSON.stringify(entry.params, null, 2))}</pre></div>`);
+        <div class="modal-body sql-detail">
+          <dl class="query-explanation">
+            <div><dt>입력</dt><dd>${esc(entry.text)}</dd></div>
+            <div><dt>적용 조건</dt><dd>${esc(conditionText(entry.conditions))}</dd></div>
+            <div><dt>결과</dt><dd>${entry.count == null ? "-" : esc(entry.count) + "건"}${entry.ms != null ? " · " + esc(entry.ms) + "ms" : ""}</dd></div>
+          </dl>
+          <details><summary>${entry.sql ? "실행 SQL" : "현재 SQL 틀"}</summary>
+            <button type="button" class="text-button sql-copy" data-copy-sql>복사</button>
+            <pre class="code">${esc(statement.trim())}</pre>
+          </details>
+          <details><summary>기록된 바인딩 값</summary>
+            <pre class="code">${esc(JSON.stringify(entry.params, null, 2))}</pre>
+          </details>
+        </div>`);
+      dialog.querySelector("[data-copy-sql]").addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(statement.trim());
+          LF.toast("SQL을 복사했습니다");
+        } catch {
+          const range = document.createRange();
+          range.selectNodeContents(dialog.querySelector(".code"));
+          const selection = window.getSelection();
+          selection.removeAllRanges();
+          selection.addRange(range);
+        }
+      });
     }
   });
 

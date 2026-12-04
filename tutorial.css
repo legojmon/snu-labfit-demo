@@ -1,0 +1,49 @@
+.tutorial-overlay[hidden] { display: none; }
+.tutorial-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  pointer-events: none;
+  color: #152b43;
+}
+.tutorial-curtain, .tutorial-outline, .tutorial-tooltip { position: fixed; }
+.tutorial-curtain { background: rgb(0 0 0 / 76%); pointer-events: auto; }
+.tutorial-top { inset: 0 0 auto; height: var(--spot-top, 0px); }
+.tutorial-left { left: 0; top: var(--spot-top); width: var(--spot-left); height: calc(var(--spot-bottom) - var(--spot-top)); }
+.tutorial-right { left: var(--spot-right); right: 0; top: var(--spot-top); height: calc(var(--spot-bottom) - var(--spot-top)); }
+.tutorial-bottom { inset: var(--spot-bottom) 0 0; }
+.tutorial-overlay:not([data-spotlight="true"]) .tutorial-top { inset: 0; height: auto; }
+.tutorial-overlay:not([data-spotlight="true"]) :is(.tutorial-left, .tutorial-right, .tutorial-bottom, .tutorial-outline) { display: none; }
+.tutorial-outline {
+  left: var(--spot-left);
+  top: var(--spot-top);
+  width: calc(var(--spot-right) - var(--spot-left));
+  height: calc(var(--spot-bottom) - var(--spot-top));
+  border: 2px solid #8dd5ff;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+.tutorial-tooltip {
+  top: 12px;
+  left: 12px;
+  width: min(355px, calc(100vw - 24px));
+  padding: 14px 16px 16px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  box-sizing: border-box;
+  background: #fff;
+  border: 1px solid #83bee0;
+  border-radius: 6px;
+  pointer-events: auto;
+  animation: tutorial-appear .14s ease-out;
+}
+.tutorial-topline, .tutorial-buttons { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.tutorial-progress { color: #24557a; font-size: 13px; font-variant-numeric: tabular-nums; }
+.tutorial-tooltip h2 { margin: 8px 0 4px; color: #152b43; font-size: 18px; outline: none; }
+.tutorial-tooltip p { margin: 0; font-size: 14px; line-height: 1.55; }
+.tutorial-buttons { margin-top: 14px; justify-content: flex-end; }
+.tutorial-tooltip button { min-height: 34px; padding: 4px 10px; font-weight: 650; }
+.tutorial-topline button { border-color: transparent; min-height: 30px; }
+.tutorial-tooltip [data-tutorial="next"] { background: #173a59; border-color: #173a59; color: #fff; }
+@keyframes tutorial-appear { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .tutorial-tooltip { animation: none; } }

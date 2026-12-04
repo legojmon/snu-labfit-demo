@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const { tasks, labs, demo, directory = [], evaluation = null } = JSON.parse(document.getElementById("labfit-data").textContent);
+  const { tasks, labs, demo, directory = [], evaluation = null, googleClientId = "" } = JSON.parse(document.getElementById("labfit-data").textContent);
   const byId = id => document.getElementById(id);
   const courseKey = text => String(text ?? "").normalize("NFKC").toLowerCase().replace(/[\s·ㆍ]/g, "");
   const nameKey = text => String(text ?? "").normalize("NFKC").toLowerCase().replace(/[\s·ㆍ().,\-]/g, "");
@@ -33,6 +33,7 @@
   for (const [alias, canonical] of Object.entries(aliases)) {
     courseNames.set(courseKey(alias), courseNames.get(courseKey(canonical)) || canonical);
   }
+  const originalCourseNames = new Map(courseNames);
   const normalizeCourse = text => courseNames.get(courseKey(text)) || String(text).trim();
   const normalizeCourses = values => [...new Map(values.map(normalizeCourse).filter(Boolean)
     .map(course => [courseKey(course), course])).values()];
@@ -45,6 +46,7 @@
     tasksByLab.get(task.lab).push(task);
   }
   const taskById = new Map(tasks.map(task => [task.id, task]));
+  const originalTasks = new Map(tasks.map(task => [task.id, { ...task }]));
   const professorKey = name => nameKey(name);
   const labByProfessor = new Map(researchLabs.map(task => [professorKey(task.professor), task.lab]));
   const directoryByLab = new Map();
@@ -142,15 +144,18 @@
   const storageKey = "labfit.v2";
   const listeners = new Map();
   const state = {
-    role: "student", signedIn: false, useProfile: true, memo: null, hours: null, days: null,
-    saved: [], compare: [], questions: [], reviews: {}, logs: [], selectedLab: "차세대 박막소자 및 회로 연구실",
+    role: "student", signedIn: false, identity: null, useProfile: true, memo: null, hours: null, days: null,
+    saved: [], compare: [], questions: [], reviews: {}, rules: {}, logs: [], selectedLab: "차세대 박막소자 및 회로 연구실",
   };
   try {
     const saved = JSON.parse(localStorage.getItem(storageKey) || "null");
     if (saved && typeof saved === "object") Object.assign(state, saved);
   } catch { /* 저장소를 쓸 수 없으면 기본값 */ }
   function persist() {
-    try { localStorage.setItem(storageKey, JSON.stringify(state)); } catch { /* 무시 */ }
+    const snapshot = state.identity?.provider === "google"
+      ? { ...state, signedIn: false, identity: null, memo: null, hours: null, days: null }
+      : state;
+    try { localStorage.setItem(storageKey, JSON.stringify(snapshot)); } catch { /* 무시 */ }
   }
   function on(name, fn) {
     if (!listeners.has(name)) listeners.set(name, []);
@@ -165,13 +170,190 @@
   /* ---------- 학생 학사 정보 (가상) ---------- */
   const student = demo.학생_이수과목_예시 || {};
   const transcript = (student.성적표 || []).map(row => ({ ...row, course: normalizeCourse(row.과목) }));
+  const departmentKey = value => nameKey(String(value ?? "").replace(/^서울(?:대학교|대)\s+/, ""));
+  const knownDepartments = new Map([student.학과, ...labs.map(lab => lab.department), ...directory.map(item => item.department)]
+    .filter(Boolean).map(department => [departmentKey(department), department]));
+  const departmentOptions = [...knownDepartments.values()].sort((a, b) => a.localeCompare(b, "ko"));
+  const canonicalDepartment = department => knownDepartments.get(departmentKey(department)) || "";
+  const demoName = student.학생 || "학생 A (가상)";
+  const demoDepartment = canonicalDepartment(student.학과);
+
+  function inferDepartment(displayName) {
+    const name = String(displayName ?? "").normalize("NFKC").trim();
+    const bracketed = [...name.matchAll(/[\[(]([^()[\]]+)[\])]/g)].map(match => match[1]).reverse();
+    const suffixes = [...name.matchAll(/[\s:/,|]+/g)].map(match => name.slice(match.index + match[0].length));
+    return [...bracketed, ...suffixes].map(canonicalDepartment).find(Boolean) || "";
+  }
+
+  function setIdentity(provider, { name = "", department = "" } = {}) {
+    if (provider !== "demo" && provider !== "google") return;
+    const displayName = String(name).normalize("NFKC").replace(/\s+/g, " ").trim().slice(0, 80);
+    const resolvedDepartment = canonicalDepartment(department) || inferDepartment(displayName);
+    Object.assign(state, {
+      identity: {
+        provider,
+        name: displayName || (provider === "demo" ? demoName : "서울대 Google 계정"),
+        department: resolvedDepartment || (provider === "demo" ? demoDepartment : ""),
+      },
+      signedIn: true, useProfile: provider === "demo", memo: null, hours: null, days: null,
+    });
+    emit("profile");
+  }
+
+  function setDefaultDepartment(value) {
+    if (!state.signedIn) return false;
+    const department = canonicalDepartment(value);
+    if (value && !department) return false;
+    state.identity = { provider: state.identity?.provider || "demo", name: state.identity?.name || demoName, department };
+    emit("profile");
+    return true;
+  }
+
+  function clearIdentity() {
+    Object.assign(state, { signedIn: false, identity: null, useProfile: false, memo: null, hours: null, days: null });
+    emit("profile");
+  }
+
+  if (state.identity?.provider === "google") {
+    Object.assign(state, { signedIn: false, identity: null, useProfile: false, memo: null, hours: null, days: null });
+  }
   const gradePoints = { "A+": 4.3, A0: 4.0, "A-": 3.7, "B+": 3.3, B0: 3.0, "B-": 2.7, "C+": 2.3, C0: 2.0, "C-": 1.7, "D+": 1.3, D0: 1.0, "D-": 0.7, F: 0 };
+  const ruleGrades = Object.keys(gradePoints).filter(grade => grade !== "F");
+  const ruleTypes = { all: "과목", choice: "개수", none: "없음", unknown: "미기재", recommendation: "과목" };
+  const ruleSource = "연구실 입력 · 이 브라우저 시연";
+
+  function originalGrade(task) {
+    const match = (task.requirementText + " " + task.extraReview).match(/([ABC][+0-]?)\s*이상/);
+    return match?.[1] || "";
+  }
+
+  function sourceRule(task) {
+    const type = task.recommendationOnly ? "recommendation" : task.requirementType === "없음" ? "none" :
+      task.requirementType === "미기재" ? "unknown" : task.minCourses ? "choice" : "all";
+    const grade = originalGrade(task);
+    return {
+      type,
+      required: type === "all" ? task.courses : type === "choice" ? task.requiredCourses : [],
+      options: type === "choice" ? task.courses.filter(course => !task.requiredCourses.includes(course)) : [],
+      count: task.minCourses,
+      grade: grade.length === 1 ? grade + "0" : grade,
+      hours: minimumHours,
+    };
+  }
+
+  function taskRule(taskId) {
+    const original = originalTasks.get(taskId);
+    const saved = state.rules[taskId];
+    const rule = saved || sourceRule(original);
+    return { ...rule, required: [...rule.required], options: [...rule.options],
+      originalType: sourceRule(original).type, edited: Boolean(saved) };
+  }
+
+  function validateTaskRule(raw, original) {
+    const { type, hours } = raw;
+    if (!Object.hasOwn(ruleTypes, type) || (type === "recommendation" && !original.recommendationOnly)) {
+      throw new Error("선이수 요건 유형을 골라 주세요.");
+    }
+    if (!Number.isFinite(hours) || hours < minimumHours || hours > 168 || !Number.isInteger(hours * 10)) {
+      throw new Error("주당 최소 시간은 10~168시간 사이에서 소수 첫째 자리까지 입력해 주세요.");
+    }
+    const normalize = values => {
+      if (!Array.isArray(values) || values.length > 30 || values.some(value => typeof value !== "string" || value.length > 80)) {
+        throw new Error("과목은 항목마다 80자, 목록마다 30개까지 입력할 수 있습니다.");
+      }
+      return normalizeCourses(values);
+    };
+    const required = type === "all" || type === "choice" ? normalize(raw.required) : [];
+    const options = type === "choice" ? normalize(raw.options) : [];
+    const count = type === "choice" ? raw.count : 0;
+    if (type === "all" && !required.length) throw new Error("필수 과목을 한 과목 이상 입력해 주세요.");
+    if (type === "choice" && (!Number.isInteger(count) || count < 1 || count > options.length)) {
+      throw new Error("최소 선택 수는 1 이상이고 선택 과목 수 이하여야 합니다.");
+    }
+    const mandatory = new Set(required.map(courseKey));
+    if (options.some(course => mandatory.has(courseKey(course)))) {
+      throw new Error("필수와 선택에 같은 과목을 넣을 수 없습니다.");
+    }
+    const grade = type === "all" || type === "choice" ? raw.grade : "";
+    if (grade !== "" && !ruleGrades.includes(grade)) throw new Error("성적 기준을 확인해 주세요.");
+    return { type, required, options, count, grade, hours };
+  }
+
+  function effectiveTask(original, rule) {
+    const baseline = { ...original, minimumHours, equivalentCourse: original.id === 30, ruleGrade: "", editedRules: false };
+    if (!rule) return baseline;
+    const weekly = { ...baseline, minimumHours: rule.hours, editedRules: true };
+    const source = { ...sourceRule(original), hours: rule.hours };
+    if (JSON.stringify(rule) === JSON.stringify(source)) return weekly;
+    const text = [];
+    if (rule.required.length) text.push("필수 과목 " + rule.required.join(", "));
+    if (rule.options.length) text.push(`${rule.options.join(", ")} 중 ${rule.count}과목 이상`);
+    if (rule.grade) text.push(`관련 이수 과목 중 하나 ${rule.grade} 이상`);
+    return {
+      ...weekly,
+      requirementType: ruleTypes[rule.type],
+      requirementText: text.join(" · ") || (rule.type === "none" ? "없음" : ""),
+      courses: [...rule.required, ...rule.options],
+      minCourses: rule.count,
+      requiredCourses: rule.required,
+      recommendationOnly: rule.type === "recommendation",
+      extraReview: "",
+      equivalentCourse: false,
+      ruleGrade: rule.grade,
+    };
+  }
+
+  function updateCourseNames() {
+    courseNames.clear();
+    for (const [key, course] of originalCourseNames) courseNames.set(key, course);
+    for (const task of tasks) {
+      for (const course of task.courses) {
+        const key = courseKey(course);
+        if (!courseNames.has(key)) courseNames.set(key, course);
+      }
+    }
+  }
+
+  const savedRules = state.rules;
+  state.rules = {};
+  for (const task of tasks) {
+    if (!savedRules?.[task.id]) continue;
+    const original = originalTasks.get(task.id);
+    try {
+      const rule = validateTaskRule(savedRules[task.id], original);
+      Object.assign(task, effectiveTask(original, rule));
+      state.rules[task.id] = rule;
+    } catch { /* 현재 편집 형식과 맞지 않으면 공고 기준으로 표시한다. */ }
+  }
+  updateCourseNames();
+
+  function setTaskRule(taskId, value) {
+    const task = taskById.get(taskId);
+    if (state.role !== "lab" || !task || task.lab !== state.selectedLab) {
+      throw new Error("선택한 연구실의 과제만 편집할 수 있습니다.");
+    }
+    const original = originalTasks.get(taskId);
+    const rule = value === null ? null : validateTaskRule(value, original);
+    const next = effectiveTask(original, rule);
+    if (database) replaceTaskRuleRows(next);
+    Object.assign(task, next);
+    if (rule) state.rules[taskId] = rule;
+    else delete state.rules[taskId];
+    updateCourseNames();
+    emit("card", { taskId, rules: true });
+  }
+
   function profile() {
     if (!state.signedIn) return null;
+    const { provider, name, department } = state.identity || { provider: "demo", name: demoName, department: demoDepartment };
+    if (provider === "google") return {
+      provider, name, department, year: null, transcript: [], courses: [], pending: [], grades: new Map(),
+      credits: null, memo: state.memo ?? "", hours: state.hours, days: state.days ?? [],
+    };
     const completed = transcript.filter(row => row.성적 && row.성적 !== "F");
     const pending = transcript.filter(row => !row.성적);
     return {
-      name: student.학생 || "학생 A (가상)", department: student.학과, year: student.학년,
+      provider: "demo", name, department, year: student.학년,
       transcript, courses: normalizeCourses(completed.map(row => row.course)),
       pending: normalizeCourses(pending.map(row => row.course)),
       grades: new Map(completed.map(row => [courseKey(row.course), row.성적])),
@@ -184,6 +366,7 @@
   function profileConditions() {
     const me = profile();
     if (!me || !state.useProfile) return null;
+    if (me.provider === "google" && me.hours == null && !me.days.length) return null;
     return { courses: me.courses, pending: me.pending, grades: me.grades, hours: me.hours, days: me.days };
   }
   function interestTopics() {
@@ -222,15 +405,16 @@
     if (task.requirementType === "없음") {
       row("선이수", "없음", listed, "pass", "");
     } else if (task.requirementType === "미기재") {
-      row("선이수", "제안표 미기재", listed, "unknown", "연구실에 확인");
+      row("선이수", "-", listed, "unknown", "");
     } else if (task.recommendationOnly) {
       row("지원 권장", task.requirementText, "필수 요건 없음", "pass", "");
     } else {
       const required = task.minCourses ? task.requiredCourses : task.courses;
       for (const course of required) {
-        let status = has(course) ? "pass" : taking(course) ? "unknown" : noCourses || (task.id === 30 && courses.length) ? "unknown" : "fail";
-        const detail = status === "pass" ? "" : taking(course) ? "수강 중 · 인정 여부 연구실에 확인" : noCourses ? "이수 과목 입력 필요" :
-          status === "unknown" ? "동등 과목은 연구실에 확인" : course + " 남음";
+        const equivalent = task.equivalentCourse ?? task.id === 30;
+        const status = has(course) ? "pass" : taking(course) ? "unknown" : noCourses || (equivalent && courses.length) ? "unknown" : "fail";
+        const detail = status === "pass" || taking(course) ? "" : noCourses ? "이수 과목 입력 필요" :
+          status === "unknown" ? "동등 과목 여부 미확인" : course + " 남음";
         const grade = has(course) && gradeOf(course);
         row("선이수", course, has(course) ? "이수" + (grade ? " · " + grade : "") : taking(course) ? "수강 중" : listed, status, detail);
       }
@@ -242,25 +426,30 @@
         row("선이수 선택", options.join(" · ") + " 중 " + task.minCourses + "과목",
           matching.length ? matching.join(", ") : "일치 과목 없음",
           needed <= 0 ? "pass" : noCourses || takingOption ? "unknown" : "fail",
-          noCourses ? "이수 과목 입력 필요" : needed > 0 ? (takingOption ? "수강 중 과목 인정 여부 확인" : needed + "과목 더 필요") : "");
+          noCourses ? "이수 과목 입력 필요" : needed > 0 ? (takingOption ? "수강 중 과목 인정 여부 미확인" : needed + "과목 더 필요") : "");
       }
-      const gradeRule = (task.requirementText + " " + task.extraReview).match(/([ABC][+0-]?)\s*이상/);
+      const gradeRule = task.ruleGrade || originalGrade(task);
       if (gradeRule) {
-        const floor = gradePoints[gradeRule[1].length === 1 ? gradeRule[1] + "0" : gradeRule[1]];
-        const best = task.courses.filter(has).map(course => [course, gradeOf(course)]).filter(([, grade]) => grade)
+        const floor = gradePoints[gradeRule.length === 1 ? gradeRule + "0" : gradeRule];
+        const eligible = task.courses.filter(has).map(course => [course, gradeOf(course)]);
+        const best = eligible.filter(([, grade]) => Object.hasOwn(gradePoints, grade))
           .sort((a, b) => gradePoints[b[1]] - gradePoints[a[1]])[0];
-        if (best) row("성적 요건", gradeRule[1] + " 이상", best[0] + " " + best[1],
-          gradePoints[best[1]] >= floor ? "pass" : "fail", gradePoints[best[1]] >= floor ? "학사 정보 성적 기준" : "성적 기준 미달");
-        else row("성적 요건", gradeRule[1] + " 이상", "성적 정보 없음", "unknown", "로그인하면 성적으로 확인");
+        const passing = best && gradePoints[best[1]] >= floor;
+        const incomplete = task.ruleGrade && (eligible.some(([, grade]) => !Object.hasOwn(gradePoints, grade)) ||
+          task.courses.some(course => !has(course) && taking(course)));
+        if (best && (passing || !incomplete)) row("성적 요건", gradeRule + " 이상", best[0] + " " + best[1],
+          passing ? "pass" : "fail", passing ? "학사 정보 성적 기준" : "성적 기준 미달");
+        else row("성적 요건", gradeRule + " 이상", "성적 정보 없음", "unknown", "관련 과목 성적 확인 필요");
       } else if (task.extraReview && task.id !== 30) {
-        row("추가 요건", task.extraReview, "미확인", "unknown", "연구실에 확인");
+        row("추가 요건", task.extraReview, "-", "unknown", "");
       }
     }
-    const timeStatus = hours == null ? "unknown" : hours < minimumHours ? "fail" : "pass";
-    const shortfall = timeStatus === "fail" ? (minimumHours - hours).toLocaleString("ko-KR", { maximumFractionDigits: 1 }) : "";
-    row("주당 시간", "주 10시간 이상", hours == null ? "입력 없음" : "주 " + hours + "시간",
+    const requiredHours = task.minimumHours ?? minimumHours;
+    const timeStatus = hours == null ? "unknown" : hours < requiredHours ? "fail" : "pass";
+    const shortfall = timeStatus === "fail" ? (requiredHours - hours).toLocaleString("ko-KR", { maximumFractionDigits: 1 }) : "";
+    row("주당 시간", `주 ${requiredHours}시간 이상`, hours == null ? "입력 없음" : "주 " + hours + "시간",
       timeStatus, shortfall ? shortfall + "시간 부족" : hours == null ? "가능 시간 입력 필요" : "");
-    if (days.length) row("대면 요일", "제안표 미기재", days.join("·") + "요일", "unknown", "연구실에 확인");
+    if (days.length) row("대면 요일", "-", days.join("·") + "요일", "unknown", "");
     const relevant = rows.filter(item => item.label !== "대면 요일");
     const status = relevant.some(item => item.status === "fail") ? "fail" :
       relevant.some(item => item.status === "unknown") ? "unknown" : "pass";
@@ -272,16 +461,23 @@
   const sql = `WITH 이수_입력 AS (
   SELECT value AS 과목 FROM json_each(:courses)
 ),
+성적_입력 AS (
+  SELECT key AS 과목, value AS 점수 FROM json_each(:grades)
+),
 후보 AS (
   SELECT 과제.id, 과제.과제명, 연구실.이름 AS 연구실명,
-         과제.요건_유형, 사업_회차.최소시간,
+         과제.요건_유형, MAX(사업_회차.최소시간, 과제.최소시간) AS 최소시간, 과제.최소_성적,
          (SELECT COUNT(*) FROM 과제_요건 q
           WHERE q.과제_id = 과제.id AND q.필수 = 1
             AND q.과목 NOT IN (SELECT 과목 FROM 이수_입력)) AS 미충족_필수,
          (SELECT COUNT(*) FROM 과제_요건 q
           WHERE q.과제_id = 과제.id AND q.필수 = 0
             AND q.과목 IN (SELECT 과목 FROM 이수_입력)) AS 이수_선택,
-         과제.최소_선택, 과제.동등_과목
+         과제.최소_선택, 과제.동등_과목,
+         (SELECT MAX(g.점수) FROM 과제_요건 q JOIN 성적_입력 g ON q.과목 = g.과목
+          WHERE q.과제_id = 과제.id) AS 최고_성적,
+         EXISTS (SELECT 1 FROM 과제_요건 q JOIN 성적_입력 g ON q.과목 = g.과목
+                 WHERE q.과제_id = 과제.id AND g.점수 IS NULL) AS 성적_미확인
   FROM 과제
   JOIN 연구실 ON 연구실.id = 과제.연구실_id
   JOIN 사업_회차 ON 사업_회차.id = 과제.회차_id
@@ -299,12 +495,38 @@ SELECT id FROM 후보
 WHERE (:checkHours = 0 OR :hours IS NULL OR :hours >= 최소시간)
   AND (:checkCourses = 0 OR (
         (미충족_필수 = 0 OR (동등_과목 = 1 AND json_array_length(:courses) > 0))
-        AND 이수_선택 >= 최소_선택))
+        AND 이수_선택 >= 최소_선택
+        AND (최소_성적 IS NULL OR 최고_성적 IS NULL OR 성적_미확인 = 1 OR 최고_성적 >= 최소_성적)))
 ORDER BY id;`;
 
   function addRows(statementSql, rows) {
     const statement = database.prepare(statementSql);
     try { for (const row of rows) statement.run(row); } finally { statement.free(); }
+  }
+
+  function taskRuleValues(task) {
+    return [task.requirementText, task.requirementType, task.minCourses, +(task.equivalentCourse ?? task.id === 30),
+      +task.recommendationOnly, task.minimumHours ?? minimumHours, gradePoints[task.ruleGrade] ?? null];
+  }
+
+  function taskCourseRows(task) {
+    if (task.recommendationOnly) return [];
+    return task.courses.map(course =>
+      [task.id, courseKey(course), +(!task.minCourses || task.requiredCourses.includes(course))]);
+  }
+
+  function replaceTaskRuleRows(task) {
+    database.run("BEGIN");
+    try {
+      database.run(`UPDATE 과제 SET 요건_원문 = ?, 요건_유형 = ?, 최소_선택 = ?, 동등_과목 = ?,
+        권장_전용 = ?, 최소시간 = ?, 최소_성적 = ? WHERE id = ?`, [...taskRuleValues(task), task.id]);
+      database.run("DELETE FROM 과제_요건 WHERE 과제_id = ?", [task.id]);
+      addRows("INSERT INTO 과제_요건 VALUES (?, ?, ?)", taskCourseRows(task));
+      database.run("COMMIT");
+    } catch (error) {
+      database.run("ROLLBACK");
+      throw error;
+    }
   }
 
   async function initializeDatabase() {
@@ -315,7 +537,7 @@ ORDER BY id;`;
       CREATE TABLE 연구실(id INTEGER PRIMARY KEY, 이름 TEXT NOT NULL, 교수 TEXT NOT NULL);
       CREATE TABLE 과제(id INTEGER PRIMARY KEY, 연구실_id INTEGER REFERENCES 연구실(id),
         회차_id INTEGER REFERENCES 사업_회차(id), 과제명 TEXT NOT NULL, 요건_원문 TEXT, 요건_유형 TEXT,
-        최소_선택 INTEGER, 동등_과목 INTEGER, 권장_전용 INTEGER, 검색어 TEXT);
+        최소_선택 INTEGER, 동등_과목 INTEGER, 권장_전용 INTEGER, 최소시간 REAL NOT NULL, 최소_성적 REAL, 검색어 TEXT);
       CREATE TABLE 과제_요건(과제_id INTEGER REFERENCES 과제(id), 과목 TEXT NOT NULL,
         필수 INTEGER NOT NULL, PRIMARY KEY (과제_id, 과목));
       CREATE TABLE 학부_공지(회차_id INTEGER PRIMARY KEY REFERENCES 사업_회차(id), 학부 TEXT, 원문_URL TEXT);`);
@@ -323,12 +545,9 @@ ORDER BY id;`;
     database.run("INSERT INTO 학부_공지 VALUES (1, ?, ?)", ["전기정보공학부", links.proposal]);
     const ids = new Map(researchLabs.map((task, index) => [task.lab, index + 1]));
     addRows("INSERT INTO 연구실 VALUES (?, ?, ?)", researchLabs.map(task => [ids.get(task.lab), task.lab, task.professor]));
-    addRows("INSERT INTO 과제 VALUES (?, ?, 1, ?, ?, ?, ?, ?, ?, ?)", tasks.map(task =>
-      [task.id, ids.get(task.lab), task.title, task.requirementText, task.requirementType, task.minCourses,
-        +(task.id === 30), +task.recommendationOnly, taskText(task)]));
-    addRows("INSERT INTO 과제_요건 VALUES (?, ?, ?)", tasks.filter(task => !task.recommendationOnly)
-      .flatMap(task => task.courses.map(course =>
-        [task.id, courseKey(course), +(!task.minCourses || task.requiredCourses.includes(course))])));
+    addRows("INSERT INTO 과제 VALUES (?, ?, 1, ?, ?, ?, ?, ?, ?, ?, ?, ?)", tasks.map(task =>
+      [task.id, ids.get(task.lab), task.title, ...taskRuleValues(task), taskText(task)]));
+    addRows("INSERT INTO 과제_요건 VALUES (?, ?, ?)", tasks.flatMap(taskCourseRows));
     api.sqliteVersion = database.exec("SELECT sqlite_version()")[0].values[0][0];
     emit("ready");
   }
@@ -351,7 +570,14 @@ ORDER BY id;`;
     const statement = database.prepare(sql);
     const matches = [];
     try {
-      statement.bind(params);
+      // 성적은 SQLite 조회에만 바인딩하고 브라우저 조회 기록에는 남기지 않는다.
+      const grades = Object.create(null);
+      for (const course of conditions.pending || []) grades[courseKey(course)] = null;
+      for (const course of conditions.courses) {
+        const key = courseKey(course);
+        grades[key] = gradePoints[conditions.grades?.get(key)] ?? null;
+      }
+      statement.bind({ ...params, ":grades": JSON.stringify(grades) });
       while (statement.step()) matches.push(taskById.get(statement.get()[0]));
     } finally {
       statement.free();
@@ -472,6 +698,8 @@ ORDER BY id;`;
     "주당 참여 시간", "학점 및 지원금", "대면 요일과 장소", "지도교수, 연구실명, 위치",
     "모집 여부", "모집 인원", "모집 기간과 마감", "지원 방법과 제출 서류",
   ];
+  const ruleCardFields = [2, 6];
+
   function baseCard(task) {
     const source = (value, from, url, empty = false) => ({ value, source: from, url, state: value && !empty ? "승인" : "비어 있음" });
     const website = profiles[task.professor]?.[1] || directoryByLab.get(task.lab)?.website || "";
@@ -480,11 +708,11 @@ ORDER BY id;`;
     const rows = [
       source(task.title, "제안표 원문", links.proposal),
       source(paper ? paper.topic + " · 대표 논문 1편" : "", "홈페이지", website),
-      source(task.requirementText || "—", "제안표 원문", links.proposal, task.requirementType === "미기재"),
+      source(task.requirementText, "제안표 원문", links.proposal, task.requirementType === "미기재"),
       source("", "홈페이지", website),
       source("", "", ""),
       source("", "", ""),
-      source("주 10시간 이상 · 공통 기준", "공대 공고", links.engineering),
+      source(`주 ${minimumHours}시간 이상 · 공통 기준`, "공대 공고", links.engineering),
       source("지원금 80만 원 · 학점 미기재", "공대 공고", links.engineering),
       source("", "", ""),
       source(`${task.professor} 교수 · ${task.lab}`, "제안표 원문", links.proposal),
@@ -503,14 +731,26 @@ ORDER BY id;`;
       rows[4] = { value: "영상 재구성 결과 비교와 정량 지표 정리", source: "AI 추정", url: research["이종호(B)"].url, state: "검토 필요", ai: true,
         quote: "QSMnet … deep neural network for quantitative susceptibility mapping" };
     }
+    if (task.editedRules) {
+      const original = originalTasks.get(task.id);
+      if (task.requirementText !== original.requirementText || task.requirementType !== original.requirementType) {
+        rows[2] = source(task.requirementText, ruleSource, "", task.requirementType === "미기재");
+      }
+      if (task.minimumHours !== minimumHours) {
+        rows[6] = source(`주 ${task.minimumHours}시간 이상`, ruleSource, "");
+      }
+    }
     return rows;
   }
   function card(task) {
     const rows = baseCard(task);
     const edits = state.reviews[task.id] || {};
-    return rows.map((row, index) => edits[index] ? { ...row, ...edits[index], sample: edits[index].value ? undefined : row.sample } : row);
+    return rows.map((row, index) => !ruleCardFields.includes(index) && edits[index]
+      ? { ...row, ...edits[index], sample: edits[index].value ? undefined : row.sample }
+      : row);
   }
   function updateCard(taskId, index, change) {
+    if (ruleCardFields.includes(index)) return;
     state.reviews[taskId] ??= {};
     state.reviews[taskId][index] = { ...(state.reviews[taskId][index] || {}), ...change };
     emit("card", { taskId, index });
@@ -601,11 +841,12 @@ ORDER BY id;`;
   }
 
   const api = window.LF = {
-    tasks, labs, demo, directory, evaluation, state, byId, esc, courseKey, nameKey, normalizeCourse, normalizeCourses,
+    tasks, labs, demo, directory, evaluation, googleClientId, state, byId, esc, courseKey, nameKey, normalizeCourse, normalizeCourses,
     researchLabs, tasksByLab, taskById, directoryByLab, labForRecord, contactFor, profiles, profileLink, research,
     topics, topicLabels, findTopics, links, roundName, minimumHours, judgments, fieldNames, sql,
     persist, on, emit, profile, profileConditions, interestTopics, interestScore, emptyConditions, evaluateTask,
-    initializeDatabase, runLookup, parse, card, updateCard, questions, askQuestion, answerQuestion,
+    demoName, demoDepartment, departmentOptions, inferDepartment, setIdentity, setDefaultDepartment, clearIdentity,
+    initializeDatabase, runLookup, parse, card, updateCard, ruleCardFields, ruleGrades, taskRule, setTaskRule, questions, askQuestion, answerQuestion,
     link, statusText, sampleLabel, openDialog, closeDialog, toast, timeLabel, log, toggleCompare, toggleSaved,
     get ready() { return Boolean(database); }, sqliteVersion: "",
   };

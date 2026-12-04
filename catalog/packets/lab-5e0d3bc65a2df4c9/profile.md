@@ -32,11 +32,11 @@
 
 - **발표 정보** 2016 · ACS Central Science · 연구실 공개 성과 목록
 - **원문 링크** [논문 페이지](<https://doi.org/10.1021/acscentsci.6b00309>)
-- **확인 근거** [논문 정보 또는 공개 초록](<https://api.crossref.org/works/10.1021/acscentsci.6b00309>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://pubmed.ncbi.nlm.nih.gov/28058286/>)
 - **DOI** 10.1021/acscentsci.6b00309
 - **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-5e0d3bc65a2df4c9/paper-ed65b323f944a043.png>)
 
-**초록 요약** -
+**초록 요약** 알츠하이머병 생쥐 모델에서 뇌 영상으로 모노아민 산화효소 활성과 아밀로이드 침착의 관계를 관찰했습니다. 질환이 진행되면서 두 지표가 함께 변화하는 양상을 확인했으며, 관찰 결과는 생쥐 모델에 해당합니다.
 
 ### P02. HDAC6 Inhibitors Rescued the Defective Axonal Mitochondrial Movement in Motor Neurons Derived from the Induced Pluripotent Stem Cells of Peripheral Neuropathy Patients with HSPB1 Mutation
 
@@ -60,7 +60,7 @@
 
 ### 공개된 연구 주제는?
 
-공개 연구 사례 · Close Correlation of Monoamine Oxidase Activity with Progress of Alzheimer’s Disease in Mice, Observed by in Vivo Two-Photon Imaging · [근거](<https://api.crossref.org/works/10.1021/acscentsci.6b00309>)
+공개 연구 사례 · Close Correlation of Monoamine Oxidase Activity with Progress of Alzheimer’s Disease in Mice, Observed by in Vivo Two-Photon Imaging · [근거](<https://pubmed.ncbi.nlm.nih.gov/28058286/>)
 
 ### 2026 동계 공개 과제는?
 

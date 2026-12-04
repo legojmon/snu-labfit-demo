@@ -18,7 +18,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · sungmin0922@snu.ac.kr](<mailto:sungmin0922@snu.ac.kr>) · [출처](<https://clothing.snu.ac.kr/snu__professor/%EA%B9%80%EC%84%B1%EB%AF%BC/>)
 
 ## 확인된 연구 주제
 

@@ -30,7 +30,7 @@
 
 ## 영상
 
--
+- [Let me introduce you to the Dyros Lab!](<https://www.youtube.com/watch?v=3HldnNJK5C0>) · [출처](<https://www.youtube.com/@DYROS/videos>)
 
 ## 공개 자료
 

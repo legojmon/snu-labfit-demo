@@ -33,11 +33,11 @@
 
 - **발표 정보** 2025 · International Journal of Hydrogen Energy · 연구실 공개 성과 목록
 - **원문 링크** [논문 페이지](<https://doi.org/10.1016/j.ijhydene.2024.08.349>)
-- **확인 근거** [논문 정보 또는 공개 초록](<https://api.crossref.org/works/10.1016/j.ijhydene.2024.08.349>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://snu.elsevierpure.com/en/publications/nanostructured-thin-film-srcosub08subnbsub01subtasub01subosub3-%CE%B4s/>)
 - **DOI** 10.1016/j.ijhydene.2024.08.349
 - **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-0e5043a094f463ae/paper-b53a7f75f5c53e05.png>)
 
-**초록 요약** -
+**초록 요약** 저온 고체산화물 연료전지의 성능을 높이기 위해 페로브스카이트 박막 공기극의 미세구조와 전기화학 성능을 비교했습니다. 반응 면적이 커지는 구조는 저항을 줄였고, 최적화한 시험 셀은 550°C에서 최대 출력밀도 907 mW/cm²를 보였습니다.
 
 ### P02. Improved Reversibility of Thin-Film Solid Oxide Cells at 500 °C by Tailoring Sputtering Processes for Depositing Yttria-Stabilized Zirconia Electrolyte
 
@@ -61,7 +61,7 @@
 
 ### 공개된 연구 주제는?
 
-공개 연구 사례 · Nanostructured thin film SrCo0.8Nb0.1Ta0.1O3-δ cathode for low-temperature solid oxide fuel cells · [근거](<https://api.crossref.org/works/10.1016/j.ijhydene.2024.08.349>)
+공개 연구 사례 · Nanostructured thin film SrCo0.8Nb0.1Ta0.1O3-δ cathode for low-temperature solid oxide fuel cells · [근거](<https://snu.elsevierpure.com/en/publications/nanostructured-thin-film-srcosub08subnbsub01subtasub01subosub3-%CE%B4s/>)
 
 ### 2026 동계 공개 과제는?
 

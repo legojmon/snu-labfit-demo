@@ -18,7 +18,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · snhan@snu.ac.kr](<mailto:snhan@snu.ac.kr>) · [출처](<https://foodnutrition.snu.ac.kr/%EC%9E%84%EC%83%81%EC%98%81%EC%96%91%ED%95%99-%EB%B0%8F-%EB%A9%B4%EC%97%AD%EC%98%81%EC%96%91%ED%95%99-%EC%97%B0%EA%B5%AC%EC%8B%A4/>)
 
 ## 확인된 연구 주제
 

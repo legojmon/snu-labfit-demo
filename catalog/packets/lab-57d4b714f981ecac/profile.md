@@ -20,7 +20,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · junhosong@snu.ac.kr](<mailto:junhosong@snu.ac.kr>) · [출처](<https://snuti.snu.ac.kr/snu__professor/%EC%86%A1%EC%A4%80%ED%98%B8/>)
 
 ## 확인된 연구 주제
 

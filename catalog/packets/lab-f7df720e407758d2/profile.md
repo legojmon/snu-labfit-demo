@@ -19,7 +19,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · nojunk@snu.ac.kr](<mailto:nojunk@snu.ac.kr>) · [출처](<https://convergence.snu.ac.kr/professor/>)
 
 ## 확인된 연구 주제
 
@@ -31,7 +31,7 @@
 
 ## 영상
 
--
+- [MIPAL Introduction Video Clip](<https://www.youtube.com/watch?v=hEjuoB5jHvE>) · [출처](<https://convergence.snu.ac.kr/laboratory/mipa_lab/>)
 
 ## 공개 자료
 

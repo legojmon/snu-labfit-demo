@@ -32,13 +32,13 @@
 
 ### P01. Regularized nonlinear regression with dependent errors and its application to a biomechanical model
 
-- **발표 정보** 2024 · Annals of the Institute of Statistical Mathematics · 연구실 공개 성과 목록
+- **발표 정보** 2024 · Annals of the Institute of Statistical Mathematics · 공식 출처로 연결을 확인한 지도교수 연구성과
 - **원문 링크** [논문 페이지](<https://doi.org/10.1007/s10463-023-00895-1>)
-- **확인 근거** [논문 정보 또는 공개 초록](<https://api.crossref.org/works/10.1007/s10463-023-00895-1>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://link.springer.com/article/10.1007/s10463-023-00895-1>)
 - **DOI** 10.1007/s10463-023-00895-1
 - **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-74bfb197b5b82d43/paper-7ac2a215d4ce7f01.png>)
 
-**초록 요약** -
+**초록 요약** 시간에 따라 연관된 오차가 있는 복잡한 비선형 모형의 변수를 추정하고 고르는 통계 기법을 제안했습니다. 머리와 목의 위치를 기록한 자료에서 기존 방법보다 관측 변동을 더 많이 설명했습니다.
 
 ### P02. Spatial regression with multiplicative errors, and its application with LiDAR measurements
 

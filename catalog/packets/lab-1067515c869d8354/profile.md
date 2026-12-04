@@ -14,12 +14,13 @@
 
 - **S01** [소속·연구실 공개 목록](<https://gses.snu.ac.kr/research/laboratory/18>)
 - **S02** [연구실 홈페이지](<https://gses.snu.ac.kr/research/laboratory/18>)
+- **S03** [연구성과 확인 페이지](<https://gses.snu.ac.kr/publication/newsletter?letteridx=33&md=download#page=52>)
 - **교수사진** [이미지](<https://legojmon.github.io/snu-labfit-demo/catalog/media/campus/photo-1a69e4832c0853e.webp>) · [출처](<https://gses.snu.ac.kr/webdata/professor/list/bedz6aez22azf0bz6f4z5dezdb1z4bazb32z61bz7a.jpg>)
 - **학부생 공개 문의 창구** -
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · sonyh@snu.ac.kr](<mailto:sonyh@snu.ac.kr>) · [출처](<https://gses.snu.ac.kr/people/faculty/20>)
 
 ## 확인된 연구 주제
 
@@ -27,7 +28,15 @@
 
 ## 대표 논문
 
--
+### P01. Landscape classification with self-organizing map using user participation and environmental data: the case of the Seoul Metropolitan Area
+
+- **발표 정보** 2024 · Landscape and Ecological Engineering · 연구실 공개 성과 목록
+- **원문 링크** [논문 페이지](<https://doi.org/10.1007/s11355-024-00607-8>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://snu.elsevierpure.com/en/publications/landscape-classification-with-self-organizing-map-using-user-part/>)
+- **DOI** 10.1007/s11355-024-00607-8
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-1067515c869d8354/paper-80c8ce5f20fece01.png>)
+
+**초록 요약** 환경 관측 자료와 이용자가 남긴 사진을 결합해 수도권 경관을 분석했습니다. 자연성, 다양성, 이미지성, 역사성, 훼손 정도를 나타내는 지표로 경관을 여섯 유형으로 분류하고 유형별 관리에 필요한 정보를 제시했습니다.
 
 ## 영상
 
@@ -41,7 +50,7 @@
 
 ### 공개된 연구 주제는?
 
--
+공개 연구 사례 · Landscape classification with self-organizing map using user participation and environmental data: the case of the Seoul Metropolitan Area · [근거](<https://snu.elsevierpure.com/en/publications/landscape-classification-with-self-organizing-map-using-user-part/>)
 
 ### 2026 동계 공개 과제는?
 

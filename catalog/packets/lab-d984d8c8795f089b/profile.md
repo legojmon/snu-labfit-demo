@@ -19,7 +19,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · jungelee@snu.ac.kr](<mailto:jungelee@snu.ac.kr>) · [출처](<https://foodnutrition.snu.ac.kr/%EC%98%81%EC%96%91%EC%97%AD%ED%95%99-%EC%97%B0%EA%B5%AC%EC%8B%A4/>)
 
 ## 확인된 연구 주제
 
@@ -31,11 +31,11 @@
 
 - **발표 정보** 2024 · Epidemiology and Health · 연구실 공개 성과 목록
 - **원문 링크** [논문 페이지](<https://doi.org/10.4178/epih.e2024026>)
-- **확인 근거** [논문 정보 또는 공개 초록](<https://api.crossref.org/works/10.4178/epih.e2024026>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://pubmed.ncbi.nlm.nih.gov/38317529/>)
 - **DOI** 10.4178/epih.e2024026
 - **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-d984d8c8795f089b/paper-4914eccfdc3c837d.png>)
 
-**초록 요약** -
+**초록 요약** 유방암 수술을 받은 여성 409명의 생활습관 점수와 혈중 염증 지표를 비교했습니다. 식사·신체활동·체중 관련 권고를 더 잘 따른 집단에서 일부 염증 지표가 양호했으며, 연구진은 장기간 추적·중재 연구가 필요하다고 밝혔습니다.
 
 ### P02. Association of coffee consumption with type 2 diabetes and glycemic traits: a Mendelian randomization study
 

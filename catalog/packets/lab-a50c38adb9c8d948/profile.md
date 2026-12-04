@@ -21,7 +21,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · dongilchung@snu.ac.kr](<mailto:dongilchung@snu.ac.kr>) · [출처](<https://dongilchung.github.io/dncelab/people/>)
 
 ## 확인된 연구 주제
 
@@ -29,7 +29,17 @@
 
 ## 대표 논문
 
-### P01. MRI-based deep transfer learning predicts future childhood obesity and depression risk
+### P01. Social conformity is a heuristic when individual risky decision-making is disrupted
+
+- **발표 정보** 2024 · PLoS Computational Biology · 공식 출처로 연결을 확인한 지도교수 연구성과
+- **원문 링크** [논문 페이지](<https://doi.org/10.1371/journal.pcbi.1012602>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://snu.elsevierpure.com/en/publications/social-conformity-is-a-heuristic-when-individual-risky-decision-m/>)
+- **DOI** 10.1371/journal.pcbi.1012602
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-a50c38adb9c8d948/paper-036e3ef6c4fdae83.png>)
+
+**초록 요약** 불확실한 선택에서 사람들의 다른 사람 선택 따르기를 조사했습니다. 개인의 위험 판단이 흔들리는 조건에서는 집단 정보를 그대로 따르는 경향이 나타나, 사회적 동조가 판단 부담을 줄이는 간편한 전략으로 작동할 수 있음을 보였습니다.
+
+### P02. MRI-based deep transfer learning predicts future childhood obesity and depression risk
 
 - **발표 정보** 2026 · NeuroImage: Reports · 연구실 공개 성과 목록
 - **원문 링크** [논문 페이지](<https://doi.org/10.1016/j.ynirp.2026.100437>)
@@ -39,7 +49,7 @@
 
 **초록 요약** -
 
-### P02. White matter integrity buffers the impact of screen time on inhibitory control in youth
+### P03. White matter integrity buffers the impact of screen time on inhibitory control in youth
 
 - **발표 정보** 2026 · Developmental Cognitive Neuroscience · 연구실 공개 성과 목록
 - **원문 링크** [논문 페이지](<https://doi.org/10.1016/j.dcn.2026.101824>)
@@ -61,7 +71,7 @@
 
 ### 공개된 연구 주제는?
 
-공개 연구 사례 · MRI-based deep transfer learning predicts future childhood obesity and depression risk · [근거](<https://api.crossref.org/works/10.1016/j.ynirp.2026.100437>)
+공개 연구 사례 · Social conformity is a heuristic when individual risky decision-making is disrupted · [근거](<https://snu.elsevierpure.com/en/publications/social-conformity-is-a-heuristic-when-individual-risky-decision-m/>)
 
 ### 2026 동계 공개 과제는?
 

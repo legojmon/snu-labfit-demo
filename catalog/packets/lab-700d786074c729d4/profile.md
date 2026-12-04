@@ -18,7 +18,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · joolih@snu.ac.kr](<mailto:joolih@snu.ac.kr>) · [출처](<https://medi.snu.ac.kr/team/professor>)
 
 ## 확인된 연구 주제
 

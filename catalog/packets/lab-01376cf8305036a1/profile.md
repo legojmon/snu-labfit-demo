@@ -41,7 +41,7 @@
 
 ## 영상
 
--
+- [에너지 및 환경유동 연구실 황원태 교수님 연구실](<https://www.youtube.com/watch?v=nBKMjnGjxPw>) · [출처](<https://www.youtube.com/channel/UC-_GLmaV452rjKMO2E5D0jw/videos>)
 
 ## 공개 자료
 

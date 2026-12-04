@@ -20,7 +20,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · ecodemo@snu.ac.kr](<mailto:ecodemo@snu.ac.kr>) · [출처](<https://gses.snu.ac.kr/people/faculty/12>)
 
 ## 확인된 연구 주제
 
@@ -30,13 +30,13 @@
 
 ### P01. Energy justice: Lessons from offshore wind farm siting conflicts in South Korea
 
-- **발표 정보** 2024 · Energy Policy · 연구실 공개 성과 목록
+- **발표 정보** 2024 · Energy Policy · 공식 출처로 연결을 확인한 지도교수 연구성과
 - **원문 링크** [논문 페이지](<https://doi.org/10.1016/j.enpol.2023.113972>)
-- **확인 근거** [논문 정보 또는 공개 초록](<https://api.crossref.org/works/10.1016/j.enpol.2023.113972>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://snu.elsevierpure.com/en/publications/energy-justice-lessons-from-offshore-wind-farm-siting-conflicts-i/>)
 - **DOI** 10.1016/j.enpol.2023.113972
 - **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-a9e1b07d54211430/paper-44fc22c3868fc359.png>)
 
-**초록 요약** -
+**초록 요약** 전남 영광의 해상풍력 입지 갈등을 지역 이해관계자 인터뷰로 조사했습니다. 어업 피해에 대한 보상뿐 아니라 어민을 협의에 포함하는 방식과 의견을 존중하는 절차도 갈등을 이해하는 데 중요하다고 분석했습니다.
 
 ### P02. Decarbonization scenarios for residential building sector in South Korea toward climate neutrality in 2050
 
@@ -60,7 +60,7 @@
 
 ### 공개된 연구 주제는?
 
-공개 연구 사례 · Energy justice: Lessons from offshore wind farm siting conflicts in South Korea · [근거](<https://api.crossref.org/works/10.1016/j.enpol.2023.113972>)
+공개 연구 사례 · Energy justice: Lessons from offshore wind farm siting conflicts in South Korea · [근거](<https://snu.elsevierpure.com/en/publications/energy-justice-lessons-from-offshore-wind-farm-siting-conflicts-i/>)
 
 ### 2026 동계 공개 과제는?
 

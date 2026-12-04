@@ -19,7 +19,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · seojiwon@snu.ac.kr](<mailto:seojiwon@snu.ac.kr>) · [출처](<https://snuti.snu.ac.kr/snu__professor/%EC%84%9C%EC%A7%80%EC%9B%90/>)
 
 ## 확인된 연구 주제
 

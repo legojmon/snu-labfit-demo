@@ -32,11 +32,11 @@
 
 - **발표 정보** 2019 · Remote Sensing · 공식 출처로 연결을 확인한 지도교수 연구성과
 - **원문 링크** [논문 페이지](<https://doi.org/10.3390/rs11030277>)
-- **확인 근거** [논문 정보 또는 공개 초록](<https://api.crossref.org/works/10.3390/rs11030277>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://www.mdpi.com/2072-4292/11/3/277>)
 - **DOI** 10.3390/rs11030277
 - **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-32ef179dbcafcf0d/paper-ffc781758ff6daec.png>)
 
-**초록 요약** -
+**초록 요약** 포항 조위관측소에서 관측된 빠른 상대 해수면 상승을 위성 레이더 자료와 GPS 자료로 검토했습니다. 이 지점의 지반이 연 약 2.55cm 낮아지는 것으로 추정돼, 관측값을 해석할 때 지반 침하를 분리해야 함을 확인했습니다.
 
 ### P02. Damage-Mapping Algorithm Based on Coherence Model Using Multitemporal Polarimetric–Interferometric SAR Data
 

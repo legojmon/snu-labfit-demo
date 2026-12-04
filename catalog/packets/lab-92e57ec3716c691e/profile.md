@@ -18,7 +18,7 @@
 
 ## 공개 이메일
 
--
+- [명예교수 공개 업무 메일 · wsjeon@snu.ac.kr](<mailto:wsjeon@snu.ac.kr>) · [출처](<https://cse.snu.ac.kr/ko/people/faculty/57>)
 
 ## 확인된 연구 주제
 

@@ -15,6 +15,7 @@
 - **S01** [소속·연구실 공개 목록](<https://biosci.snu.ac.kr/research/laboratories>)
 - **S02** [연구실 홈페이지](<http://biosci.snu.ac.kr/limsfep>)
 - **S03** [연구성과 확인 페이지](<https://biosci.snu.ac.kr/limsfep/publications>)
+- **S04** [연구성과 확인 페이지](<https://biosci.snu.ac.kr/limsfep/en/publications?mode=down&paperidx=2537>)
 - **교수사진** [이미지](<https://legojmon.github.io/snu-labfit-demo/catalog/media/sci/photo-21b4db065769d.webp>) · [출처](<https://biosci.snu.ac.kr/webdata/faculty/photo/289z0c3z05azcffzb80zc5dza8cz564z914zeb5z2d.jpg>)
 - **학부생 공개 문의 창구** -
 
@@ -32,11 +33,11 @@
 
 - **발표 정보** 2024 · Mycological Progress · 연구실 공개 성과 목록
 - **원문 링크** [논문 페이지](<https://doi.org/10.1007/s11557-024-01946-4>)
-- **확인 근거** [논문 정보 또는 공개 초록](<https://api.crossref.org/works/10.1007/s11557-024-01946-4>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://link.springer.com/article/10.1007/s11557-024-01946-4>)
 - **DOI** 10.1007/s11557-024-01946-4
 - **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-191672493cdd7056/paper-53fa5c68a0b2708c.png>)
 
-**초록 요약** -
+**초록 요약** 미크로네시아에서 채집한 풀비포메스속 버섯을 형태와 유전적 차이로 분류했습니다. 총 일곱 종을 확인했고 그중 두 종을 새로 기술하고 한 종의 현지 분포를 처음 기록했습니다.
 
 ### P02. Fungal diversity notes 1717–1817: taxonomic and phylogenetic contributions on genera and species of fungal taxa
 
@@ -60,7 +61,7 @@
 
 ### 공개된 연구 주제는?
 
-공개 연구 사례 · A taxonomic study of Fulvifomes (Hymenochaetales, Basidiomycota) in the Federated States of Micronesia and identification of two new species · [근거](<https://api.crossref.org/works/10.1007/s11557-024-01946-4>)
+공개 연구 사례 · A taxonomic study of Fulvifomes (Hymenochaetales, Basidiomycota) in the Federated States of Micronesia and identification of two new species · [근거](<https://link.springer.com/article/10.1007/s11557-024-01946-4>)
 
 ### 2026 동계 공개 과제는?
 

@@ -31,11 +31,11 @@
 
 - **발표 정보** 2024 · Chemical Reviews · 연구실 공개 성과 목록
 - **원문 링크** [논문 페이지](<https://doi.org/10.1021/acs.chemrev.3c00206>)
-- **확인 근거** [논문 정보 또는 공개 초록](<https://api.crossref.org/works/10.1021/acs.chemrev.3c00206>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://pubs.acs.org/doi/10.1021/acs.chemrev.3c00206>)
 - **DOI** 10.1021/acs.chemrev.3c00206
 - **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-79a034ef5dcacb0b/paper-963aacfcda3ed8b6.png>)
 
-**초록 요약** -
+**초록 요약** 이산화탄소 수전해의 상용화를 위해 원료의 공급, 전해 장치 내부 반응, 생성물 분리를 연결해서 검토한 종설입니다. 포집 공정과 직접 연결하는 방식 등 여러 구성이 에너지 사용과 분리 부담에 어떤 차이를 만드는지 비교했습니다.
 
 ### P02. CO2 electroreduction to multicarbon products from carbonate capture liquid
 
@@ -59,7 +59,7 @@
 
 ### 공개된 연구 주제는?
 
-공개 연구 사례 · CO2 Electrolyzers · [근거](<https://api.crossref.org/works/10.1021/acs.chemrev.3c00206>)
+공개 연구 사례 · CO2 Electrolyzers · [근거](<https://pubs.acs.org/doi/10.1021/acs.chemrev.3c00206>)
 
 ### 2026 동계 공개 과제는?
 

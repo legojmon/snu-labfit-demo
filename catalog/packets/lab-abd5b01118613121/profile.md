@@ -20,7 +20,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · jinwooklee@snu.ac.kr](<mailto:jinwooklee@snu.ac.kr>) · [출처](<https://snuti.snu.ac.kr/snu__professor/%EC%9D%B4%EC%A7%84%EC%9A%B1/>)
 
 ## 확인된 연구 주제
 

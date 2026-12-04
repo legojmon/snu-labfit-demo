@@ -18,7 +18,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · gracechung@snu.ac.kr](<mailto:gracechung@snu.ac.kr>) · [출처](<https://childfamily.snu.ac.kr/family-environment-lab2025/>)
 
 ## 확인된 연구 주제
 

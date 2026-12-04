@@ -18,7 +18,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · kihan@snu.ac.kr](<mailto:kihan@snu.ac.kr>) · [출처](<https://sports.snu.ac.kr/snu__professor/%EA%B9%80%EA%B8%B0%ED%95%9C/>)
 
 ## 확인된 연구 주제
 

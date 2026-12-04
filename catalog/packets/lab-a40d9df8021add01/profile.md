@@ -30,13 +30,13 @@
 
 ### P01. Effects of Korean water deer (Hydropotes inermis argyropus) feces on seed germination and early seedling growth: insights into their contribution to seed dispersal
 
-- **발표 정보** 2025 · Seed Science Research · 연구실 공개 성과 목록
-- **원문 링크** [논문 페이지](<https://doi.org/10.1017/s096025852400028x>)
-- **확인 근거** [논문 정보 또는 공개 초록](<https://api.crossref.org/works/10.1017/s096025852400028x>)
-- **DOI** 10.1017/s096025852400028x
+- **발표 정보** 2025 · Seed Science Research · 공식 출처로 연결을 확인한 지도교수 연구성과
+- **원문 링크** [논문 페이지](<https://doi.org/10.1017/S096025852400028X>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://www.cambridge.org/core/journals/seed-science-research/article/effects-of-korean-water-deer-hydropotes-inermis-argyropus-feces-on-seed-germination-and-early-seedling-growth-insights-into-their-contribution-to-seed-dispersal/36ABD61C81B3BC05A689583E75040B83>)
+- **DOI** 10.1017/S096025852400028X
 - **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-a40d9df8021add01/paper-a749a8a5b22c1d17.png>)
 
-**초록 요약** -
+**초록 요약** 고라니가 퍼뜨리는 것으로 알려진 12종의 식물 씨앗을 대상으로 배설물이 발아와 초기 생장에 영향을 주는지 비교했습니다. 실험에서 배설물 자체의 영향은 대체로 작았고, 씨앗 이동과 흩어짐이 고라니가 하는 중요한 역할임을 뒷받침했습니다.
 
 ### P02. Early invasion of common cordgrass (Spartina anglica) increases belowground biomass and decreases macrofaunal density and diversity in a tidal flat marsh
 
@@ -60,7 +60,7 @@
 
 ### 공개된 연구 주제는?
 
-공개 연구 사례 · Effects of Korean water deer (Hydropotes inermis argyropus) feces on seed germination and early seedling growth: insights into their contribution to seed dispersal · [근거](<https://api.crossref.org/works/10.1017/s096025852400028x>)
+공개 연구 사례 · Effects of Korean water deer (Hydropotes inermis argyropus) feces on seed germination and early seedling growth: insights into their contribution to seed dispersal · [근거](<https://www.cambridge.org/core/journals/seed-science-research/article/effects-of-korean-water-deer-hydropotes-inermis-argyropus-feces-on-seed-germination-and-early-seedling-growth-insights-into-their-contribution-to-seed-dispersal/36ABD61C81B3BC05A689583E75040B83>)
 
 ### 2026 동계 공개 과제는?
 

@@ -29,7 +29,17 @@
 
 ## 대표 논문
 
-### P01. A source-free unsupervised domain adaptation framework for large-scale, in-season soybean mapping
+### P01. Mapping carbon stock and growth of individual street trees using LiDAR-camera fusion-based mobile mapping system
+
+- **발표 정보** 2025 · Remote Sensing of Environment · 공식 출처로 연결을 확인한 지도교수 연구성과
+- **원문 링크** [논문 페이지](<https://doi.org/10.1016/j.rse.2025.114895>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://snu.elsevierpure.com/en/publications/mapping-carbon-stock-and-growth-of-individual-street-trees-using-/>)
+- **DOI** 10.1016/j.rse.2025.114895
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-c3eb3fab34d762bc/paper-335680891b47b026.png>)
+
+**초록 요약** 이동형 레이저 스캔과 카메라 관측을 결합해 가로수 한 그루씩의 탄소 저장량과 변화를 추정했습니다. 기존 현장 조사와 비교해 도시 단위에서 가로수의 생장과 탄소 저장량을 추적하는 방법을 검토했습니다.
+
+### P02. A source-free unsupervised domain adaptation framework for large-scale, in-season soybean mapping
 
 - **발표 정보** 2026 · ISPRS Journal of Photogrammetry and Remote Sensing · 연구실 공개 성과 목록
 - **원문 링크** [논문 페이지](<https://doi.org/10.1016/j.isprsjprs.2026.06.019>)
@@ -51,7 +61,7 @@
 
 ### 공개된 연구 주제는?
 
-공개 연구 사례 · A source-free unsupervised domain adaptation framework for large-scale, in-season soybean mapping · [근거](<https://api.crossref.org/works/10.1016/j.isprsjprs.2026.06.019>)
+공개 연구 사례 · Mapping carbon stock and growth of individual street trees using LiDAR-camera fusion-based mobile mapping system · [근거](<https://snu.elsevierpure.com/en/publications/mapping-carbon-stock-and-growth-of-individual-street-trees-using-/>)
 
 ### 2026 동계 공개 과제는?
 

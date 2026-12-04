@@ -32,11 +32,11 @@
 
 - **발표 정보** 2026 · Small · 연구실 공개 성과 목록
 - **원문 링크** [논문 페이지](<https://doi.org/10.1002/smll.77034>)
-- **확인 근거** [논문 정보 또는 공개 초록](<https://api.crossref.org/works/10.1002/smll.77034>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://onlinelibrary.wiley.com/doi/10.1002/smll.77034>)
 - **DOI** 10.1002/smll.77034
 - **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-3aad199b98a68ed4/paper-e33e05a9b8ee02cc.png>)
 
-**초록 요약** -
+**초록 요약** 미세 유로를 지나는 입자를 영상으로 골라 입자 하나를 원하는 모양의 구조물에 넣는 광가공 시스템을 제안했습니다. 시험에서는 입자를 담은 미세 구조물을 한 시간에 약 2,800개 만들었으며, 제작 중에도 크기와 모양을 조절했습니다.
 
 ## 영상
 
@@ -50,7 +50,7 @@
 
 ### 공개된 연구 주제는?
 
-공개 연구 사례 · Adaptive In‐Flow Particle Encapsulation Using Digital Opto‐Fluidic Lithography · [근거](<https://api.crossref.org/works/10.1002/smll.77034>)
+공개 연구 사례 · Adaptive In‐Flow Particle Encapsulation Using Digital Opto‐Fluidic Lithography · [근거](<https://onlinelibrary.wiley.com/doi/10.1002/smll.77034>)
 
 ### 2026 동계 공개 과제는?
 

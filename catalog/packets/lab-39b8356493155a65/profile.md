@@ -28,7 +28,15 @@
 
 ## 대표 논문
 
--
+### P01. Production-Inventory control model for a supply chain network with economic production rates under no shortages allowed
+
+- **발표 정보** 2021 · Computers and Industrial Engineering · 공식 출처로 연결을 확인한 지도교수 연구성과
+- **원문 링크** [논문 페이지](<https://doi.org/10.1016/j.cie.2021.107558>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://snu.elsevierpure.com/en/publications/production-inventory-control-model-for-a-supply-chain-network-wit/>)
+- **DOI** 10.1016/j.cie.2021.107558
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-39b8356493155a65/paper-663f0a9e93dbf4a4.png>)
+
+**초록 요약** 여러 공급자, 제조사, 구매자가 연결된 공급망에서 재고 부족과 생산 중단을 피하면서 비용을 줄이는 모형을 만들었습니다. 보충 수량과 주기, 생산 속도를 따로 정할 때와 달리 이를 함께 계산하도록 설계했습니다.
 
 ## 영상
 
@@ -42,7 +50,7 @@
 
 ### 공개된 연구 주제는?
 
--
+공개 연구 사례 · Production-Inventory control model for a supply chain network with economic production rates under no shortages allowed · [근거](<https://snu.elsevierpure.com/en/publications/production-inventory-control-model-for-a-supply-chain-network-wit/>)
 
 ### 2026 동계 공개 과제는?
 

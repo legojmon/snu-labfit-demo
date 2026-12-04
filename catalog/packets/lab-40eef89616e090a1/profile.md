@@ -27,11 +27,19 @@
 
 ## 대표 논문
 
--
+### P01. Enlarging Error Detection Threshold of IMU-Based Hand Tracking in VR with Haptic Feedback
+
+- **발표 정보** 2026 · International Journal of Human-Computer Interaction · 공식 출처로 연결을 확인한 지도교수 연구성과
+- **원문 링크** [논문 페이지](<https://doi.org/10.1080/10447318.2025.2586083>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://snu.elsevierpure.com/en/publications/enlarging-error-detection-threshold-of-imu-based-hand-tracking-in/>)
+- **DOI** 10.1080/10447318.2025.2586083
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-40eef89616e090a1/paper-2649d385e58e284c.png>)
+
+**초록 요약** 가상현실에서 손 추적 위치가 실제 손과 얼마나 어긋날 때 사용자가 이를 알아차리는지 측정했습니다. 가상 물체와의 접촉에 맞춰 손에 촉각을 전달하자 시험에서 알아차리기까지 허용되는 위치 오차가 약 1cm 커졌습니다.
 
 ## 영상
 
--
+- [2021 OpenLab 기계공학부 이동준교수님 연구실](<https://www.youtube.com/watch?v=L4lBw8bOiGE>) · [출처](<https://www.youtube.com/channel/UC-_GLmaV452rjKMO2E5D0jw/videos>)
 
 ## 공개 자료
 
@@ -41,7 +49,7 @@
 
 ### 공개된 연구 주제는?
 
--
+공개 연구 사례 · Enlarging Error Detection Threshold of IMU-Based Hand Tracking in VR with Haptic Feedback · [근거](<https://snu.elsevierpure.com/en/publications/enlarging-error-detection-threshold-of-imu-based-hand-tracking-in/>)
 
 ### 2026 동계 공개 과제는?
 

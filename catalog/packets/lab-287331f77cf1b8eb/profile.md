@@ -32,11 +32,11 @@
 
 - **발표 정보** 2026 · Nature Communications · 연구실 공개 성과 목록
 - **원문 링크** [논문 페이지](<https://doi.org/10.1038/s41467-026-71906-x>)
-- **확인 근거** [논문 정보 또는 공개 초록](<https://api.crossref.org/works/10.1038/s41467-026-71906-x>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://www.nature.com/articles/s41467-026-71906-x>)
 - **DOI** 10.1038/s41467-026-71906-x
 - **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-287331f77cf1b8eb/paper-226c9a12588189a9.png>)
 
-**초록 요약** -
+**초록 요약** 한 종류의 트랜지스터를 확률적으로 값을 바꾸는 비트와 그 비트의 연결 강도를 저장하는 소자로 모두 쓸 수 있게 했습니다. 두 기능을 한 칩에 넣어 네 점으로 이뤄진 조합 최적화 문제를 실제 회로에서 풀었고, 스무 점 문제는 모의 실험에서 검증했습니다.
 
 ### P02. Multi‐State Probabilistic Computing Using Floating‐Body MOSFETs Based on the Potts Model for Solving Complex Combinatorial Optimization Problems
 
@@ -60,7 +60,7 @@
 
 ### 공개된 연구 주제는?
 
-공개 연구 사례 · CMOS compatible probabilistic computing hardware with cointegrated reconfigurable p-bits and synapse arrays · [근거](<https://api.crossref.org/works/10.1038/s41467-026-71906-x>)
+공개 연구 사례 · CMOS compatible probabilistic computing hardware with cointegrated reconfigurable p-bits and synapse arrays · [근거](<https://www.nature.com/articles/s41467-026-71906-x>)
 
 ### 2026 동계 공개 과제는?
 

@@ -32,11 +32,11 @@
 
 - **발표 정보** 2026 · Nature Electronics · 연구실 공개 성과 목록
 - **원문 링크** [논문 페이지](<https://doi.org/10.1038/s41928-026-01714-0>)
-- **확인 근거** [논문 정보 또는 공개 초록](<https://api.crossref.org/works/10.1038/s41928-026-01714-0>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://www.nature.com/articles/s41928-026-01714-0>)
 - **DOI** 10.1038/s41928-026-01714-0
 - **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-b9f69b065b5b483d/paper-5e2569a1ced037ff.png>)
 
-**초록 요약** -
+**초록 요약** 움직임에 따라 송수신부의 위치나 모양이 달라져도 착용 기기에서 몸 안의 전자 장치로 전력을 공급하도록 설계했습니다. 늘어나거나 위치가 어긋난 조건에서 전력 전달 효율을 비교했고, 대동물 실험에서 무선 심장 자극으로 작동 가능성을 보였습니다.
 
 ### P02. Advances and Challenges in Wearable Sensors for Health Monitoring
 
@@ -60,7 +60,7 @@
 
 ### 공개된 연구 주제는?
 
-공개 연구 사례 · A wearable-to-implant wireless power transfer technology with variation tolerance · [근거](<https://api.crossref.org/works/10.1038/s41928-026-01714-0>)
+공개 연구 사례 · A wearable-to-implant wireless power transfer technology with variation tolerance · [근거](<https://www.nature.com/articles/s41928-026-01714-0>)
 
 ### 2026 동계 공개 과제는?
 

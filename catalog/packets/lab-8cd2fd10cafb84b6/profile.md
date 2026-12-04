@@ -32,11 +32,11 @@
 
 - **발표 정보** 2026 · Journal of Medical Internet Research · 연구실 공개 성과 목록
 - **원문 링크** [논문 페이지](<https://doi.org/10.2196/101973>)
-- **확인 근거** [논문 정보 또는 공개 초록](<https://api.crossref.org/works/10.2196/101973>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://www.jmir.org/2026/1/e101973>)
 - **DOI** 10.2196/101973
 - **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-8cd2fd10cafb84b6/paper-4724f545f4678a37.png>)
 
-**초록 요약** -
+**초록 요약** 문제 음주 경험이 있는 참가자 60명을 추적해 스마트폰 행동 정보에 생리·심리 측정값을 더한 모델이 다음 날의 음주 갈망을 얼마나 잘 예측하는지 비교했습니다. 여러 정보를 결합한 모델이 스마트폰 정보만 쓴 모델보다 평균 정확도가 높았으며, 개인별로는 43명에서 개선됐습니다.
 
 ## 영상
 
@@ -50,7 +50,7 @@
 
 ### 공개된 연구 주제는?
 
-공개 연구 사례 · Forecasting Next-Day Alcohol Craving in Individuals With Problematic Alcohol Use With Multimodal Data and a Tiny Recurrent Neural Network: Prospective Longitudinal Study · [근거](<https://api.crossref.org/works/10.2196/101973>)
+공개 연구 사례 · Forecasting Next-Day Alcohol Craving in Individuals With Problematic Alcohol Use With Multimodal Data and a Tiny Recurrent Neural Network: Prospective Longitudinal Study · [근거](<https://www.jmir.org/2026/1/e101973>)
 
 ### 2026 동계 공개 과제는?
 

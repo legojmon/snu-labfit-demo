@@ -30,13 +30,13 @@
 
 ### P01. A nonparametric binomial likelihood approach for causal inference in instrumental variable models
 
-- **발표 정보** 2023 · Journal of the Korean Statistical Society · 연구실 공개 성과 목록
+- **발표 정보** 2024 · Journal of the Korean Statistical Society · 공식 출처로 연결을 확인한 지도교수 연구성과
 - **원문 링크** [논문 페이지](<https://doi.org/10.1007/s42952-023-00233-4>)
-- **확인 근거** [논문 정보 또는 공개 초록](<https://api.crossref.org/works/10.1007/s42952-023-00233-4>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://link.springer.com/article/10.1007/s42952-023-00233-4>)
 - **DOI** 10.1007/s42952-023-00233-4
 - **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-0aef022b731abc9f/paper-b3f7fcbfe02e33d3.png>)
 
-**초록 요약** -
+**초록 요약** 배정된 처치를 따르는지 여부를 통계 검정에 반영해, 무작위 실험에서 처치 효과를 평가하는 방법을 제안했습니다. 실험 배정을 완전히 따르지 않는 문제가 있는 오리건 의료보험 연구 자료에 이 방법을 적용했습니다.
 
 ### P02. Biased Encouragements and Heterogeneous Effects in an Instrumental Variable Study of Emergency General Surgical Outcomes
 
@@ -60,7 +60,7 @@
 
 ### 공개된 연구 주제는?
 
-공개 연구 사례 · A nonparametric binomial likelihood approach for causal inference in instrumental variable models · [근거](<https://api.crossref.org/works/10.1007/s42952-023-00233-4>)
+공개 연구 사례 · A nonparametric binomial likelihood approach for causal inference in instrumental variable models · [근거](<https://link.springer.com/article/10.1007/s42952-023-00233-4>)
 
 ### 2026 동계 공개 과제는?
 

@@ -27,7 +27,15 @@
 
 ## 대표 논문
 
--
+### P01. What is moving where? Infants’ visual attention to dynamic objects may assist with processing of spatial relations
+
+- **발표 정보** 2023 · Frontiers in Psychology · 공식 출처로 연결을 확인한 지도교수 연구성과
+- **원문 링크** [논문 페이지](<https://doi.org/10.3389/fpsyg.2023.1261201>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://snu.elsevierpure.com/en/publications/what-is-moving-where-infants-visual-attention-to-dynamic-objects-/>)
+- **DOI** 10.3389/fpsyg.2023.1261201
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-f12670a474e65cd8/paper-cacbe76fe2463353.png>)
+
+**초록 요약** 생후 8개월 영아가 한 물체가 다른 물체 위에 놓이는 관계를 배우는 동안 시선을 추적했습니다. 새로운 물체에도 그 관계를 적용한 영아들은 처음부터 손으로 옮기는 물체에 시선을 더 오래 두는 경향이 있었습니다.
 
 ## 영상
 

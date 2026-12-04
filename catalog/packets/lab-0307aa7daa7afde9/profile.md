@@ -14,6 +14,7 @@
 
 - **S01** [소속·연구실 공개 목록](<https://gsds.snu.ac.kr/people/faculty/>)
 - **S02** [연구실 홈페이지](<https://dbx.snu.ac.kr/>)
+- **S03** [연구성과 확인 페이지](<https://dbx.snu.ac.kr/publications>)
 - **교수사진** [이미지](<https://legojmon.github.io/snu-labfit-demo/catalog/media/sci/photo-423431b0eb635.webp>) · [출처](<https://gsds.snu.ac.kr/wp-content/uploads/2024/03/hyungsoo_jung.jpg>)
 - **학부생 공개 문의 창구** -
 
@@ -27,7 +28,15 @@
 
 ## 대표 논문
 
--
+### P01. Translytical Processing via DB-OS Co-designed Buffer: Cross-Engine Isolation and Tunable Update Visibility for HTAP
+
+- **발표 정보** 2026 · Proceedings of the ACM on Management of Data · 연구실 공개 성과 목록
+- **원문 링크** [논문 페이지](<https://doi.org/10.1145/3802123>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://api.crossref.org/works/10.1145/3802123>)
+- **DOI** 10.1145/3802123
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-0307aa7daa7afde9/paper-a2fbb8895be6264c.png>)
+
+**초록 요약** 같은 데이터베이스에서 데이터 변경과 분석 질의를 동시에 실행할 때 생기는 간섭을 줄이는 연구입니다. PostgreSQL의 최근 변경을 DuckDB가 읽기 전용으로 볼 수 있도록 메모리를 나눠 제공했습니다. 분석에 변경 내용을 반영하는 시점을 조절할 수 있으며, 실험에서는 기존 방식보다 분석 질의 지연이 줄었습니다.
 
 ## 영상
 
@@ -41,7 +50,7 @@
 
 ### 공개된 연구 주제는?
 
--
+공개 연구 사례 · Translytical Processing via DB-OS Co-designed Buffer: Cross-Engine Isolation and Tunable Update Visibility for HTAP · [근거](<https://api.crossref.org/works/10.1145/3802123>)
 
 ### 2026 동계 공개 과제는?
 

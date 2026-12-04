@@ -32,7 +32,7 @@
 
 ## 영상
 
--
+- [Junbeom Park: Plasma diagnostics and control for advanced semiconductor processing](<https://www.youtube.com/watch?v=ZIIbi6p1wiw>) · [출처](<https://nucleng.snu.ac.kr/research/graduate?bbsidx=24030&md=v>)
 
 ## 공개 자료
 

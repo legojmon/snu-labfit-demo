@@ -20,7 +20,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · jiminshim@snu.ac.kr](<mailto:jiminshim@snu.ac.kr>) · [출처](<https://chemedu.snu.ac.kr/faculty/>)
 
 ## 확인된 연구 주제
 
@@ -28,23 +28,23 @@
 
 ## 대표 논문
 
-### P01. Bio‐Derived Phytic Acid‐Based Organic‐Inorganic Hybrid Coating for Flame‐Retardant and Thermally Stable Separators for Lithium‐Ion Batteries
+### P01. Fluorine-Free Binder Strategies for High-Nickel Cathodes: Toward PFAS-Free Lithium-Ion Batteries
+
+- **발표 정보** 2025 · ChemSusChem · 연구실 공개 성과 목록
+- **원문 링크** [논문 페이지](<https://doi.org/10.1002/cssc.202501943>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cssc.202501943>)
+- **DOI** 10.1002/cssc.202501943
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-09b36cf8157b6c66/paper-80f062be8f772589.png>)
+
+**초록 요약** 니켈 함량이 높은 양극에 쓰이는 결착재를 검토하고, 기존 불소계 재료의 성능 개선과 불소를 쓰지 않는 대안을 비교한 종설입니다. 제조 공정과 전극 조건에 맞춰 대체 결착재의 성능을 평가해야 한다고 제안합니다.
+
+### P02. Bio‐Derived Phytic Acid‐Based Organic‐Inorganic Hybrid Coating for Flame‐Retardant and Thermally Stable Separators for Lithium‐Ion Batteries
 
 - **발표 정보** 2026 · ChemSusChem · 연구실 공개 성과 목록
 - **원문 링크** [논문 페이지](<https://doi.org/10.1002/cssc.70960>)
 - **확인 근거** [논문 정보 또는 공개 초록](<https://api.crossref.org/works/10.1002/cssc.70960>)
 - **DOI** 10.1002/cssc.70960
 - **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-09b36cf8157b6c66/paper-21bc208e06b66539.png>)
-
-**초록 요약** -
-
-### P02. Fluorine‐Free Binder Strategies for High‐Nickel Cathodes: Toward PFAS‐Free Lithium‐Ion Batteries
-
-- **발표 정보** 2025 · ChemSusChem · 연구실 공개 성과 목록
-- **원문 링크** [논문 페이지](<https://doi.org/10.1002/cssc.202501943>)
-- **확인 근거** [논문 정보 또는 공개 초록](<https://api.crossref.org/works/10.1002/cssc.202501943>)
-- **DOI** 10.1002/cssc.202501943
-- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-09b36cf8157b6c66/paper-80f062be8f772589.png>)
 
 **초록 요약** -
 
@@ -60,7 +60,7 @@
 
 ### 공개된 연구 주제는?
 
-공개 연구 사례 · Bio‐Derived Phytic Acid‐Based Organic‐Inorganic Hybrid Coating for Flame‐Retardant and Thermally Stable Separators for Lithium‐Ion Batteries · [근거](<https://api.crossref.org/works/10.1002/cssc.70960>)
+공개 연구 사례 · Fluorine-Free Binder Strategies for High-Nickel Cathodes: Toward PFAS-Free Lithium-Ion Batteries · [근거](<https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cssc.202501943>)
 
 ### 2026 동계 공개 과제는?
 

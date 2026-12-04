@@ -27,7 +27,15 @@
 
 ## 대표 논문
 
--
+### P01. Effects of a 6-Week Integrated Dementia Awareness and Prevention Program for Community-Dwelling Older Adults
+
+- **발표 정보** 2022 · SAGE Open · 공식 출처로 연결을 확인한 지도교수 연구성과
+- **원문 링크** [논문 페이지](<https://doi.org/10.1177/21582440221123503>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://journals.sagepub.com/doi/abs/10.1177/21582440221123503>)
+- **DOI** 10.1177/21582440221123503
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-560e1b069d713709/paper-8e655dac7e247333.png>)
+
+**초록 요약** 지역사회 노인 40명을 대상으로 치매 인식·예방 교육을 받은 집단의 변화를 비교했습니다. 6주 후 치매에 대한 두려움은 줄었으나, 지식·태도·예방 행동 점수의 집단 차이는 통계적으로 유의하지 않았습니다.
 
 ## 영상
 
@@ -41,7 +49,7 @@
 
 ### 공개된 연구 주제는?
 
--
+공개 연구 사례 · Effects of a 6-Week Integrated Dementia Awareness and Prevention Program for Community-Dwelling Older Adults · [근거](<https://journals.sagepub.com/doi/abs/10.1177/21582440221123503>)
 
 ### 2026 동계 공개 과제는?
 

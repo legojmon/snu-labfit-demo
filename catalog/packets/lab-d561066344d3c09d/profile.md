@@ -31,7 +31,7 @@
 
 ## 영상
 
--
+- [Taegeun Jeong: Designing quasi-symmetric stellarators for future fusion reactors](<https://www.youtube.com/watch?v=IBzHObHbqO0>) · [출처](<https://nucleng.snu.ac.kr/research/graduate?bbsidx=23886&md=v>)
 
 ## 공개 자료
 

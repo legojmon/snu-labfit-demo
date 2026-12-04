@@ -27,7 +27,15 @@
 
 ## 대표 논문
 
--
+### P01. Learning a Foreign Language under the Influence of Parents: Parental Involvement and Children’s English Learning Motivational Profiles
+
+- **발표 정보** 2024 · Journal of Child and Family Studies · 공식 출처로 연결을 확인한 지도교수 연구성과
+- **원문 링크** [논문 페이지](<https://doi.org/10.1007/s10826-023-02701-1>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://snu.elsevierpure.com/en/publications/learning-a-foreign-language-under-the-influence-of-parents-parent/>)
+- **DOI** 10.1007/s10826-023-02701-1
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-98d864fe7320b8b6/paper-9fa96a5d7af6088d.png>)
+
+**초록 요약** 국내 초등학생 539명의 영어 학습 자료에서 내적 동기, 외적 동기, 무동기의 조합이 다른 네 유형을 찾았습니다. 가정에서의 부모 관여가 어떤 동기 유형과 관련되는지도 살펴봤습니다.
 
 ## 영상
 

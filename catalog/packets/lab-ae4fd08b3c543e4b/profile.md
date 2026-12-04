@@ -27,7 +27,15 @@
 
 ## 대표 논문
 
--
+### P01. Developing new smart services using integrated morphological analysis: integration of the market-pull and technology-push approach
+
+- **발표 정보** 2016 · Service Business · 공식 출처로 연결을 확인한 지도교수 연구성과
+- **원문 링크** [논문 페이지](<https://doi.org/10.1007/s11628-015-0281-2>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://snu.elsevierpure.com/en/publications/developing-new-smart-services-using-integrated-morphological-anal/>)
+- **DOI** 10.1007/s11628-015-0281-2
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-ae4fd08b3c543e4b/paper-8d3e8d2f9c7bac00.png>)
+
+**초록 요약** 사용자가 원하는 기능과 새로 활용할 수 있는 기술을 같은 틀에서 검토해 서비스 아이디어를 만드는 방법을 제안했습니다. 스마트폰 앱 사례에 이 방법을 적용했습니다.
 
 ## 영상
 
@@ -41,7 +49,7 @@
 
 ### 공개된 연구 주제는?
 
--
+공개 연구 사례 · Developing new smart services using integrated morphological analysis: integration of the market-pull and technology-push approach · [근거](<https://snu.elsevierpure.com/en/publications/developing-new-smart-services-using-integrated-morphological-anal/>)
 
 ### 2026 동계 공개 과제는?
 

@@ -20,7 +20,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · nshwang@snu.ac.kr](<mailto:nshwang@snu.ac.kr>) · [출처](<https://cbe.snu.ac.kr/cbe/pgm/professorMng/updtView.do?menuNo=300015&profCate=66&profId=3225>)
 
 ## 확인된 연구 주제
 

@@ -18,7 +18,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · dhlover1@snu.ac.kr](<mailto:dhlover1@snu.ac.kr>) · [출처](<https://foodnutrition.snu.ac.kr/%EC%9D%B8%EC%B2%B4%EC%98%81%EC%96%91%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%9C%EB%B0%94%EC%9D%B4%EC%98%B4-%EC%97%B0%EA%B5%AC%EC%8B%A4/>)
 
 ## 확인된 연구 주제
 

@@ -14,11 +14,12 @@
 
 - **S01** [소속·연구실 공개 목록](<https://convergence.snu.ac.kr/laboratory/>)
 - **S02** [연구실 홈페이지](<https://convergence.snu.ac.kr/ux_lab>)
+- **S03** [연구성과 확인 페이지](<https://ismir2023program.ismir.net/static/posters/165.pdf>)
 - **학부생 공개 문의 창구** -
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · joonlee8@snu.ac.kr](<mailto:joonlee8@snu.ac.kr>) · [출처](<https://convergence.snu.ac.kr/professor/>)
 
 ## 확인된 연구 주제
 
@@ -26,11 +27,19 @@
 
 ## 대표 논문
 
--
+### P01. Towards a New Interface for Music Listening: A User Experience Study on YouTube
+
+- **발표 정보** 2023 · Proceedings of ISMIR 2023 · 연구실 공개 성과 목록
+- **원문 링크** [논문 페이지](<https://doi.org/10.5281/zenodo.10265333>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://archives.ismir.net/ismir2023/paper/000058.pdf>)
+- **DOI** 10.5281/zenodo.10265333
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-da4c871a7a3b7be1/paper-395c975c76d026aa.png>)
+
+**초록 요약** 유튜브로 자주 음악을 듣는 대학생 27명을 인터뷰해 이용 동기와 불편한 조작을 분석했습니다. 동영상의 부가 정보와 참여 기능은 장점으로 꼽혔고, 검색·재생목록·음악 조작의 불편을 줄이는 화면 설계를 제안했습니다.
 
 ## 영상
 
--
+- [서울대학교 사용자경험 연구실 UX LAB](<https://www.youtube.com/watch?v=ysxV_GPT9NI>) · [출처](<https://convergence.snu.ac.kr/laboratory/ux_lab/>)
 
 ## 공개 자료
 

@@ -31,7 +31,7 @@
 
 ## 영상
 
--
+- [서울대학교 터보기계연구실 2차](<https://www.youtube.com/watch?v=sI5WAlgG-dw>) · [출처](<https://www.youtube.com/channel/UC-_GLmaV452rjKMO2E5D0jw/videos>)
 
 ## 공개 자료
 

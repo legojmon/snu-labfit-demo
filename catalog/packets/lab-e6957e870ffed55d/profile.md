@@ -51,7 +51,7 @@
 
 ## 영상
 
--
+- [연구 주제 발표 · 공감하는 AI](<https://www.youtube.com/watch?v=-hAldu7H0hU>) · [출처](<https://hfpsych.snu.ac.kr/>)
 
 ## 공개 자료
 

@@ -14,13 +14,14 @@
 
 - **S01** [소속·연구실 공개 목록](<https://hort.snu.ac.kr/%ec%b1%84%ec%86%8c%ed%95%99/>)
 - **S02** [연구실 홈페이지](<http://pomology.snu.ac.kr>)
+- **S03** [연구성과 확인 페이지](<https://pomology.snu.ac.kr/publications>)
 - **교수사진** [이미지](<https://legojmon.github.io/snu-labfit-demo/catalog/media/sci/photo-07e6f5ade717b.webp>) · [출처](<https://cals.snu.ac.kr/webdata/professor/photo/112z65ez270z9c6zef5z19fz11fz7aez45czf13z89.jpg>)
 - **연구실로고** [이미지](<https://legojmon.github.io/snu-labfit-demo/catalog/media/sci/logo-b54708c0b70c1.webp>) · [출처](<https://pomology.snu.ac.kr/logo/logo_noBackground.png>)
 - **학부생 공개 문의 창구** -
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · tonyrho@snu.ac.kr](<mailto:tonyrho@snu.ac.kr>) · [출처](<https://hort.snu.ac.kr/snu__professor/%EB%85%B8%ED%98%95%EB%AF%BC/>)
 
 ## 확인된 연구 주제
 
@@ -28,7 +29,15 @@
 
 ## 대표 논문
 
--
+### P01. Physiological Characteristics of Flooding Tolerance in Wild and Domesticated Species of Capsicum
+
+- **발표 정보** 2025 · HortScience · 연구실 공개 성과 목록
+- **원문 링크** [논문 페이지](<https://doi.org/10.21273/HORTSCI18728-25>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://snu.elsevierpure.com/en/publications/physiological-characteristics-of-flooding-tolerance-in-wild-and-d/>)
+- **DOI** 10.21273/HORTSCI18728-25
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-1ba48d2bc09afc71/paper-66a5de0dfa0a01c7.png>)
+
+**초록 요약** 고추속 다섯 종의 17개 계통을 물에 잠긴 조건에서 비교했습니다. 시듦 정도와 잎 온도, 엽록소 같은 지표에서 계통별 차이가 나타나 침수에 강한 고추를 선별하는 단서를 제시했습니다.
 
 ## 영상
 
@@ -42,7 +51,7 @@
 
 ### 공개된 연구 주제는?
 
--
+공개 연구 사례 · Physiological Characteristics of Flooding Tolerance in Wild and Domesticated Species of Capsicum · [근거](<https://snu.elsevierpure.com/en/publications/physiological-characteristics-of-flooding-tolerance-in-wild-and-d/>)
 
 ### 2026 동계 공개 과제는?
 

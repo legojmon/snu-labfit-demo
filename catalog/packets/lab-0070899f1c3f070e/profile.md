@@ -19,7 +19,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · changhoo@snu.ac.kr](<mailto:changhoo@snu.ac.kr>) · [출처](<https://hort.snu.ac.kr/snu__professor/%EC%A0%84%EC%B0%BD%ED%9B%84/>)
 
 ## 확인된 연구 주제
 

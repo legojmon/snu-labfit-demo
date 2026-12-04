@@ -19,7 +19,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · parkpe95@snu.ac.kr](<mailto:parkpe95@snu.ac.kr>) · [출처](<https://sports.snu.ac.kr/snu__professor/%EB%B0%95%EC%9E%AC%EB%B2%94/>)
 
 ## 확인된 연구 주제
 

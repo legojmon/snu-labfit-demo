@@ -19,7 +19,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · jhl@snu.ac.kr](<mailto:jhl@snu.ac.kr>) · [출처](<https://bk21-it.snu.ac.kr/member/professor.php>)
 
 ## 확인된 연구 주제
 

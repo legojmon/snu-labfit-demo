@@ -19,7 +19,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · csegonzac@snu.ac.kr](<mailto:csegonzac@snu.ac.kr>) · [출처](<https://hort.snu.ac.kr/snu__professor/segonzac-cecile-marie-helene/>)
 
 ## 확인된 연구 주제
 

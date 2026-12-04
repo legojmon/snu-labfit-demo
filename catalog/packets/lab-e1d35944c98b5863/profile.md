@@ -29,23 +29,23 @@
 
 ## 대표 논문
 
-### P01. Achieving Phonon‐Glass Electron‐Crystal Behavior in Fully Organic Flexible Thermoelectrics
+### P01. Disorder‐Induced Extremely Low Thermal Conductivity of Graphite Fluoride
+
+- **발표 정보** 2026 · Advanced Science · 연구실 공개 성과 목록
+- **원문 링크** [논문 페이지](<https://doi.org/10.1002/advs.202518438>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/advs.202518438#page=1>)
+- **DOI** 10.1002/advs.202518438
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-e1d35944c98b5863/paper-7d124f158c0870d0.png>)
+
+**초록 요약** 불화흑연의 열전도도를 층과 나란한 방향과 층을 가로지르는 방향에서 각각 측정했습니다. 실온에서 층을 가로지르는 열전도율은 0.030 W/m·K 미만이었으며, 방향에 따라 열 전달이 100배 넘게 달라질 수 있었습니다.
+
+### P02. Achieving Phonon‐Glass Electron‐Crystal Behavior in Fully Organic Flexible Thermoelectrics
 
 - **발표 정보** 2026 · Advanced Energy Materials · 연구실 공개 성과 목록
 - **원문 링크** [논문 페이지](<https://doi.org/10.1002/aenm.70927>)
 - **확인 근거** [논문 정보 또는 공개 초록](<https://api.crossref.org/works/10.1002/aenm.70927>)
 - **DOI** 10.1002/aenm.70927
 - **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-e1d35944c98b5863/paper-6b0a1af3f43506ab.png>)
-
-**초록 요약** -
-
-### P02. Disorder‐Induced Extremely Low Thermal Conductivity of Graphite Fluoride
-
-- **발표 정보** 2026 · Advanced Science · 연구실 공개 성과 목록
-- **원문 링크** [논문 페이지](<https://doi.org/10.1002/advs.202518438>)
-- **확인 근거** [논문 정보 또는 공개 초록](<https://api.crossref.org/works/10.1002/advs.202518438>)
-- **DOI** 10.1002/advs.202518438
-- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-e1d35944c98b5863/paper-7d124f158c0870d0.png>)
 
 **초록 요약** -
 
@@ -61,7 +61,7 @@
 
 ### 공개된 연구 주제는?
 
-공개 연구 사례 · Achieving Phonon‐Glass Electron‐Crystal Behavior in Fully Organic Flexible Thermoelectrics · [근거](<https://api.crossref.org/works/10.1002/aenm.70927>)
+공개 연구 사례 · Disorder‐Induced Extremely Low Thermal Conductivity of Graphite Fluoride · [근거](<https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/advs.202518438#page=1>)
 
 ### 2026 동계 공개 과제는?
 

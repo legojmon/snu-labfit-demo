@@ -19,7 +19,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · ejinlee3@snu.ac.kr](<mailto:ejinlee3@snu.ac.kr>) · [출처](<https://hort.snu.ac.kr/snu__professor/%EC%9D%B4%EC%9D%80%EC%A7%84/>)
 
 ## 확인된 연구 주제
 
@@ -27,7 +27,15 @@
 
 ## 대표 논문
 
--
+### P01. Impaired primary metabolism and elevated osmotic stress are involved in chilling injury of cucumber (Cucumis sativus L.) fruit peel
+
+- **발표 정보** 2025 · Postharvest Biology and Technology · 공식 출처로 연결을 확인한 지도교수 연구성과
+- **원문 링크** [논문 페이지](<https://doi.org/10.1016/j.postharvbio.2025.113678>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://snu.elsevierpure.com/en/publications/impaired-primary-metabolism-and-elevated-osmotic-stress-are-invol/>)
+- **DOI** 10.1016/j.postharvbio.2025.113678
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-fe0b5fbbdece0dc0/paper-a381ebb2f3b879b0.png>)
+
+**초록 요약** 저온에 민감한 오이 껍질을 서로 다른 저장 온도에서 비교했습니다. 저온 피해가 큰 조건에서는 주요 에너지 대사가 약해지고 삼투 스트레스가 커지는 변화가 관찰됐습니다.
 
 ## 영상
 
@@ -41,7 +49,7 @@
 
 ### 공개된 연구 주제는?
 
--
+공개 연구 사례 · Impaired primary metabolism and elevated osmotic stress are involved in chilling injury of cucumber (Cucumis sativus L.) fruit peel · [근거](<https://snu.elsevierpure.com/en/publications/impaired-primary-metabolism-and-elevated-osmotic-stress-are-invol/>)
 
 ### 2026 동계 공개 과제는?
 

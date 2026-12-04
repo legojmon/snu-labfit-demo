@@ -20,7 +20,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · woongryu@snu.ac.kr](<mailto:woongryu@snu.ac.kr>) · [출처](<https://mse.snu.ac.kr/snumse-main/research/structural-materials/>)
 
 ## 확인된 연구 주제
 
@@ -32,11 +32,11 @@
 
 - **발표 정보** 2026 · Functional Composites and Structures · 연구실 공개 성과 목록
 - **원문 링크** [논문 페이지](<https://doi.org/10.1088/2631-6331/aead43>)
-- **확인 근거** [논문 정보 또는 공개 초록](<https://api.crossref.org/works/10.1088/2631-6331/aead43>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://iopscience.iop.org/article/10.1088/2631-6331/aead43/pdf#page=12>)
 - **DOI** 10.1088/2631-6331/aead43
 - **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-efb2631dde7b6d03/paper-0aa7d675c6d01c7d.png>)
 
-**초록 요약** -
+**초록 요약** 영상 장비를 쓰는 수술실에서 X선 촬영이 가능한 탄소섬유 복합재 수술대를 설계했습니다. 보 해석과 전체 구조 모의시험 모두 설계 하중에서 끝부분의 처짐을 약 15.8mm로 예측해 허용 기준 20mm를 충족했습니다.
 
 ### P02. A review of cellular metamaterials with thermal expansion coefficient that is negative, zero, or large positive
 
@@ -60,7 +60,7 @@
 
 ### 공개된 연구 주제는?
 
-공개 연구 사례 · Analytical and numerical design of CFRP sandwich structure for a radiolucent surgical table · [근거](<https://api.crossref.org/works/10.1088/2631-6331/aead43>)
+공개 연구 사례 · Analytical and numerical design of CFRP sandwich structure for a radiolucent surgical table · [근거](<https://iopscience.iop.org/article/10.1088/2631-6331/aead43/pdf#page=12>)
 
 ### 2026 동계 공개 과제는?
 

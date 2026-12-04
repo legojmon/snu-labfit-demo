@@ -19,7 +19,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · sjquan@snu.ac.kr](<mailto:sjquan@snu.ac.kr>) · [출처](<https://gses.snu.ac.kr/people/faculty/7>)
 
 ## 확인된 연구 주제
 
@@ -27,7 +27,15 @@
 
 ## 대표 논문
 
--
+### P01. Nonlinearity in the relationships between urban form and residential energy use intensity
+
+- **발표 정보** 2025 · Applied Energy · 공식 출처로 연결을 확인한 지도교수 연구성과
+- **원문 링크** [논문 페이지](<https://doi.org/10.1016/j.apenergy.2025.125344>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://snu.elsevierpure.com/en/publications/nonlinearity-in-the-relationships-between-urban-form-and-resident/>)
+- **DOI** 10.1016/j.apenergy.2025.125344
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-e634476b37e750db/paper-96d25b26a8524f7c.png>)
+
+**초록 요약** 시카고 주거 건물 자료를 분석해 도시 형태가 건물의 면적당 에너지 사용량과 어떤 관계가 있는지 살폈습니다. 도시 형태 변수에 따른 영향이 일정한 비율로 변하지 않아, 설계와 에너지 분석에서 변수별 영향이 달라지는 구간을 고려해야 한다고 제안했습니다.
 
 ## 영상
 
@@ -41,7 +49,7 @@
 
 ### 공개된 연구 주제는?
 
--
+공개 연구 사례 · Nonlinearity in the relationships between urban form and residential energy use intensity · [근거](<https://snu.elsevierpure.com/en/publications/nonlinearity-in-the-relationships-between-urban-form-and-resident/>)
 
 ### 2026 동계 공개 과제는?
 

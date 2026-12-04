@@ -26,7 +26,15 @@
 
 ## 대표 논문
 
--
+### P01. Incidence and risk factors for intra-anesthetic hyperglycemia in 400 nondiabetic dogs: a retrospective cohort study
+
+- **발표 정보** 2026 · Veterinary Anaesthesia and Analgesia · 공식 출처로 연결을 확인한 지도교수 연구성과
+- **원문 링크** [논문 페이지](<https://doi.org/10.1016/j.vaa.2025.12.001>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://snu.elsevierpure.com/en/publications/incidence-and-risk-factors-for-intra-anesthetic-hyperglycemia-in-/>)
+- **DOI** 10.1016/j.vaa.2025.12.001
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-687e3bd00f05843c/paper-a566a5c566e73d5a.png>)
+
+**초록 요약** 전신마취를 받은 비당뇨 반려견 400마리의 기록을 살펴 마취 중 혈당이 일시적으로 높아지는 빈도와 관련 요인을 분석했습니다. 한 동물병원의 후향 연구로, 마취 중 혈당을 관찰할 필요가 있는 상황을 설명했습니다.
 
 ## 영상
 
@@ -40,7 +48,7 @@
 
 ### 공개된 연구 주제는?
 
--
+공개 연구 사례 · Incidence and risk factors for intra-anesthetic hyperglycemia in 400 nondiabetic dogs: a retrospective cohort study · [근거](<https://snu.elsevierpure.com/en/publications/incidence-and-risk-factors-for-intra-anesthetic-hyperglycemia-in-/>)
 
 ### 2026 동계 공개 과제는?
 

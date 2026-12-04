@@ -33,11 +33,11 @@
 
 - **발표 정보** 2026 · ACS Nano · 연구실 공개 성과 목록
 - **원문 링크** [논문 페이지](<https://doi.org/10.1021/acsnano.6c13488>)
-- **확인 근거** [논문 정보 또는 공개 초록](<https://api.crossref.org/works/10.1021/acsnano.6c13488>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://pubs.acs.org/doi/10.1021/acsnano.6c13488>)
 - **DOI** 10.1021/acsnano.6c13488
 - **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-69f5f8ec03c1d7ce/paper-5a9b06bbda16bf1b.png>)
 
-**초록 요약** -
+**초록 요약** 강유전체 메모리의 박막이 얇아져도 분극 특성을 유지하도록 아래쪽 전극 재료를 바꿨습니다. 비교 전극보다 얇은 막의 잔류 분극이 커졌고, 두께 5nm의 시편에서도 안정된 강유전 거동을 관찰했습니다.
 
 ### P02. Fast Electronic Memristors with Improved Retention and Synaptic Functionality Enabled by Tri-TaOx Engineering
 
@@ -61,7 +61,7 @@
 
 ### 공개된 연구 주제는?
 
-공개 연구 사례 · Achieving Robust Ferroelectric Properties of Hf0.6Zr0.4O2 Thin Films through the Pseudofield-Inducing Effect of Al0.85Sc0.15N Bottom Electrode · [근거](<https://api.crossref.org/works/10.1021/acsnano.6c13488>)
+공개 연구 사례 · Achieving Robust Ferroelectric Properties of Hf0.6Zr0.4O2 Thin Films through the Pseudofield-Inducing Effect of Al0.85Sc0.15N Bottom Electrode · [근거](<https://pubs.acs.org/doi/10.1021/acsnano.6c13488>)
 
 ### 2026 동계 공개 과제는?
 

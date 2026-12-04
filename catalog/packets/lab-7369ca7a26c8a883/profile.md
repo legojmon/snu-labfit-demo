@@ -21,7 +21,7 @@
 
 ## 공개 이메일
 
--
+- [명예교수 공개 업무 메일 · kee@snu.ac.kr](<mailto:kee@snu.ac.kr>) · [출처](<https://aerospace.snu.ac.kr/research/laboratories>)
 
 ## 확인된 연구 주제
 

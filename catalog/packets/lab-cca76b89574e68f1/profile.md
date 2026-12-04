@@ -31,12 +31,12 @@
 ### P01. Very old firn air linked to strong density layering at Styx Glacier, coastal Victoria Land, East Antarctica
 
 - **발표 정보** 2019 · The Cryosphere · 공식 출처로 연결을 확인한 지도교수 연구성과
-- **원문 링크** [논문 페이지](<https://doi.org/10.5194/tc-13-2407-2019>)
-- **확인 근거** [논문 정보 또는 공개 초록](<https://api.crossref.org/works/10.5194/tc-13-2407-2019>)
+- **원문 링크** [논문 페이지](<https://doi.org/https://doi.org/10.5194/tc-13-2407-2019>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://tc.copernicus.org/articles/13/2407/2019/tc-13-2407-2019.html>)
 - **DOI** 10.5194/tc-13-2407-2019
 - **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-cca76b89574e68f1/paper-c2dec75df3f79d88.png>)
 
-**초록 요약** -
+**초록 요약** 남극 스틱스 빙하의 압축된 눈에서 약 93년 전 대기의 흔적을 확인했습니다. 연구진은 밀도가 다른 눈층이 발달하면 깊은 곳의 공기 교환이 줄어 해안에서도 오래된 대기를 보존할 수 있다고 설명했습니다.
 
 ### P02. High-Precision Measurement of N2O Concentration in Ice Cores
 

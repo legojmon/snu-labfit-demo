@@ -29,23 +29,23 @@
 
 ## 대표 논문
 
-### P01. Development and validation of the MCCI module in the SAFARI integrated severe accident analysis code
+### P01. Comparative evaluation of matrix-free implicit viscosity solvers for GPU-accelerated SPH simulation of highly viscous fluids
+
+- **발표 정보** 2025 · Computational Particle Mechanics · 연구실 공개 성과 목록
+- **원문 링크** [논문 페이지](<https://doi.org/10.1007/s40571-025-01071-3>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://snu.elsevierpure.com/en/publications/comparative-evaluation-of-matrix-free-implicit-viscosity-solvers-/>)
+- **DOI** 10.1007/s40571-025-01071-3
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-fc25b478bcada458/paper-674d8ec16046039a.png>)
+
+**초록 요약** 점성이 높은 유체를 모사하는 GPU 입자 시뮬레이션에서 수치해법을 비교했습니다. 유체 종류와 경계 조건이 달라질 때 수렴과 계산 시간이 어떻게 바뀌는지 여러 표준 문제에서 평가했습니다.
+
+### P02. Development and validation of the MCCI module in the SAFARI integrated severe accident analysis code
 
 - **발표 정보** 2026 · Nuclear Engineering and Technology · 연구실 공개 성과 목록
 - **원문 링크** [논문 페이지](<https://doi.org/10.1016/j.net.2025.103913>)
 - **확인 근거** [논문 정보 또는 공개 초록](<https://api.crossref.org/works/10.1016/j.net.2025.103913>)
 - **DOI** 10.1016/j.net.2025.103913
 - **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-fc25b478bcada458/paper-85c38131567d57d5.png>)
-
-**초록 요약** -
-
-### P02. Comparative evaluation of matrix-free implicit viscosity solvers for GPU-accelerated SPH simulation of highly viscous fluids
-
-- **발표 정보** 2025 · Computational Particle Mechanics · 연구실 공개 성과 목록
-- **원문 링크** [논문 페이지](<https://doi.org/10.1007/s40571-025-01071-3>)
-- **확인 근거** [논문 정보 또는 공개 초록](<https://api.crossref.org/works/10.1007/s40571-025-01071-3>)
-- **DOI** 10.1007/s40571-025-01071-3
-- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-fc25b478bcada458/paper-674d8ec16046039a.png>)
 
 **초록 요약** -
 
@@ -61,7 +61,7 @@
 
 ### 공개된 연구 주제는?
 
-공개 연구 사례 · Development and validation of the MCCI module in the SAFARI integrated severe accident analysis code · [근거](<https://api.crossref.org/works/10.1016/j.net.2025.103913>)
+공개 연구 사례 · Comparative evaluation of matrix-free implicit viscosity solvers for GPU-accelerated SPH simulation of highly viscous fluids · [근거](<https://snu.elsevierpure.com/en/publications/comparative-evaluation-of-matrix-free-implicit-viscosity-solvers-/>)
 
 ### 2026 동계 공개 과제는?
 

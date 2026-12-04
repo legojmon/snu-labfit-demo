@@ -27,7 +27,15 @@
 
 ## 대표 논문
 
--
+### P01. Absolute and Relative Relationships with Parents and Parents-In-Law and Their Associations with Marital closeness in Korea
+
+- **발표 정보** 2022 · Asian Women · 공식 출처로 연결을 확인한 지도교수 연구성과
+- **원문 링크** [논문 페이지](<https://doi.org/10.14431/aw.2022.12.38.4.113>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://snu.elsevierpure.com/en/publications/absolute-and-relative-relationships-with-parents-and-parents-in-l/>)
+- **DOI** 10.14431/aw.2022.12.38.4.113
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-f8e9ea1223105906/paper-38648510db242924.png>)
+
+**초록 요약** 서울 가족조사의 기혼 응답자 692명을 분석해 자신의 부모와 배우자의 부모에게 주고받는 도움·정서 교류가 부부 친밀도와 어떤 관계가 있는지 살폈습니다. 양가 관계의 균형과 친밀도 사이의 연관은 성별과 교류 유형에 따라 달랐습니다.
 
 ## 영상
 

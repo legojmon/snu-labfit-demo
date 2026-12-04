@@ -14,6 +14,7 @@
 
 - **S01** [소속·연구실 공개 목록](<https://physics.snu.ac.kr/research-faculty/faculty/fulltime>)
 - **S02** [연구실 홈페이지](<http://yoo.snu.ac.kr>)
+- **S03** [연구성과 확인 페이지](<https://iap.snu.ac.kr/activity/research?bbsidx=350&md=v>)
 - **교수사진** [이미지](<https://legojmon.github.io/snu-labfit-demo/catalog/media/sci/photo-2173cc0354497.webp>) · [출처](<https://physics.snu.ac.kr/webdata/faculty/fulltime/8a5ze96z5f2ze33z78az318zbc6za37z213z1c1z50.jpg>)
 - **학부생 공개 문의 창구** -
 
@@ -27,11 +28,19 @@
 
 ## 대표 논문
 
--
+### P01. Search for Periodic Time Variations of the Solar 8B Neutrino Flux between 1996 and 2018 in Super-Kamiokande
+
+- **발표 정보** 2024 · Physical Review Letters · 연구실 공개 성과 목록
+- **원문 링크** [논문 페이지](<https://doi.org/10.1103/PhysRevLett.132.241803>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.132.241803>)
+- **DOI** 10.1103/PhysRevLett.132.241803
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-843f10f5c27c4c5a/paper-26493ee695757b79.png>)
+
+**초록 요약** 슈퍼카미오칸데가 1996~2018년에 모은 태양 중성미자 자료에서 반복적인 변화가 있는지 조사했습니다. 지구 공전 궤도의 타원형에서 오는 연간 변화는 확인됐고, 그 밖에 통계적으로 뚜렷한 주기는 발견되지 않았습니다.
 
 ## 영상
 
--
+- [한국중성미자관측소(KNO) 공동연구 소개](<https://www.youtube.com/watch?v=fjBTb66gS-0>) · [출처](<https://yoo.snu.ac.kr/>)
 
 ## 공개 자료
 
@@ -41,7 +50,7 @@
 
 ### 공개된 연구 주제는?
 
--
+공개 연구 사례 · Search for Periodic Time Variations of the Solar 8B Neutrino Flux between 1996 and 2018 in Super-Kamiokande · [근거](<https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.132.241803>)
 
 ### 2026 동계 공개 과제는?
 

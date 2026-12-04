@@ -27,7 +27,15 @@
 
 ## 대표 논문
 
--
+### P01. Projection of temperature-related severe injuries under climate change: a nationwide study of South Korea
+
+- **발표 정보** 2025 · BMC Public Health · 공식 출처로 연결을 확인한 지도교수 연구성과
+- **원문 링크** [논문 페이지](<https://doi.org/10.1186/s12889-025-24844-0>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://link.springer.com/article/10.1186/s12889-025-24844-0>)
+- **DOI** 10.1186/s12889-025-24844-0
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-bff986bb08926a98/paper-280ff9a6bb1f0cf6.png>)
+
+**초록 요약** 전국 250개 지역의 기온과 중증손상 자료를 연결해 기온 관련 손상 위험을 분석하고, 기후 시나리오별 미래 부담을 추정했습니다. 전망에서는 특히 교통 및 물질 접촉으로 인한 손상 부담이 증가할 수 있다고 나타났습니다.
 
 ## 영상
 
@@ -41,7 +49,7 @@
 
 ### 공개된 연구 주제는?
 
--
+공개 연구 사례 · Projection of temperature-related severe injuries under climate change: a nationwide study of South Korea · [근거](<https://link.springer.com/article/10.1186/s12889-025-24844-0>)
 
 ### 2026 동계 공개 과제는?
 

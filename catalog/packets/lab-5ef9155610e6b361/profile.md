@@ -20,7 +20,7 @@
 
 ## 공개 이메일
 
--
+- [연구실 공식 문의 · jkchoe@snu.ac.kr](<mailto:jkchoe@snu.ac.kr>) · [출처](<https://set.snu.ac.kr/contact>)
 
 ## 확인된 연구 주제
 

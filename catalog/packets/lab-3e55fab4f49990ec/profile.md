@@ -18,7 +18,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · sckim@maxwell.snu.ac.kr](<mailto:sckim@maxwell.snu.ac.kr>) · [출처](<https://inmc.snu.ac.kr/snu__professor/%EA%B9%80%EC%84%B1%EC%B2%A0-%EA%B5%90%EC%88%98/>)
 
 ## 확인된 연구 주제
 

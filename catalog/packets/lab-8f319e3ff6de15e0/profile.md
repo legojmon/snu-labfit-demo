@@ -18,7 +18,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · heeeun.choi@snu.ac.kr](<mailto:heeeun.choi@snu.ac.kr>) · [출처](<https://clothing.snu.ac.kr/snu__professor/%EC%B5%9C%ED%9D%AC%EC%9D%80/>)
 
 ## 확인된 연구 주제
 

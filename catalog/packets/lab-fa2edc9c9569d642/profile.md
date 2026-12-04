@@ -28,7 +28,17 @@
 
 ## 대표 논문
 
-### P01. Fast and robust ancestry prediction using principal component analysis
+### P01. To weight or not to weight? The effect of selection bias in 3 large electronic health record-linked biobanks and recommendations for practice
+
+- **발표 정보** 2024 · Journal of the American Medical Informatics Association · 연구실 공개 성과 목록
+- **원문 링크** [논문 페이지](<https://doi.org/10.1093/jamia/ocae098>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://pmc.ncbi.nlm.nih.gov/articles/PMC11187425/>)
+- **DOI** 10.1093/jamia/ocae098
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-fa2edc9c9569d642/paper-2c6a8ad3d88e2f3a.png>)
+
+**초록 요약** 모집 방식이 서로 다른 세 의료기록 연계 바이오뱅크에서 표본 가중치가 분석에 미치는 영향을 비교했습니다. 가중치 적용으로 질환 유병률과 일부 연관성 추정치는 달라졌으나, 진단 자료의 전체 구조나 대규모 탐색 결과에는 변화가 적었습니다. 연구진은 분석 목적과 대표하려는 모집단을 먼저 정의할 것을 제안했습니다.
+
+### P02. Fast and robust ancestry prediction using principal component analysis
 
 - **발표 정보** 2019 · 연구실 공개 성과 목록
 - **원문 링크** [논문 페이지](<https://doi.org/10.1101/713172>)
@@ -38,7 +48,7 @@
 
 **초록 요약** -
 
-### P02. Scalable generalized linear mixed model for region-based association tests in large biobanks and cohorts
+### P03. Scalable generalized linear mixed model for region-based association tests in large biobanks and cohorts
 
 - **발표 정보** 2019 · 연구실 공개 성과 목록
 - **원문 링크** [논문 페이지](<https://doi.org/10.1101/583278>)
@@ -50,7 +60,7 @@
 
 ## 영상
 
--
+- [희귀 유전 변이의 통계적 연관성 분석 · 미시간대 생물통계학과 공개 세미나](<https://www.youtube.com/watch?v=9XheivCKBZk>) · [출처](<https://www.snu.ac.kr/about/winners/research/2025/688>)
 
 ## 공개 자료
 
@@ -60,7 +70,7 @@
 
 ### 공개된 연구 주제는?
 
-공개 연구 사례 · Fast and robust ancestry prediction using principal component analysis · [근거](<https://api.crossref.org/works/10.1101/713172>)
+공개 연구 사례 · To weight or not to weight? The effect of selection bias in 3 large electronic health record-linked biobanks and recommendations for practice · [근거](<https://pmc.ncbi.nlm.nih.gov/articles/PMC11187425/>)
 
 ### 2026 동계 공개 과제는?
 

@@ -19,7 +19,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · ykang12@snu.ac.kr](<mailto:ykang12@snu.ac.kr>) · [출처](<https://foodnutrition.snu.ac.kr/%EA%B8%80%EB%A1%9C%EB%B2%8C%EC%98%81%EC%96%91%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%97%B0%EA%B5%AC%EC%8B%A4/>)
 
 ## 확인된 연구 주제
 

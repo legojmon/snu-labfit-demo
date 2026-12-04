@@ -27,7 +27,15 @@
 
 ## 대표 논문
 
--
+### P01. Development of a technology tree using patent information
+
+- **발표 정보** 2024 · Advanced Engineering Informatics · 공식 출처로 연결을 확인한 지도교수 연구성과
+- **원문 링크** [논문 페이지](<https://doi.org/10.1016/j.aei.2023.102277>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://snu.elsevierpure.com/en/publications/development-of-a-technology-tree-using-patent-information/>)
+- **DOI** 10.1016/j.aei.2023.102277
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-66355285952bd0b4/paper-db9435e4fa14ebff.png>)
+
+**초록 요약** 특허 문서에서 기술이 수행하는 기능을 추출한 뒤 관련 기능을 묶어 기술의 계층 구조를 만들었습니다. 연구진은 특허의 군집, 문장 의미, 기능 간 연관성을 함께 분석해 전문가 판단에만 의존하던 기술 분류를 보완했습니다.
 
 ## 영상
 
@@ -41,7 +49,7 @@
 
 ### 공개된 연구 주제는?
 
--
+공개 연구 사례 · Development of a technology tree using patent information · [근거](<https://snu.elsevierpure.com/en/publications/development-of-a-technology-tree-using-patent-information/>)
 
 ### 2026 동계 공개 과제는?
 

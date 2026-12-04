@@ -21,7 +21,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · songyoung@snu.ac.kr](<mailto:songyoung@snu.ac.kr>) · [출처](<https://gses.snu.ac.kr/people/faculty/21>)
 
 ## 확인된 연구 주제
 
@@ -29,7 +29,17 @@
 
 ## 대표 논문
 
-### P01. Advancing climate justice for vulnerable groups: Optimizing spatial configuration of urban blue–green infrastructure to mitigate heat risks leveraging explainable machine learning
+### P01. Forest landscape connectivity to prioritize afforestation in urban ecosystems: Seoul as a case study
+
+- **발표 정보** 2023 · Urban Forestry and Urban Greening · 공식 출처로 연결을 확인한 지도교수 연구성과
+- **원문 링크** [논문 페이지](<https://doi.org/10.1016/j.ufug.2023.128122>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://snu.elsevierpure.com/en/publications/forest-landscape-connectivity-to-prioritize-afforestation-in-urba/>)
+- **DOI** 10.1016/j.ufug.2023.128122
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-11f61d968ebb51e5/paper-53e8b1e50bfe9af8.png>)
+
+**초록 요약** 서울의 숲 조각이 서로 연결되는 정도를 분석하고, 현재 보존 가치가 높은 곳과 앞으로 조림할 때 연결성 개선 효과가 큰 작은 후보지를 찾아냈습니다. 숲 면적과 함께 녹지 사이의 위치 관계를 고려하는 복원 방법을 제안했습니다.
+
+### P02. Advancing climate justice for vulnerable groups: Optimizing spatial configuration of urban blue–green infrastructure to mitigate heat risks leveraging explainable machine learning
 
 - **발표 정보** 2026 · Sustainable Cities and Society · 연구실 공개 성과 목록
 - **원문 링크** [논문 페이지](<https://doi.org/10.1016/j.scs.2026.107228>)
@@ -51,7 +61,7 @@
 
 ### 공개된 연구 주제는?
 
-공개 연구 사례 · Advancing climate justice for vulnerable groups: Optimizing spatial configuration of urban blue–green infrastructure to mitigate heat risks leveraging explainable machine learning · [근거](<https://api.crossref.org/works/10.1016/j.scs.2026.107228>)
+공개 연구 사례 · Forest landscape connectivity to prioritize afforestation in urban ecosystems: Seoul as a case study · [근거](<https://snu.elsevierpure.com/en/publications/forest-landscape-connectivity-to-prioritize-afforestation-in-urba/>)
 
 ### 2026 동계 공개 과제는?
 

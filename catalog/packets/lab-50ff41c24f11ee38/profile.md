@@ -18,7 +18,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · suhyun14@snu.ac.kr](<mailto:suhyun14@snu.ac.kr>) · [출처](<https://clothing.snu.ac.kr/snu__professor/%EC%9D%B4%EC%88%98%ED%98%84/>)
 
 ## 확인된 연구 주제
 
@@ -26,7 +26,15 @@
 
 ## 대표 논문
 
--
+### P01. A sustainable framework for advancing circular practices for polyethylene terephthalate textiles: optimized recycling of depolymerization byproducts and LCA validation
+
+- **발표 정보** 2025 · RSC Advances · 공식 출처로 연결을 확인한 지도교수 연구성과
+- **원문 링크** [논문 페이지](<https://doi.org/10.1039/d5ra00572h>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://snu.elsevierpure.com/en/publications/a-sustainable-framework-for-advancing-circular-practices-for-poly/>)
+- **DOI** 10.1039/d5ra00572h
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-50ff41c24f11ee38/paper-367fca2e379243ef.png>)
+
+**초록 요약** 폴리에스터 폐직물을 처리하고 남는 부산물을 별도로 버리지 않고 새 소재의 원료로 활용하는 방법을 비교했습니다. 전과정평가에서는 부산물 활용을 늘린 시나리오의 환경 부담이 상대적으로 낮게 나타났습니다.
 
 ## 영상
 
@@ -40,7 +48,7 @@
 
 ### 공개된 연구 주제는?
 
--
+공개 연구 사례 · A sustainable framework for advancing circular practices for polyethylene terephthalate textiles: optimized recycling of depolymerization byproducts and LCA validation · [근거](<https://snu.elsevierpure.com/en/publications/a-sustainable-framework-for-advancing-circular-practices-for-poly/>)
 
 ### 2026 동계 공개 과제는?
 

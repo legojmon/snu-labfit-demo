@@ -32,11 +32,11 @@
 
 - **발표 정보** 2019 · Scientific Reports · 공식 출처로 연결을 확인한 지도교수 연구성과
 - **원문 링크** [논문 페이지](<https://doi.org/10.1038/s41598-019-51719-3>)
-- **확인 근거** [논문 정보 또는 공개 초록](<https://api.crossref.org/works/10.1038/s41598-019-51719-3>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://www.nature.com/articles/s41598-019-51719-3>)
 - **DOI** 10.1038/s41598-019-51719-3
 - **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-319bb9fca53d534c/paper-4d686e93c012be0d.png>)
 
-**초록 요약** -
+**초록 요약** 한반도 남동부 단층 주변 지하수와 온천의 기체 성분을 헬륨·탄소 동위원소로 분석했습니다. 여러 시료에서 맨틀 기원의 기체 신호가 나타나, 일부 단층이 깊은 곳의 유체 이동 경로가 될 수 있다고 제안했습니다.
 
 ### P02. Incipient rifting accompanied by the release of subcontinental lithospheric mantle volatiles in the Magadi and Natron basin, East Africa
 

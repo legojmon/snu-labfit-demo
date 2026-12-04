@@ -27,7 +27,15 @@
 
 ## 대표 논문
 
--
+### P01. Source apportionment and oxidative potential of PM1 and PM2.5 in Seoul, South Korea
+
+- **발표 정보** 2026 · Environment International · 공식 출처로 연결을 확인한 지도교수 연구성과
+- **원문 링크** [논문 페이지](<https://doi.org/10.1016/j.envint.2025.110010>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://snu.elsevierpure.com/en/publications/source-apportionment-and-oxidative-potential-of-pmsub1sub-and-pms/>)
+- **DOI** 10.1016/j.envint.2025.110010
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-c089664e2c6cc6d5/paper-d3008d8aafc335eb.png>)
+
+**초록 요약** 서울에서 측정한 크기별 미세입자의 성분과 발생원을 비교했습니다. 같은 질량에서 더 작은 PM1의 산화잠재력이 높았고, 추운 계절에는 바이오매스 연소가 두 입자 크기 모두의 산화잠재력에 큰 영향을 준 것으로 분석했습니다.
 
 ## 영상
 
@@ -41,7 +49,7 @@
 
 ### 공개된 연구 주제는?
 
--
+공개 연구 사례 · Source apportionment and oxidative potential of PM1 and PM2.5 in Seoul, South Korea · [근거](<https://snu.elsevierpure.com/en/publications/source-apportionment-and-oxidative-potential-of-pmsub1sub-and-pms/>)
 
 ### 2026 동계 공개 과제는?
 

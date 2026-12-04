@@ -19,7 +19,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · fanchenglin@snu.ac.kr](<mailto:fanchenglin@snu.ac.kr>) · [출처](<https://cse.snu.ac.kr/ko/people/faculty/161>)
 
 ## 확인된 연구 주제
 
@@ -27,7 +27,14 @@
 
 ## 대표 논문
 
--
+### P01. Learning Augmented Graph k-Clustering
+
+- **발표 정보** 2025 · Proceedings of Machine Learning Research · 공식 출처로 연결을 확인한 지도교수 연구성과
+- **원문 링크** [논문 페이지](<https://proceedings.mlr.press/v291/fan25a.html>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://proceedings.mlr.press/v291/fan25a.html>)
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-5f7ca4da30b29446/paper-07446827359e3c11.png>)
+
+**초록 요약** 학습 모델의 도움을 받는 군집화 기법을 그래프처럼 일반적인 거리 구조의 자료로 확장했습니다. 집단 크기를 미리 정하기 어렵거나 집단별 데이터 수가 크게 다른 경우에도 적용할 수 있도록 가정을 완화하고, 일정 정확도에 필요한 질의 수의 이론적 한계를 제시했습니다.
 
 ## 영상
 

@@ -28,23 +28,23 @@
 
 ## 대표 논문
 
-### P01. Biochar-grafted jute fibers reinforced polyurethane composite foams with tortuous multidimensional poroacoustic pathways
+### P01. Chirality-selective optical transport of nanoparticles in the evanescent field of a nanofibre
+
+- **발표 정보** 2026 · Nature Communications · 연구실 공개 성과 목록
+- **원문 링크** [논문 페이지](<https://doi.org/10.1038/s41467-026-71585-8>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://www.nature.com/articles/s41467-026-71585-8>)
+- **DOI** 10.1038/s41467-026-71585-8
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-b018877c2c9ae5fe/paper-501da197467e39cd.png>)
+
+**초록 요약** 나노 광섬유 주변의 빛을 이용해 서로 거울상인 나노입자의 움직임을 구분했습니다. 원편광 방향에 따라 입자의 이동 속도가 달라졌으며, 반대 방향으로 진행하는 빛을 함께 써 약 100nm 크기의 입자들을 선택적으로 옮겼습니다.
+
+### P02. Biochar-grafted jute fibers reinforced polyurethane composite foams with tortuous multidimensional poroacoustic pathways
 
 - **발표 정보** 2026 · Composites Part A: Applied Science and Manufacturing · 연구실 공개 성과 목록
 - **원문 링크** [논문 페이지](<https://doi.org/10.1016/j.compositesa.2026.109709>)
 - **확인 근거** [논문 정보 또는 공개 초록](<https://api.crossref.org/works/10.1016/j.compositesa.2026.109709>)
 - **DOI** 10.1016/j.compositesa.2026.109709
 - **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-b018877c2c9ae5fe/paper-33376a6a2d2e3c97.png>)
-
-**초록 요약** -
-
-### P02. Chirality-selective optical transport of nanoparticles in the evanescent field of a nanofibre
-
-- **발표 정보** 2026 · Nature Communications · 연구실 공개 성과 목록
-- **원문 링크** [논문 페이지](<https://doi.org/10.1038/s41467-026-71585-8>)
-- **확인 근거** [논문 정보 또는 공개 초록](<https://api.crossref.org/works/10.1038/s41467-026-71585-8>)
-- **DOI** 10.1038/s41467-026-71585-8
-- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-b018877c2c9ae5fe/paper-501da197467e39cd.png>)
 
 **초록 요약** -
 
@@ -60,7 +60,7 @@
 
 ### 공개된 연구 주제는?
 
-공개 연구 사례 · Biochar-grafted jute fibers reinforced polyurethane composite foams with tortuous multidimensional poroacoustic pathways · [근거](<https://api.crossref.org/works/10.1016/j.compositesa.2026.109709>)
+공개 연구 사례 · Chirality-selective optical transport of nanoparticles in the evanescent field of a nanofibre · [근거](<https://www.nature.com/articles/s41467-026-71585-8>)
 
 ### 2026 동계 공개 과제는?
 

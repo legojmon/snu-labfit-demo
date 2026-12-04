@@ -29,7 +29,17 @@
 
 ## 대표 논문
 
-### P01. Probing Ambient Co-Presence as Social Infrastructure: First Encounters with Connected Rooms
+### P01. SpatialBlend: Relational Reconstruction for Cross-Space Presence in Heterogeneous Spaces
+
+- **발표 정보** 2026 · Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology · 연구실 공개 성과 목록
+- **원문 링크** [논문 페이지](<https://doi.org/10.1145/3830398.3830690>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://github.com/snuhcs/spatialblend>)
+- **DOI** 10.1145/3830398.3830690
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-d1ce10211cd785be/paper-e0ebc27bc8ab2fb5.png>)
+
+**초록 요약** 서로 모양이 다른 방에 있는 사람들이 아바타를 매개로 함께 움직이고 물건을 주고받을 수 있도록 두 공간의 관계를 맞췄습니다. 사용자는 서로 다른 방에 머물면서도 상대 아바타의 행동을 더 연속적으로 이해했습니다.
+
+### P02. Probing Ambient Co-Presence as Social Infrastructure: First Encounters with Connected Rooms
 
 - **발표 정보** 2026 · Proceedings of the 2026 ACM Sustainability Week · 연구실 공개 성과 목록
 - **원문 링크** [논문 페이지](<https://doi.org/10.1145/3765611.3815495>)
@@ -39,19 +49,9 @@
 
 **초록 요약** -
 
-### P02. SpatialBlend: Relational Reconstruction for Cross-Space Presence in Heterogeneous Spaces
-
-- **발표 정보** 2026 · Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology · 연구실 공개 성과 목록
-- **원문 링크** [논문 페이지](<https://doi.org/10.1145/3830398.3830690>)
-- **확인 근거** [논문 정보 또는 공개 초록](<https://api.crossref.org/works/10.1145/3830398.3830690>)
-- **DOI** 10.1145/3830398.3830690
-- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-d1ce10211cd785be/paper-e0ebc27bc8ab2fb5.png>)
-
-**초록 요약** -
-
 ## 영상
 
--
+- [SpatialBlend Demo Video](<https://www.youtube.com/watch?v=3TWBkZOWY_4>) · [출처](<https://github.com/snuhcs/spatialblend>)
 
 ## 공개 자료
 

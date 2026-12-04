@@ -33,11 +33,11 @@
 
 - **발표 정보** 2026 · Computer Methods in Applied Mechanics and Engineering · 연구실 공개 성과 목록
 - **원문 링크** [논문 페이지](<https://doi.org/10.1016/j.cma.2026.118864>)
-- **확인 근거** [논문 정보 또는 공개 초록](<https://api.crossref.org/works/10.1016/j.cma.2026.118864>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://www.sciencedirect.com/science/article/pii/S0045782526001386>)
 - **DOI** 10.1016/j.cma.2026.118864
 - **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-1d4d874844f0e3f7/paper-190448004dd8a0e8.png>)
 
-**초록 요약** -
+**초록 요약** 단단히 다져진 눈이 전단을 받으면 손상되고 압축되면 강성의 일부를 회복하는 현상을 큰 변형까지 고려하는 모형에 담았습니다. 수치 압축시험과 눈을 날로 절삭하는 모의시험에서 모형을 확인했으며, 겨울철 타이어와 눈의 접촉을 분석하는 데 활용할 수 있습니다.
 
 ## 영상
 
@@ -51,7 +51,7 @@
 
 ### 공개된 연구 주제는?
 
-공개 연구 사례 · A damage–healing finite-strain Cam-Clay model for hard-packed snow · [근거](<https://api.crossref.org/works/10.1016/j.cma.2026.118864>)
+공개 연구 사례 · A damage–healing finite-strain Cam-Clay model for hard-packed snow · [근거](<https://www.sciencedirect.com/science/article/pii/S0045782526001386>)
 
 ### 2026 동계 공개 과제는?
 

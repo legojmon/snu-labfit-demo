@@ -14,12 +14,13 @@
 
 - **S01** [소속·연구실 공개 목록](<https://convergence.snu.ac.kr/laboratory/>)
 - **S02** [연구실 홈페이지](<https://snu-marg.notion.site/>)
+- **S03** [연구성과 확인 페이지](<https://ismir2023program.ismir.net/static/posters/165.pdf>)
 - **교수사진** [이미지](<https://legojmon.github.io/snu-labfit-demo/catalog/media/sci/photo-d7e119b28a24b.webp>) · [출처](<https://convergence.snu.ac.kr/wp-content/uploads/sites/214/2023/10/%EC%9D%B4%EA%B5%90%EA%B5%AC%EA%B5%90%EC%88%98%EB%8B%98.jpg>)
 - **학부생 공개 문의 창구** -
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · kglee@snu.ac.kr](<mailto:kglee@snu.ac.kr>) · [출처](<https://convergence.snu.ac.kr/professor/>)
 
 ## 확인된 연구 주제
 
@@ -27,7 +28,15 @@
 
 ## 대표 논문
 
--
+### P01. Towards a New Interface for Music Listening: A User Experience Study on YouTube
+
+- **발표 정보** 2023 · Proceedings of ISMIR 2023 · 연구실 공개 성과 목록
+- **원문 링크** [논문 페이지](<https://doi.org/10.5281/zenodo.10265333>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://archives.ismir.net/ismir2023/paper/000058.pdf>)
+- **DOI** 10.5281/zenodo.10265333
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-d0cfef3f25f4fddb/paper-395c975c76d026aa.png>)
+
+**초록 요약** 음악 청취에 유튜브를 쓰는 대학생과의 인터뷰에서 폭넓은 음악 선택과 영상·댓글의 정보가 사용자에게 중요하다는 점을 확인했습니다. 조사 결과를 토대로 음악과 영상 전환, 재생목록 탐색, 검색을 함께 다루는 화면을 설계했습니다.
 
 ## 영상
 
@@ -41,7 +50,7 @@
 
 ### 공개된 연구 주제는?
 
--
+공개 연구 사례 · Towards a New Interface for Music Listening: A User Experience Study on YouTube · [근거](<https://archives.ismir.net/ismir2023/paper/000058.pdf>)
 
 ### 2026 동계 공개 과제는?
 

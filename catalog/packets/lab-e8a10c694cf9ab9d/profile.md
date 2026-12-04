@@ -27,7 +27,15 @@
 
 ## 대표 논문
 
--
+### P01. Feasibility and Preliminary Efficacy of a “Sit Less” Program Leveraging Fitbit Tracking and Tailored Text Messages in Cardiometabolic Disease: Findings From 2 Parallel Randomized Controlled Trials in Coronary Artery Disease and Type 2 Diabetes
+
+- **발표 정보** 2026 · JMIR mHealth and uHealth · 공식 출처로 연결을 확인한 지도교수 연구성과
+- **원문 링크** [논문 페이지](<https://doi.org/10.2196/56497>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://mhealth.jmir.org/2026/1/e56497>)
+- **DOI** 10.2196/56497
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-e8a10c694cf9ab9d/paper-ca0c110d3b690951.png>)
+
+**초록 요약** 심혈관·대사질환 참가자가 웨어러블과 맞춤 문자를 활용해 앉아 있는 시간을 줄이는 프로그램을 평가했습니다. 참여율과 만족도는 높았지만, 앉아 있는 시간의 집단 간 차이는 작은 표본에서 통계적으로 뚜렷하지 않았습니다.
 
 ## 영상
 
@@ -41,7 +49,7 @@
 
 ### 공개된 연구 주제는?
 
--
+공개 연구 사례 · Feasibility and Preliminary Efficacy of a “Sit Less” Program Leveraging Fitbit Tracking and Tailored Text Messages in Cardiometabolic Disease: Findings From 2 Parallel Randomized Controlled Trials in Coronary Artery Disease and Type 2 Diabetes · [근거](<https://mhealth.jmir.org/2026/1/e56497>)
 
 ### 2026 동계 공개 과제는?
 

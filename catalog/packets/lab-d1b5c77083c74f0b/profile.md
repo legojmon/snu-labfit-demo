@@ -31,7 +31,7 @@
 
 ## 영상
 
--
+- [서울대 마이크로 유체역학 및 소프트매터 연구실](<https://www.youtube.com/watch?v=ixwrZd-1Bo0>) · [출처](<https://www.youtube.com/channel/UC-_GLmaV452rjKMO2E5D0jw/videos>)
 
 ## 공개 자료
 

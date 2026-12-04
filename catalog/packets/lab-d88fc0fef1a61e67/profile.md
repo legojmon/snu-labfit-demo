@@ -19,7 +19,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · sye@snu.ac.kr](<mailto:sye@snu.ac.kr>) · [출처](<https://convergence.snu.ac.kr/professor/>)
 
 ## 확인된 연구 주제
 
@@ -31,7 +31,7 @@
 
 ## 영상
 
--
+- [방융 RPLab 예성준교수님 홍보 20170908](<https://www.youtube.com/watch?v=-K7Se0ckcho>) · [출처](<https://convergence.snu.ac.kr/laboratory/rp_lab/>)
 
 ## 공개 자료
 

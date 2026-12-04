@@ -32,7 +32,7 @@
 
 ## 영상
 
--
+- [동력공학연구실민경덕 교수님 동영상](<https://www.youtube.com/watch?v=zvoo77T0z-k>) · [출처](<https://www.youtube.com/channel/UC-_GLmaV452rjKMO2E5D0jw/videos>)
 
 ## 공개 자료
 

@@ -33,11 +33,11 @@
 
 - **발표 정보** 2026 · Advanced Materials · 연구실 공개 성과 목록
 - **원문 링크** [논문 페이지](<https://doi.org/10.1002/adma.202522703>)
-- **확인 근거** [논문 정보 또는 공개 초록](<https://api.crossref.org/works/10.1002/adma.202522703>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.202522703>)
 - **DOI** 10.1002/adma.202522703
 - **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-4c1f7d4147eea04b/paper-c796c37428505df7.png>)
 
-**초록 요약** -
+**초록 요약** 수전해 장치의 산성 환경에서 코발트 산화물 촉매가 열화되는 문제를 다뤘습니다. 촉매 구조에 백금이 있을 때 코발트가 덜 용출되고 구조가 더 오래 유지됐으며, 논문의 시험 조건에서 1,000시간 이상 안정적으로 작동했습니다.
 
 ### P02. Design Principles for Non-Iridium-Based Oxygen Evolution Catalysts in Proton Exchange Membrane Water Electrolyzers
 
@@ -61,7 +61,7 @@
 
 ### 공개된 연구 주제는?
 
-공개 연구 사례 · Corrosion‐Inspired Stabilization of Cobalt Oxide Catalysts via Platinum‐Mediated Redox Buffering for Proton Exchange Membrane Water Electrolysis · [근거](<https://api.crossref.org/works/10.1002/adma.202522703>)
+공개 연구 사례 · Corrosion‐Inspired Stabilization of Cobalt Oxide Catalysts via Platinum‐Mediated Redox Buffering for Proton Exchange Membrane Water Electrolysis · [근거](<https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.202522703>)
 
 ### 2026 동계 공개 과제는?
 

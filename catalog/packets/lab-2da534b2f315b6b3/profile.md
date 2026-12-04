@@ -18,7 +18,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · dkkim@snu.ac.kr](<mailto:dkkim@snu.ac.kr>) · [출처](<https://foodnutrition.snu.ac.kr/%EC%8B%9D%ED%92%88%EB%AF%B8%EC%83%9D%EB%AC%BC%EC%A0%95%EB%B0%80%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%97%B0%EA%B5%AC%EC%8B%A4/>)
 
 ## 확인된 연구 주제
 

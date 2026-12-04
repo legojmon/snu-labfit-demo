@@ -18,7 +18,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · kingkem2@snu.ac.kr](<mailto:kingkem2@snu.ac.kr>) · [출처](<https://clothing.snu.ac.kr/snu__professor/%EC%A0%84%EC%9E%AC%ED%9B%88/>)
 
 ## 확인된 연구 주제
 

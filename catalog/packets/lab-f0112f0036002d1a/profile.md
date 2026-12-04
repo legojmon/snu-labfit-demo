@@ -18,7 +18,7 @@
 
 ## 공개 이메일
 
--
+- [연구실 운영 담당 공개 업무 메일 · hj1357@snu.ac.kr](<mailto:hj1357@snu.ac.kr>) · [출처](<https://naoe.snu.ac.kr/about/people/staff>)
 
 ## 확인된 연구 주제
 

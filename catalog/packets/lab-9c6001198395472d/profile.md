@@ -18,7 +18,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · yulee3@snu.ac.kr](<mailto:yulee3@snu.ac.kr>) · [출처](<https://clothing.snu.ac.kr/snu__professor/%EC%9D%B4%EC%9C%A0%EB%A6%AC/>)
 
 ## 확인된 연구 주제
 
@@ -26,7 +26,15 @@
 
 ## 대표 논문
 
--
+### P01. Consumers’ value and risk perceptions of circular fashion: Comparison between secondhand, upcycled, and recycled clothing
+
+- **발표 정보** 2021 · Sustainability · 공식 출처로 연결을 확인한 지도교수 연구성과
+- **원문 링크** [논문 페이지](<https://doi.org/10.3390/su13031208>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://www.mdpi.com/2071-1050/13/3/1208>)
+- **DOI** 10.3390/su13031208
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-9c6001198395472d/paper-dac08118d7c2055c.png>)
+
+**초록 요약** 한국의 20~30대 소비자 850명을 대상으로 중고·업사이클·재활용 의류에 대한 태도를 비교했습니다. 제품이 주는 감정적 가치의 영향이 가장 컸고, 경제적 위험과 성능 위험은 제품 태도에 유의한 영향을 보이지 않았습니다.
 
 ## 영상
 
@@ -40,7 +48,7 @@
 
 ### 공개된 연구 주제는?
 
--
+공개 연구 사례 · Consumers’ value and risk perceptions of circular fashion: Comparison between secondhand, upcycled, and recycled clothing · [근거](<https://www.mdpi.com/2071-1050/13/3/1208>)
 
 ### 2026 동계 공개 과제는?
 

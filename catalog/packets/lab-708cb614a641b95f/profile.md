@@ -30,7 +30,8 @@
 
 ## 영상
 
--
+- [대표 연구 시연 · 들어 올리는 동작을 돕는 착용형 로봇](<https://www.youtube.com/watch?v=j5ux5VdPIjE>) · [출처](<https://sports.snu.ac.kr/%EC%8A%A4%ED%8F%AC%EC%B8%A0%EA%B3%B5%ED%95%99%EC%97%B0%EA%B5%AC%EC%8B%A4/>)
+- [대표 연구 시연 · 쥐는 동작을 보조하는 로봇 장갑](<https://www.youtube.com/watch?v=rultnG-gPSQ>) · [출처](<https://sports.snu.ac.kr/%EC%8A%A4%ED%8F%AC%EC%B8%A0%EA%B3%B5%ED%95%99%EC%97%B0%EA%B5%AC%EC%8B%A4/>)
 
 ## 공개 자료
 

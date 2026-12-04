@@ -19,7 +19,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · dkim24@snu.ac.kr](<mailto:dkim24@snu.ac.kr>) · [출처](<https://techa.snu.ac.kr/member/%EA%B9%80%EB%8F%99%ED%98%B8/>)
 
 ## 확인된 연구 주제
 

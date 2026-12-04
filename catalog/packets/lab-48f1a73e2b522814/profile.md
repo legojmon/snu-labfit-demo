@@ -14,6 +14,7 @@
 
 - **S01** [소속·연구실 공개 목록](<https://gsds.snu.ac.kr/people/faculty/>)
 - **S02** [연구실 홈페이지](<https://www.snu-laal.com>)
+- **S03** [연구성과 확인 페이지](<https://snu-laal.com/publications.html>)
 - **교수사진** [이미지](<https://legojmon.github.io/snu-labfit-demo/catalog/media/sci/photo-1e19c6fecd523.webp>) · [출처](<https://gsds.snu.ac.kr/wp-content/uploads/2023/02/j14.jpg>)
 - **연구실로고** [이미지](<https://legojmon.github.io/snu-labfit-demo/catalog/media/sci/logo-5474314a20103.webp>) · [출처](<https://snu-laal.com/assets/laal-logo-blue.png>)
 - **학부생 공개 문의 창구** -
@@ -28,11 +29,19 @@
 
 ## 대표 논문
 
--
+### P01. Mitigating Hallucination in Abstractive Summarization with Domain-Conditional Mutual Information
+
+- **발표 정보** 2024 · Findings of NAACL 2024 · 공식 출처로 연결을 확인한 지도교수 연구성과
+- **원문 링크** [논문 페이지](<https://aclanthology.org/2024.findings-naacl.117/>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://aclanthology.org/2024.findings-naacl.117/>)
+- **DOI** 10.18653/v1/2024.findings-naacl.117
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-48f1a73e2b522814/paper-32819afd4d9aa622.png>)
+
+**초록 요약** 생성형 요약에서 주제에 어울리지만 원문에는 없는 정보가 들어가는 문제를 조사했습니다. 요약 후보 단어가 해당 주제에서 일반적으로 나올 가능성과 원문을 읽었을 때 나올 가능성을 비교하는 생성 방식을 제안했습니다. XSum 실험에서는 요약이 원문에 충실하고 관련성이 높은 방향으로 개선됐습니다.
 
 ## 영상
 
--
+- [생성형 요약의 환각 완화 연구 발표 · NAACL 2024](<https://aclanthology.org/2024.findings-naacl.117.mp4>) · [출처](<https://aclanthology.org/2024.findings-naacl.117/>)
 
 ## 공개 자료
 
@@ -42,7 +51,7 @@
 
 ### 공개된 연구 주제는?
 
--
+공개 연구 사례 · Mitigating Hallucination in Abstractive Summarization with Domain-Conditional Mutual Information · [근거](<https://aclanthology.org/2024.findings-naacl.117/>)
 
 ### 2026 동계 공개 과제는?
 

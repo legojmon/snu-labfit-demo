@@ -18,7 +18,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · chooho@snu.ac.kr](<mailto:chooho@snu.ac.kr>) · [출처](<https://clothing.snu.ac.kr/snu__professor/%EC%B6%94%ED%98%B8%EC%A0%95/>)
 
 ## 확인된 연구 주제
 

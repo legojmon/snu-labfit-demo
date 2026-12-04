@@ -19,7 +19,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · yumil@snu.ac.kr](<mailto:yumil@snu.ac.kr>) · [출처](<https://gses.snu.ac.kr/people/faculty/19>)
 
 ## 확인된 연구 주제
 

@@ -14,6 +14,7 @@
 
 - **S01** [소속·연구실 공개 목록](<https://gsds.snu.ac.kr/people/faculty/>)
 - **S02** [연구실 홈페이지](<https://thunder.snu.ac.kr>)
+- **S03** [연구성과 확인 페이지](<https://iclr.cc/media/iclr-2026/Slides/10009987.pdf>)
 - **교수사진** [이미지](<https://legojmon.github.io/snu-labfit-demo/catalog/media/sci/photo-deee108cdc7b5.webp>) · [출처](<https://gsds.snu.ac.kr/wp-content/uploads/2023/02/%EC%9D%B4%EC%9E%AC%EC%A7%84-2.jpg>)
 - **학부생 공개 문의 창구** -
 
@@ -27,11 +28,28 @@
 
 ## 대표 논문
 
--
+### P01. Choices Speak Louder than Questions
+
+- **발표 정보** 2026 · ICLR 2026 · 연구실 공개 성과 목록
+- **원문 링크** [논문 페이지](<https://openreview.net/forum?id=LzpzC4gd4G>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://proceedings.iclr.cc/paper_files/paper/2026/hash/7ae2b0eedc560e3afbffd68445b8a220-Abstract-Conference.html>)
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-022766bbb650d05a/paper-da7dabeccbc9e7cd.png>)
+
+**초록 요약** 언어 모델의 객관식 정답률이 문항 이해를 제대로 반영하는지 검토했습니다. 보기의 겉모습만 바꿔도 기존 평가 점수가 달라지자, 질문을 제공했을 때 정답 선택 확률이 얼마나 달라지는지 측정하는 지표를 제안했습니다. 여러 문항 형식에서 이 지표가 보기 변화에 더 안정적이었습니다.
+
+### P02. SPipe: Hybrid GPU and CPU Pipeline for Training LLMs under Memory Pressure
+
+- **발표 정보** 2025 · IEEE PACT 2025 · 공식 출처로 연결을 확인한 지도교수 연구성과
+- **원문 링크** [논문 페이지](<https://doi.org/10.1109/PACT65351.2025.00014>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://snu.elsevierpure.com/en/publications/spipe-hybrid-gpu-and-cpu-pipeline-for-training-llms-under-memory-/>)
+- **DOI** 10.1109/PACT65351.2025.00014
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-022766bbb650d05a/paper-ec6badd923a49351.png>)
+
+**초록 요약** GPU 메모리에 모델 전체를 올리기 어려운 환경에서 학습을 진행하는 방법을 다룹니다. GPU의 계산 공백과 CPU 사이에 데이터를 옮기는 비용을 줄이도록 두 장치의 작업을 나눴습니다. 여러 모델 크기와 장비 구성을 사용한 실험에서 기존 비교 방식보다 처리 속도가 약 1.26배 빨랐습니다.
 
 ## 영상
 
--
+- [객관식 문항 이해 평가 연구 발표 · ICLR 2026](<https://slideslive.com/39062027/choices-speak-louder-than-questions>) · [출처](<https://iclr.cc/virtual/2026/poster/10009987>)
 
 ## 공개 자료
 
@@ -41,7 +59,7 @@
 
 ### 공개된 연구 주제는?
 
--
+공개 연구 사례 · Choices Speak Louder than Questions · [근거](<https://proceedings.iclr.cc/paper_files/paper/2026/hash/7ae2b0eedc560e3afbffd68445b8a220-Abstract-Conference.html>)
 
 ### 2026 동계 공개 과제는?
 

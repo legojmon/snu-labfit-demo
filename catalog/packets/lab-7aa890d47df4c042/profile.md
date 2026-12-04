@@ -19,7 +19,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · changsoon@snu.ac.kr](<mailto:changsoon@snu.ac.kr>) · [출처](<https://convergence.snu.ac.kr/professor/>)
 
 ## 확인된 연구 주제
 
@@ -27,15 +27,15 @@
 
 ## 대표 논문
 
-### P01. Circular‐Polarization‐Sensitive Organic Photodetectors with a Chiral Nanopatterned Electrode Inverse‐Designed by Genetic Algorithm
+### P01. Circular-Polarization-Sensitive Organic Photodetectors with a Chiral Nanopatterned Electrode Inverse-Designed by Genetic Algorithm
 
 - **발표 정보** 2026 · Advanced Functional Materials · 연구실 공개 성과 목록
 - **원문 링크** [논문 페이지](<https://doi.org/10.1002/adfm.202522405>)
-- **확인 근거** [논문 정보 또는 공개 초록](<https://api.crossref.org/works/10.1002/adfm.202522405>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://snu.elsevierpure.com/en/publications/circular-polarization-sensitive-organic-photodetectors-with-a-chi/>)
 - **DOI** 10.1002/adfm.202522405
 - **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-7aa890d47df4c042/paper-31379a3b5aa8fcdf.png>)
 
-**초록 요약** -
+**초록 요약** 유기 광검출기가 좌·우 원편광을 더 잘 구분할 수 있도록 전극의 미세 패턴을 탐색했습니다. 제작한 소자에서 원편광에 따른 응답 차이를 확인했고, 실제 소자의 형상이 이상적인 모형과 다를 때 최대 응답 파장이 이동하는 현상을 설명했습니다.
 
 ### P02. Moisture-Dependent Leakage Current Behavior of Photo-Imageable Dielectric (PID)-Based Redistribution Layers (RDLs)
 
@@ -59,7 +59,7 @@
 
 ### 공개된 연구 주제는?
 
-공개 연구 사례 · Circular‐Polarization‐Sensitive Organic Photodetectors with a Chiral Nanopatterned Electrode Inverse‐Designed by Genetic Algorithm · [근거](<https://api.crossref.org/works/10.1002/adfm.202522405>)
+공개 연구 사례 · Circular-Polarization-Sensitive Organic Photodetectors with a Chiral Nanopatterned Electrode Inverse-Designed by Genetic Algorithm · [근거](<https://snu.elsevierpure.com/en/publications/circular-polarization-sensitive-organic-photodetectors-with-a-chi/>)
 
 ### 2026 동계 공개 과제는?
 

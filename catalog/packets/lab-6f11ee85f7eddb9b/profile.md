@@ -32,7 +32,7 @@
 
 ## 영상
 
--
+- [Hyeongjun Noh: Mastering the Artifical Sun with Artificial Intelligence](<https://www.youtube.com/watch?v=5SrffJGCu20>) · [출처](<https://nucleng.snu.ac.kr/research/graduate?bbsidx=23949&md=v>)
 
 ## 공개 자료
 

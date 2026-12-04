@@ -31,7 +31,9 @@
 
 ## 영상
 
--
+- [연구 해설 · 영구동토층 탄소순환과 토양수분](<https://www.youtube.com/watch?v=ULbrjMLw9GE>) · [출처](<https://climate.snu.ac.kr/ko/videos.html>)
+- [연구 해설 · 대서양 해류 약화와 북대서양 염분 변동](<https://www.youtube.com/watch?v=WlgWxzR8o6Y>) · [출처](<https://climate.snu.ac.kr/ko/videos.html>)
+- [연구 해설 · 지구온난화와 엘니뇨](<https://www.youtube.com/watch?v=n8xFW4A_Oc8>) · [출처](<https://climate.snu.ac.kr/ko/videos.html>)
 
 ## 공개 자료
 

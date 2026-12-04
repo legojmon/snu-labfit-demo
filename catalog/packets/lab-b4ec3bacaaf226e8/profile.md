@@ -18,7 +18,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · leex3140@snu.ac.kr](<mailto:leex3140@snu.ac.kr>) · [출처](<https://clothing.snu.ac.kr/snu__professor/%EC%9D%B4%EC%A3%BC%EC%98%81/>)
 
 ## 확인된 연구 주제
 
@@ -26,11 +26,19 @@
 
 ## 대표 논문
 
--
+### P01. Thermal effects of rayon and polyester hijabs in warm-humid and hot-dry environments
+
+- **발표 정보** 2024 · Fashion and Textiles · 공식 출처로 연결을 확인한 지도교수 연구성과
+- **원문 링크** [논문 페이지](<https://doi.org/10.1186/s40691-024-00374-y>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://snu.elsevierpure.com/en/publications/thermal-effects-of-rayon-and-polyester-hijabs-in-warm-humid-and-h/>)
+- **DOI** 10.1186/s40691-024-00374-y
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-b4ec3bacaaf226e8/paper-f6a707fa0b107693.png>)
+
+**초록 요약** 같은 환경 열부하 수준에서 레이온·폴리에스터 히잡을 착용한 참가자들의 생리 반응과 열쾌적감을 비교했습니다. 온난다습 조건에서는 폴리에스터 착용 시 피부와 목의 온도 및 불쾌감이 더 높았지만, 고온건조 조건에서는 같은 차이가 뚜렷하지 않았습니다.
 
 ## 영상
 
--
+- [의복과건강 연구실 공식 홈페이지 영상](<https://comfortlab.snu.ac.kr/main1.mp4>) · [출처](<https://comfortlab.snu.ac.kr/index.asp>)
 
 ## 공개 자료
 
@@ -40,7 +48,7 @@
 
 ### 공개된 연구 주제는?
 
--
+공개 연구 사례 · Thermal effects of rayon and polyester hijabs in warm-humid and hot-dry environments · [근거](<https://snu.elsevierpure.com/en/publications/thermal-effects-of-rayon-and-polyester-hijabs-in-warm-humid-and-h/>)
 
 ### 2026 동계 공개 과제는?
 

@@ -251,7 +251,7 @@
           </div>` : ""}
           <div class="archive-research" data-archive-research>${paper ? "" : missing}</div>
         </section>` : ""}
-        ${isLab ? `<section class="detail-section"><h3>소개 영상</h3><div data-research-videos>${missing}</div></section>
+        ${isLab ? `<section class="detail-section"><h3>연구실 영상</h3><div data-research-videos>${missing}</div></section>
         <section class="detail-section"><h3>자주 묻는 질문</h3><div data-research-faq>${missing}</div></section>
         <section class="detail-section" hidden><h3>추가 공개 자료</h3><div data-research-files></div></section>
         <section class="detail-section"><h3>공개 연락처</h3>

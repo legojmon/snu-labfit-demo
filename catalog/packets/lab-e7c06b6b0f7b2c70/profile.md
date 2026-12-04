@@ -23,7 +23,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · jonghoyi@snu.ac.kr](<mailto:jonghoyi@snu.ac.kr>) · [출처](<https://eng.snu.ac.kr/en/communication/promotion/news?bbsidx=8099&md=v>)
 
 ## 확인된 연구 주제
 

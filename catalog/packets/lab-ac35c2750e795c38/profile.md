@@ -31,7 +31,7 @@
 
 ## 영상
 
--
+- [강연준 교수님 연구실 소개자료 자막 포함](<https://www.youtube.com/watch?v=Twf79dYE6w0>) · [출처](<https://www.youtube.com/channel/UC-_GLmaV452rjKMO2E5D0jw/videos>)
 
 ## 공개 자료
 

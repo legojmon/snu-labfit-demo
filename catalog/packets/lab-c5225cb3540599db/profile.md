@@ -28,23 +28,23 @@
 
 ## 대표 논문
 
-### P01. MX+: Pushing the Limits of Microscaling Formats for Efficient Large Language Model Serving
+### P01. CuPBoP: Making CUDA a Portable Language
+
+- **발표 정보** 2024 · ACM Transactions on Design Automation of Electronic Systems · 연구실 공개 성과 목록
+- **원문 링크** [논문 페이지](<https://doi.org/10.1145/3659949>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://dl.acm.org/doi/10.1145/3659949>)
+- **DOI** 10.1145/3659949
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-c5225cb3540599db/paper-c720198b5f12ccec.png>)
+
+**초록 요약** NVIDIA GPU용으로 작성된 CUDA 프로그램을 다른 하드웨어에서도 사용할 수 있도록 실행 도구를 개발했습니다. CPU로 옮긴 프로그램의 지원 범위와 성능을 기존 소스 변환 도구와 비교하고, AMD GPU에서도 CUDA 프로그램을 실행했습니다.
+
+### P02. MX+: Pushing the Limits of Microscaling Formats for Efficient Large Language Model Serving
 
 - **발표 정보** 2025 · Proceedings of the 58th IEEE/ACM International Symposium on Microarchitecture · 연구실 공개 성과 목록
 - **원문 링크** [논문 페이지](<https://doi.org/10.1145/3725843.3756118>)
 - **확인 근거** [논문 정보 또는 공개 초록](<https://api.crossref.org/works/10.1145/3725843.3756118>)
 - **DOI** 10.1145/3725843.3756118
 - **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-c5225cb3540599db/paper-bd798518eab37b9e.png>)
-
-**초록 요약** -
-
-### P02. CuPBoP: Making CUDA a Portable Language
-
-- **발표 정보** 2024 · ACM Transactions on Design Automation of Electronic Systems · 연구실 공개 성과 목록
-- **원문 링크** [논문 페이지](<https://doi.org/10.1145/3659949>)
-- **확인 근거** [논문 정보 또는 공개 초록](<https://api.crossref.org/works/10.1145/3659949>)
-- **DOI** 10.1145/3659949
-- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-c5225cb3540599db/paper-c720198b5f12ccec.png>)
 
 **초록 요약** -
 

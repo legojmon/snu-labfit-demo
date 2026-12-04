@@ -26,7 +26,15 @@
 
 ## 대표 논문
 
--
+### P01. Cyclic seismic testing of composite concrete-filled U-shaped steel beam to H-shaped column connections
+
+- **발표 정보** 2013 · Journal of Structural Engineering · 공식 출처로 연결을 확인한 지도교수 연구성과
+- **원문 링크** [논문 페이지](<https://doi.org/10.1061/(ASCE)ST.1943-541X.0000635>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://snu.elsevierpure.com/en/publications/cyclic-seismic-testing-of-composite-concrete-filled-u-shaped-stee/>)
+- **DOI** 10.1061/(ASCE)ST.1943-541X.0000635
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-2d544d79eab39b0a/paper-f602527e5ef908f4.png>)
+
+**초록 요약** 콘크리트를 채운 U자형 강재 보와 H자형 강재 기둥의 접합부가 반복 하중을 견디는지 실대형 시편으로 시험했습니다. 보 아래쪽을 보강하자 변형이 접합부에서 떨어진 지점에 집중돼 취약한 용접 접합부를 보호할 수 있었습니다.
 
 ## 영상
 
@@ -40,7 +48,7 @@
 
 ### 공개된 연구 주제는?
 
--
+공개 연구 사례 · Cyclic seismic testing of composite concrete-filled U-shaped steel beam to H-shaped column connections · [근거](<https://snu.elsevierpure.com/en/publications/cyclic-seismic-testing-of-composite-concrete-filled-u-shaped-stee/>)
 
 ### 2026 동계 공개 과제는?
 

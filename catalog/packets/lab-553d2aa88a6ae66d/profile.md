@@ -18,7 +18,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · seokiweon@snu.ac.kr](<mailto:seokiweon@snu.ac.kr>) · [출처](<https://earthedu.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/>)
 
 ## 확인된 연구 주제
 

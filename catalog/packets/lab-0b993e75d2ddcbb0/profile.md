@@ -19,7 +19,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · jaeklee@snu.ac.kr](<mailto:jaeklee@snu.ac.kr>) · [출처](<https://convergence.snu.ac.kr/professor/>)
 
 ## 확인된 연구 주제
 
@@ -31,7 +31,7 @@
 
 ## 영상
 
--
+- [바이오융합과학 연구실 소개](<https://convergence.snu.ac.kr/wp-content/uploads/sites/214/2023/09/biophysics_chemistry_lab.mp4>) · [출처](<https://convergence.snu.ac.kr/laboratory/biophyschem_lab/>)
 
 ## 공개 자료
 

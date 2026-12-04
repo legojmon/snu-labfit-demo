@@ -27,11 +27,19 @@
 
 ## 대표 논문
 
--
+### P01. SmartLab: Flexible and interoperable manufacturing laboratory system for remote education and research using a mobile manipulator
+
+- **발표 정보** 2025 · Journal of Computational Design and Engineering · 공식 출처로 연결을 확인한 지도교수 연구성과
+- **원문 링크** [논문 페이지](<https://doi.org/10.1093/jcde/qwaf034>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://snu.elsevierpure.com/en/publications/smartlab-flexible-and-interoperable-manufacturing-laboratory-syst/>)
+- **DOI** 10.1093/jcde/qwaf034
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-88b7c43b7b498503/paper-e068b644ace91f5d.png>)
+
+**초록 요약** 이동형 로봇으로 기존 재료시험 장비를 원격·자동화 실험에 연결했습니다. 한국과 탄자니아를 연결한 수업에서 학생들이 원격으로 재료를 시험했고, 자동 실험에서는 3D 프린팅 시편 90개를 제작해 시험했습니다.
 
 ## 영상
 
--
+- [혁신설계 및 통합생산 연구실 홍보 영상 \| Innovative Design &amp; Integrated Manufacturing Lab.](<https://www.youtube.com/watch?v=ziUQAd8yDVU>) · [출처](<https://www.youtube.com/channel/UC-_GLmaV452rjKMO2E5D0jw/videos>)
 
 ## 공개 자료
 
@@ -41,7 +49,7 @@
 
 ### 공개된 연구 주제는?
 
--
+공개 연구 사례 · SmartLab: Flexible and interoperable manufacturing laboratory system for remote education and research using a mobile manipulator · [근거](<https://snu.elsevierpure.com/en/publications/smartlab-flexible-and-interoperable-manufacturing-laboratory-syst/>)
 
 ### 2026 동계 공개 과제는?
 

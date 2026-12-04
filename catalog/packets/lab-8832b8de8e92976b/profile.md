@@ -18,7 +18,7 @@
 
 ## 공개 이메일
 
--
+- [명예교수 공개 업무 메일 · hjk@snu.ac.kr](<mailto:hjk@snu.ac.kr>) · [출처](<https://cse.snu.ac.kr/ko/people/emeritus-faculty/8>)
 
 ## 확인된 연구 주제
 

@@ -19,7 +19,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · duseong@snu.ac.kr](<mailto:duseong@snu.ac.kr>) · [출처](<https://earthedu.snu.ac.kr/%EA%B5%90%EC%88%98%EC%A7%84-%EB%AA%A9%EB%A1%9D/>)
 
 ## 확인된 연구 주제
 
@@ -49,7 +49,7 @@
 
 ## 영상
 
--
+- [대기화학 연구실 공식 홈페이지 영상](<https://duseong.github.io/assets/img/Media/homepage-main-video.mp4>) · [출처](<https://duseong.github.io/>)
 
 ## 공개 자료
 

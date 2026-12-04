@@ -20,7 +20,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · naecard@snu.ac.kr](<mailto:naecard@snu.ac.kr>) · [출처](<https://mse.snu.ac.kr/snumse-main/people/faculty/professors/all-research-area-0/%EC%A0%95%EC%84%B1%EA%B7%A0p/>)
 
 ## 확인된 연구 주제
 

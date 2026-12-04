@@ -20,7 +20,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · jeomik@snu.ac.kr](<mailto:jeomik@snu.ac.kr>) · [출처](<https://convergence.snu.ac.kr/professor/>)
 
 ## 확인된 연구 주제
 
@@ -50,7 +50,7 @@
 
 ## 영상
 
--
+- [바이오이미징 및 생체광자학 연구실](<https://www.youtube.com/watch?v=qu5dMA1LOME>) · [출처](<https://www.youtube.com/channel/UC2-mHy7gdyJEe7uKcarEnRA/videos>)
 
 ## 공개 자료
 

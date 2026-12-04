@@ -19,7 +19,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · parkat9@snu.ac.kr](<mailto:parkat9@snu.ac.kr>) · [출처](<https://convergence.snu.ac.kr/professor/>)
 
 ## 확인된 연구 주제
 
@@ -31,7 +31,7 @@
 
 ## 영상
 
--
+- [나노소재공정 및 환경전기화학](<https://www.youtube.com/watch?v=3rI6QTGOaJI>) · [출처](<https://convergence.snu.ac.kr/laboratory/nmec_lab/>)
 
 ## 공개 자료
 

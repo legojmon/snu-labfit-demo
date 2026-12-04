@@ -31,7 +31,7 @@
 
 ## 영상
 
--
+- [FNMR LAB 연구실 소개](<https://www.youtube.com/watch?v=cJT59mE5zbk>) · [출처](<https://fnmr.snu.ac.kr/>)
 
 ## 공개 자료
 

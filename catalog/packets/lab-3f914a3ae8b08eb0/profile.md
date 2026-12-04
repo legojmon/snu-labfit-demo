@@ -61,7 +61,7 @@
 
 ## 영상
 
--
+- [박용래 교수님 연구실 홍보영상](<https://www.youtube.com/watch?v=6ZNIi0fKfMs>) · [출처](<https://www.youtube.com/channel/UC-_GLmaV452rjKMO2E5D0jw/videos>)
 
 ## 공개 자료
 

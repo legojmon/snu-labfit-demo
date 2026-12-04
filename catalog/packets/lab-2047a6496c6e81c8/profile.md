@@ -31,7 +31,7 @@
 
 ## 영상
 
--
+- [집안일을 알아서 척척?! 피지컬 AI가 바꾸는 미래의 일상🌍 \| 한국의 승부수 '피지컬 AI' \| JTBC 260823 방송](<https://www.youtube.com/watch?v=rhQsB5vjb7A>) · [출처](<https://cse.snu.ac.kr/ko/community/news/1222?pageNum=4>)
 
 ## 공개 자료
 

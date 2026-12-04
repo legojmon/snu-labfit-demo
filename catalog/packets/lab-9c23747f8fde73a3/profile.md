@@ -32,7 +32,7 @@
 
 ## 영상
 
--
+- [난류, 유동제어 및 CFD/생체모방공학 실험실 홍보 영상](<https://www.youtube.com/watch?v=owu6hIbxIFw>) · [출처](<https://www.youtube.com/channel/UC-_GLmaV452rjKMO2E5D0jw/videos>)
 
 ## 공개 자료
 

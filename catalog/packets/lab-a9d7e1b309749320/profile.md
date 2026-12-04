@@ -28,23 +28,23 @@
 
 ## 대표 논문
 
-### P01. A game-theoretic approach to sustainable smart manufacturing using IoT under policy incentives: a case study of Iran and South Korea
+### P01. ADaPS-FC: Enhancing Performance Through Channel Division on Edge Computing Platforms
+
+- **발표 정보** 2026 · ACM Transactions on Embedded Computing Systems · 연구실 공개 성과 목록
+- **원문 링크** [논문 페이지](<https://doi.org/10.1145/3820058>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://dl.acm.org/doi/10.1145/3820058>)
+- **DOI** 10.1145/3820058
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-a9d7e1b309749320/paper-9bd640ed30a36157.png>)
+
+**초록 요약** 서로 다른 성능의 소형 기기 여러 대가 이미지 인식 모델의 계산을 나눠 처리하도록 분할 방식을 설계했습니다. 두 대에서 네 대를 연결한 여러 구성에서 기존 비교 방법 대비 추론 속도가 평균 1.3배 빨랐습니다.
+
+### P02. A game-theoretic approach to sustainable smart manufacturing using IoT under policy incentives: a case study of Iran and South Korea
 
 - **발표 정보** 2026 · Internet of Things · 연구실 공개 성과 목록
 - **원문 링크** [논문 페이지](<https://doi.org/10.1016/j.iot.2025.101860>)
 - **확인 근거** [논문 정보 또는 공개 초록](<https://api.crossref.org/works/10.1016/j.iot.2025.101860>)
 - **DOI** 10.1016/j.iot.2025.101860
 - **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-a9d7e1b309749320/paper-07c43337a4018671.png>)
-
-**초록 요약** -
-
-### P02. ADaPS-FC: Enhancing Performance Through Channel Division on Edge Computing Platforms
-
-- **발표 정보** 2026 · ACM Transactions on Embedded Computing Systems · 연구실 공개 성과 목록
-- **원문 링크** [논문 페이지](<https://doi.org/10.1145/3820058>)
-- **확인 근거** [논문 정보 또는 공개 초록](<https://api.crossref.org/works/10.1145/3820058>)
-- **DOI** 10.1145/3820058
-- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-a9d7e1b309749320/paper-9bd640ed30a36157.png>)
 
 **초록 요약** -
 

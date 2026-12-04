@@ -19,7 +19,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · junwchoi@snu.ac.kr](<mailto:junwchoi@snu.ac.kr>) · [출처](<https://cls.snu.ac.kr/snu__professor/%EC%B5%9C%EC%A4%80%EC%9B%90/>)
 
 ## 확인된 연구 주제
 

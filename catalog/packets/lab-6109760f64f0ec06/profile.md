@@ -19,7 +19,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · kangwonlee@snu.ac.kr](<mailto:kangwonlee@snu.ac.kr>) · [출처](<https://convergence.snu.ac.kr/professor/>)
 
 ## 확인된 연구 주제
 
@@ -31,7 +31,7 @@
 
 ## 영상
 
--
+- [기능성 생체재료 연구실](<https://www.youtube.com/watch?v=IdVy1roiX3Y>) · [출처](<https://convergence.snu.ac.kr/laboratory/afb_lab/>)
 
 ## 공개 자료
 

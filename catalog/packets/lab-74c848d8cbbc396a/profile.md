@@ -27,7 +27,15 @@
 
 ## 대표 논문
 
--
+### P01. Developing and Evaluating a Mixed Sensor Smart Chair System for Real-Time Posture Classification: Combining Pressure and Distance Sensors
+
+- **발표 정보** 2021 · IEEE Journal of Biomedical and Health Informatics · 공식 출처로 연결을 확인한 지도교수 연구성과
+- **원문 링크** [논문 페이지](<https://doi.org/10.1109/JBHI.2020.3030096>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://snu.elsevierpure.com/en/publications/developing-and-evaluating-a-mixed-sensor-smart-chair-system-for-r/>)
+- **DOI** 10.1109/JBHI.2020.3030096
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-74c848d8cbbc396a/paper-ca5178136f5e54a3.png>)
+
+**초록 요약** 방석에는 압력 센서, 등받이에는 거리 센서를 달아 앉은 자세를 실시간으로 분류하는 의자를 개발했습니다. 두 센서의 정보를 함께 쓰자 한 종류의 센서만 사용한 비교 장치보다 자세를 더 정확히 분류했습니다.
 
 ## 영상
 
@@ -41,7 +49,7 @@
 
 ### 공개된 연구 주제는?
 
--
+공개 연구 사례 · Developing and Evaluating a Mixed Sensor Smart Chair System for Real-Time Posture Classification: Combining Pressure and Distance Sensors · [근거](<https://snu.elsevierpure.com/en/publications/developing-and-evaluating-a-mixed-sensor-smart-chair-system-for-r/>)
 
 ### 2026 동계 공개 과제는?
 

@@ -27,7 +27,15 @@
 
 ## 대표 논문
 
--
+### P01. A novel reusable three-dimensional printed canine epidural anesthesia simulator with consistent tactile feedback: a pilot study
+
+- **발표 정보** 2026 · Veterinary Anaesthesia and Analgesia · 공식 출처로 연결을 확인한 지도교수 연구성과
+- **원문 링크** [논문 페이지](<https://doi.org/10.1016/j.vaa.2026.101258>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://snu.elsevierpure.com/en/publications/a-novel-reusable-three-dimensional-printed-canine-epidural-anesth/>)
+- **DOI** 10.1016/j.vaa.2026.101258
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-8d89e776c279f585/paper-b1c5d304dbc8c578.png>)
+
+**초록 요약** 개의 해부학적 구조와 촉감을 재현하는 재사용형 교육 모형을 3차원 인쇄로 만들었습니다. 교육 참가자의 수행을 비교해 모형으로 술기 연습을 진행할 수 있는지 살핀 예비 연구입니다.
 
 ## 영상
 
@@ -41,7 +49,7 @@
 
 ### 공개된 연구 주제는?
 
--
+공개 연구 사례 · A novel reusable three-dimensional printed canine epidural anesthesia simulator with consistent tactile feedback: a pilot study · [근거](<https://snu.elsevierpure.com/en/publications/a-novel-reusable-three-dimensional-printed-canine-epidural-anesth/>)
 
 ### 2026 동계 공개 과제는?
 

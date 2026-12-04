@@ -14,6 +14,7 @@
 
 - **S01** [소속·연구실 공개 목록](<https://gsds.snu.ac.kr/people/faculty/>)
 - **S02** [연구실 홈페이지](<http://viplab.snu.ac.kr>)
+- **S03** [연구성과 확인 페이지](<https://vip.snu.ac.kr/viplab/pub.html>)
 - **교수사진** [이미지](<https://legojmon.github.io/snu-labfit-demo/catalog/media/sci/photo-af5bb28a7c437.webp>) · [출처](<https://gsds.snu.ac.kr/wp-content/uploads/2023/02/%EC%9D%B4%EC%A4%80%EC%84%9D-%ED%8E%B8%EC%A7%91.jpg>)
 - **학부생 공개 문의 창구** -
 
@@ -27,11 +28,20 @@
 
 ## 대표 논문
 
--
+### P01. DIAMOND: An LLM-Driven Agent for Context-Aware Baseball Highlight Summarization
+
+- **발표 정보** 2025 · REALM Workshop at ACL 2025 · 연구실 공개 성과 목록
+- **원문 링크** [논문 페이지](<https://aclanthology.org/2025.realm-1.28/>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://aclanthology.org/2025.realm-1.28/>)
+- **DOI** 10.18653/v1/2025.realm-1.28
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-f821ea3fd8da4f1c/paper-ad01834cc0679b0e.png>)
+
+**초록 요약** 야구 하이라이트에 득점뿐 아니라 경기 흐름을 바꾼 장면도 담기 위해, 승리 확률 변화 등 경기 기록과 언어 모델의 맥락 평가를 결합했습니다. 한국 프로야구 5경기에서는 승리 확률 변화만 사용한 기준 방식보다 장면 선택 F1이 42.9%에서 84.8%로 높았습니다. 평가 범위는 해당 5경기입니다.
 
 ## 영상
 
--
+- [시각정보처리 연구실 2026 연구 소개 1편](<https://www.youtube.com/watch?v=6gM3qUUZVYQ>) · [출처](<https://vip.snu.ac.kr/viplab/research.html>)
+- [시각정보처리 연구실 2026 연구 소개 2편](<https://www.youtube.com/watch?v=Ps4RBxhXn0k>) · [출처](<https://vip.snu.ac.kr/viplab/research.html>)
 
 ## 공개 자료
 
@@ -41,7 +51,7 @@
 
 ### 공개된 연구 주제는?
 
--
+공개 연구 사례 · DIAMOND: An LLM-Driven Agent for Context-Aware Baseball Highlight Summarization · [근거](<https://aclanthology.org/2025.realm-1.28/>)
 
 ### 2026 동계 공개 과제는?
 

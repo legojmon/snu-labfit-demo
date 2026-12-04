@@ -14,6 +14,7 @@
 
 - **S01** [소속·연구실 공개 목록](<https://gsds.snu.ac.kr/people/faculty/>)
 - **S02** [연구실 홈페이지](<https://sites.google.com/view/appliedmllab>)
+- **S03** [연구성과 확인 페이지](<https://aml.gsds.snu.ac.kr/projectssubpages/music>)
 - **교수사진** [이미지](<https://legojmon.github.io/snu-labfit-demo/catalog/media/sci/photo-3420ad35df459.webp>) · [출처](<https://gsds.snu.ac.kr/wp-content/uploads/2023/02/wsl_whitebg.png>)
 - **학부생 공개 문의 창구** -
 
@@ -27,11 +28,19 @@
 
 ## 대표 논문
 
--
+### P01. Identifying Critical Segments Affecting Piano Performance Evaluation
+
+- **발표 정보** 2025 · ACM CIKM 2025 · 공식 출처로 연결을 확인한 지도교수 연구성과
+- **원문 링크** [논문 페이지](<https://doi.org/10.1145/3746252.3761010>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://snu.elsevierpure.com/en/publications/identifying-critical-segments-affecting-piano-performance-evaluat/>)
+- **DOI** 10.1145/3746252.3761010
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-10399491d3f409fe/paper-b10872f38c8b72d9.png>)
+
+**초록 요약** 피아노 연습에서 어떤 구간이 연주 평가에 크게 영향을 주는지 찾는 연구입니다. 악보와 전문가 주석을 기준으로 연주 특성의 차이를 파악하고, 중요한 구간의 근거를 설명하는 피드백을 생성했습니다. PercePiano 데이터 실험에서 이 피드백을 사용했을 때 연주 점수 예측이 개선됐습니다.
 
 ## 영상
 
--
+- [피아노 연주 평가 시스템 시연](<https://drive.google.com/file/d/1p5B8d1fApqrJZHNzZ9cy8ZA1r9qGHeP2/preview>) · [출처](<https://aml.gsds.snu.ac.kr/projectssubpages/music>)
 
 ## 공개 자료
 
@@ -41,7 +50,7 @@
 
 ### 공개된 연구 주제는?
 
--
+공개 연구 사례 · Identifying Critical Segments Affecting Piano Performance Evaluation · [근거](<https://snu.elsevierpure.com/en/publications/identifying-critical-segments-affecting-piano-performance-evaluat/>)
 
 ### 2026 동계 공개 과제는?
 

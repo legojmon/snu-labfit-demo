@@ -19,7 +19,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · doil@snu.ac.kr](<mailto:doil@snu.ac.kr>) · [출처](<https://hort.snu.ac.kr/snu__professor/%EC%B5%9C%EB%8F%84%EC%9D%BC/>)
 
 ## 확인된 연구 주제
 

@@ -30,7 +30,7 @@
 
 ## 영상
 
--
+- [전산열설계연구실 오픈랩 동영상](<https://www.youtube.com/watch?v=hkDuyHrsNHA>) · [출처](<https://www.youtube.com/channel/UC-_GLmaV452rjKMO2E5D0jw/videos>)
 
 ## 공개 자료
 

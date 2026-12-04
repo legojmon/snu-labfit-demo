@@ -20,7 +20,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · huhjh@snu.ac.kr](<mailto:huhjh@snu.ac.kr>) · [출처](<https://hort.snu.ac.kr/snu__professor/%ED%97%88%EC%A7%84%ED%9A%8C/>)
 
 ## 확인된 연구 주제
 

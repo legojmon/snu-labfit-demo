@@ -28,7 +28,17 @@
 
 ## 대표 논문
 
-### P01. Complementary roles of the human perirhinal and the entorhinal cortex in the hippocampal retrieval of episodic memory
+### P01. Functional cross-hemispheric shift between object-place paired associate memory and spatial memory in the human hippocampus
+
+- **발표 정보** 2016 · Hippocampus · 공식 출처로 연결을 확인한 지도교수 연구성과
+- **원문 링크** [논문 페이지](<https://doi.org/10.1002/hipo.22587>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://snu.elsevierpure.com/en/publications/functional-cross-hemispheric-shift-between-object-place-paired-as/>)
+- **DOI** 10.1002/hipo.22587
+- **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-0761de656179833e/paper-2067f4dc27f58b18.png>)
+
+**초록 요약** 사람이 물체와 장소의 짝을 기억할 때와 위치 자체를 기억할 때 해마 반응을 비교했습니다. 물체를 단서로 장소를 찾는 수행은 왼쪽 해마 반응과, 위치 기억 수행은 오른쪽 해마 반응과 관련됐습니다.
+
+### P02. Complementary roles of the human perirhinal and the entorhinal cortex in the hippocampal retrieval of episodic memory
 
 - **발표 정보** 2025 · iScience · 연구실 공개 성과 목록
 - **원문 링크** [논문 페이지](<https://doi.org/10.1016/j.isci.2025.114241>)
@@ -51,7 +61,7 @@
 
 ### 공개된 연구 주제는?
 
-공개 연구 사례 · Complementary roles of the human perirhinal and the entorhinal cortex in the hippocampal retrieval of episodic memory · [근거](<https://api.crossref.org/works/10.1016/j.isci.2025.114241>)
+공개 연구 사례 · Functional cross-hemispheric shift between object-place paired associate memory and spatial memory in the human hippocampus · [근거](<https://snu.elsevierpure.com/en/publications/functional-cross-hemispheric-shift-between-object-place-paired-as/>)
 
 ### 2026 동계 공개 과제는?
 

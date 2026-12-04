@@ -19,7 +19,7 @@
 
 ## 공개 이메일
 
--
+- [지도교수 공개 업무 메일 · hyobumi1003@snu.ac.kr](<mailto:hyobumi1003@snu.ac.kr>) · [출처](<https://hort.snu.ac.kr/snu__professor/%EC%9D%B4%ED%9A%A8%EB%B2%94/>)
 
 ## 확인된 연구 주제
 

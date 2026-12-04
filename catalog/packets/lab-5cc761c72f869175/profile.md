@@ -32,11 +32,11 @@
 
 - **발표 정보** 2026 · Advanced Science · 연구실 공개 성과 목록
 - **원문 링크** [논문 페이지](<https://doi.org/10.1002/advs.75724>)
-- **확인 근거** [논문 정보 또는 공개 초록](<https://api.crossref.org/works/10.1002/advs.75724>)
+- **확인 근거** [논문 정보 또는 공개 초록](<https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.75724>)
 - **DOI** 10.1002/advs.75724
 - **썸네일** [논문 제목 카드](<https://legojmon.github.io/snu-labfit-demo/catalog/packets/lab-5cc761c72f869175/paper-167d2e92feb251d5.png>)
 
-**초록 요약** -
+**초록 요약** 여러 금속을 포함한 산화물로 에탄올 기체에 선택적으로 반응하는 저항식 센서를 만들었습니다. 비교 산화물보다 에탄올에 민감하게 반응했고, 반복 시험과 습한 조건에서도 반응이 안정적으로 유지됐습니다.
 
 ### P02. Atomically Dispersed Mo–S Sites Boost NiFe–Layered Double Hydroxide for Industrial‐Level Seawater Electrolysis
 
@@ -60,7 +60,7 @@
 
 ### 공개된 연구 주제는?
 
-공개 연구 사례 · A High‐Entropy Strategy for Chemoresistive Ethanol Sensors With Remarkably Rapid and Selective Response · [근거](<https://api.crossref.org/works/10.1002/advs.75724>)
+공개 연구 사례 · A High‐Entropy Strategy for Chemoresistive Ethanol Sensors With Remarkably Rapid and Selective Response · [근거](<https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.75724>)
 
 ### 2026 동계 공개 과제는?
 

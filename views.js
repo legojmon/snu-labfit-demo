@@ -198,7 +198,9 @@
         sourceRow('10월 29일 18시 마감 · 연구 기간 2026.12.15.–2027.2.8.', '학부 공지', proposalNotice),
         sourceRow('담당조교에게 참여 여부 확인 후 교수 서명을 받은 신청서를 301동 319호에 제출합니다.', '학부 공지', proposalNotice),
       ];
-      if (room) rows[9].sampleValue = `${esc(room.건물)} ${esc(room.호실)}`;
+      if (room) rows[9].sampleValue = esc([room.건물, room.호실]
+        .map(part => part.replace(/^\(예시\)\s*/, ''))
+        .join(' '));
       if (String(task.id) === '20') {
         rows[0] = sourceRow('신축성 디스플레이, 화소 보상 회로, 산화물 반도체', '홈페이지', website);
         rows[4] = {

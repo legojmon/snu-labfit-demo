@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const { tasks, labs, demo } = JSON.parse(document.getElementById("labfit-data").textContent);
+  const { tasks, labs, demo, directory = [] } = JSON.parse(document.getElementById("labfit-data").textContent);
   const byId = id => document.getElementById(id);
   const courseKey = text => text.normalize("NFKC").toLowerCase().replace(/[\s·ㆍ]/g, "");
   const unique = values => [...new Set(values)];
@@ -34,6 +34,11 @@
   const researchLabs = [...new Map(tasks.map(task => [task.lab, task])).values()];
   const daySymbols = ["월", "화", "수", "목", "금", "토", "일"];
   let database;
+  let searchMode = "ai";
+  let appliedAi = false;
+  let editingAi = false;
+  let isInterpreting = false;
+  let searchVersion = 0;
 
   function normalizedRound(raw) {
     const value = raw.trim();
@@ -111,12 +116,94 @@
     byId("hours").value = conditions.hours ?? "";
     byId("days").value = conditions.days.join(", ");
     byId("requirement").value = conditions.requirement;
-    byId("condition-note").textContent = "조건을 읽었습니다. 확인 후 조회해 주세요.";
+    byId("condition-note").textContent = "AI가 읽은 조건";
     document.dispatchEvent(new Event("labfit:conditions"));
+  }
+
+  function validateAiConditions(plan, canonicalLab) {
+    const name = courseKey((plan.professor || "").replace(/\s*교수(?:님)?$/, ""));
+    const lab = researchLabs.find(task => name && [task.professor, task.lab, task.professor.split("(")[0]]
+      .some(term => courseKey(term) === name))?.lab;
+    const validCourses = normalizeCourses(plan.courses.filter(value => value.length <= 60))
+      .filter(value => courseNames.has(courseKey(value)));
+    const hours = plan.hours === null || plan.hours < 0 || plan.hours > 168 ? null : plan.hours;
+    const round = normalizedRound(plan.round || roundName);
+    return {
+      round: /^20\d{2} (동계|하계)$/.test(round) ? round : roundName,
+      lab: lab || canonicalLab || "",
+      courses: validCourses,
+      hours: hours === null ? null : Math.round(hours * 10) / 10,
+      days: readDays(plan.days.join(", ")),
+      requirement: plan.requirement === "specified" ? "specified" : plan.none ? "none" : "all"
+    };
+  }
+
+  function setSearchMode(mode) {
+    if (searchMode !== mode) searchVersion++;
+    searchMode = mode;
+    for (const button of document.querySelectorAll("[data-search-mode]")) {
+      button.setAttribute("aria-pressed", String(button.dataset.searchMode === mode));
+    }
+    byId("ai-controls").hidden = mode !== "ai";
+    byId("conditions-form").hidden = mode === "ai" && !editingAi;
+    byId("edit-ai").hidden = !appliedAi;
+    byId("edit-ai").setAttribute("aria-expanded", String(editingAi));
+    byId("condition-note").textContent = mode === "ai" && appliedAi ? "AI가 읽은 조건" : "";
+  }
+
+  async function searchNaturalLanguage() {
+    const question = byId("question").value.trim();
+    const status = byId("ai-status");
+    if (!question) {
+      status.textContent = "질문을 입력해 주세요.";
+      byId("question").focus();
+      return;
+    }
+    if (isInterpreting) return;
+    isInterpreting = true;
+    const version = ++searchVersion;
+    const button = byId("parse-button");
+    button.disabled = true;
+    const hints = readQuestion(question);
+    const faculty = researchLabs.find(task => task.lab === hints.lab);
+    status.textContent = "문장에서 조건을 읽는 중…";
+    try {
+      const plan = await window.LabFitCompactNlp.parse(question, {
+        professor: faculty?.professor || undefined,
+        courses: hints.courses,
+        courseAliases: Array.from(courseNames, ([alias, name]) => ({ alias, name })),
+        currentRound: roundName
+      }, message => {
+        if (version === searchVersion) status.textContent = message;
+      });
+      if (version !== searchVersion) return;
+      const conditions = validateAiConditions(plan, hints.lab);
+      appliedAi = true;
+      editingAi = false;
+      setSearchMode("ai");
+      loadConditions(conditions);
+      const professor = researchLabs.find(task => task.lab === conditions.lab)?.professor;
+      status.textContent = [professor, ...conditions.courses,
+        conditions.hours !== null ? "주 " + conditions.hours + "시간" : "",
+        conditions.days.length ? conditions.days.join("·") + "요일" : "",
+        conditions.requirement === "none" ? "선이수 요건 없음" :
+          conditions.requirement === "specified" ? "선이수 요건 있음" : ""].filter(Boolean).join(" · ");
+      if (database) showResults(conditions);
+    } catch (error) {
+      if (version === searchVersion) {
+        status.textContent = "AI 검색을 완료하지 못했습니다. 필터 검색을 이용할 수 있습니다.";
+        console.warn("LabFit AI model", error);
+      }
+    } finally {
+      isInterpreting = false;
+      button.disabled = false;
+      if (version !== searchVersion && status.textContent.includes("중")) status.textContent = "";
+    }
   }
 
   function evaluateTask(task, conditions) {
     const { courses, hours, days } = conditions;
+    const unspecifiedCourses = !courses.length && conditions.requirement === "specified";
     const enrolled = new Set(courses.map(courseKey));
     const has = course => enrolled.has(courseKey(course));
     const rows = [];
@@ -132,8 +219,9 @@
     } else {
       const required = task.minCourses ? task.requiredCourses : task.courses;
       for (const course of required) {
-        const status = has(course) ? "pass" : task.id === 30 && courses.length ? "unknown" : "fail";
-        const detail = status === "pass" ? "" : status === "unknown" ? "동등 과목은 연구실에 확인" : course + " 남음";
+        const status = has(course) ? "pass" : unspecifiedCourses || (task.id === 30 && courses.length) ? "unknown" : "fail";
+        const detail = status === "pass" ? "" : unspecifiedCourses ? "이수 과목 입력 필요" :
+          status === "unknown" ? "동등 과목은 연구실에 확인" : course + " 남음";
         row("선이수", course, has(course) ? "이수" : actualCourses, status, detail);
       }
       if (task.minCourses) {
@@ -142,7 +230,8 @@
         const needed = task.minCourses - matching.length;
         row("선이수 선택", options.join(" · ") + " 중 " + task.minCourses + "과목",
           matching.length ? matching.join(", ") : "일치 과목 없음",
-          needed <= 0 ? "pass" : "fail", needed > 0 ? needed + "과목 더 필요" : "");
+          needed <= 0 ? "pass" : unspecifiedCourses ? "unknown" : "fail",
+          unspecifiedCourses ? "이수 과목 입력 필요" : needed > 0 ? needed + "과목 더 필요" : "");
       }
       if (task.extraReview && task.id !== 30) {
         row("추가 요건", task.extraReview, "미확인", "unknown", "연구실에 확인");
@@ -179,6 +268,8 @@
   WHERE (:round = '' OR 사업_회차.이름 = :round)
     AND (:lab = '' OR 연구실.이름 = :lab)
     AND (:requirement <> 'none' OR 과제.요건_유형 = '없음')
+    AND (:requirement <> 'specified' OR
+         (과제.요건_유형 IN ('과목', '개수') AND 과제.권장_전용 = 0))
     AND (:checkDays = 0 OR json_array_length(:days) = 0
          OR 과제.대면_요일 IS NULL OR EXISTS (
            SELECT 1 FROM json_each(:days)
@@ -197,7 +288,9 @@ ORDER BY id;`;
     finally { statement.free(); }
   }
 
-  function runLookup(conditions, { checkHours = true, checkCourses = true, checkDays = true } = {}) {
+  function runLookup(conditions, {
+    checkHours = true, checkCourses = conditions.requirement !== "specified" || conditions.courses.length > 0, checkDays = true
+  } = {}) {
     const params = {
       ":round": conditions.round, ":lab": conditions.lab,
       ":courses": JSON.stringify(conditions.courses.map(courseKey)), ":hours": conditions.hours,
@@ -283,7 +376,7 @@ ORDER BY id;`;
       CREATE TABLE 연구실(id INTEGER PRIMARY KEY, 이름 TEXT NOT NULL, 교수 TEXT NOT NULL);
       CREATE TABLE 과제(id INTEGER PRIMARY KEY, 연구실_id INTEGER REFERENCES 연구실(id),
         회차_id INTEGER REFERENCES 사업_회차(id), 과제명 TEXT NOT NULL, 요건_원문 TEXT, 요건_유형 TEXT,
-        최소_선택 INTEGER, 동등_과목 INTEGER, 대면_요일 TEXT);
+        최소_선택 INTEGER, 동등_과목 INTEGER, 권장_전용 INTEGER, 대면_요일 TEXT);
       CREATE TABLE 과제_요건(과제_id INTEGER REFERENCES 과제(id), 과목 TEXT NOT NULL,
         필수 INTEGER NOT NULL, PRIMARY KEY (과제_id, 과목));
       CREATE TABLE 학부_공지(회차_id INTEGER PRIMARY KEY REFERENCES 사업_회차(id), 학부 TEXT, 원문_URL TEXT);`);
@@ -291,18 +384,22 @@ ORDER BY id;`;
     database.run("INSERT INTO 학부_공지 VALUES (1, ?, ?)", ["전기정보공학부", publishedNotice]);
     const ids = new Map(researchLabs.map((task, index) => [task.lab, index + 1]));
     addRows("INSERT INTO 연구실 VALUES (?, ?, ?)", researchLabs.map(task => [ids.get(task.lab), task.lab, task.professor]));
-    addRows("INSERT INTO 과제 VALUES (?, ?, 1, ?, ?, ?, ?, ?, NULL)", tasks.map(task =>
-      [task.id, ids.get(task.lab), task.title, task.requirementText, task.requirementType, task.minCourses, +(task.id === 30)]));
+    addRows("INSERT INTO 과제 VALUES (?, ?, 1, ?, ?, ?, ?, ?, ?, NULL)", tasks.map(task =>
+      [task.id, ids.get(task.lab), task.title, task.requirementText, task.requirementType, task.minCourses,
+        +(task.id === 30), +task.recommendationOnly]));
     addRows("INSERT INTO 과제_요건 VALUES (?, ?, ?)", tasks.filter(task => !task.recommendationOnly)
       .flatMap(task => task.courses.map(course =>
         [task.id, courseKey(course), +(!task.minCourses || task.requiredCourses.includes(course))])));
     byId("sqlite-version").textContent = "브라우저 메모리 · SQLite " + database.exec("SELECT sqlite_version()")[0].values[0][0];
     byId("lookup-button").disabled = false;
+    byId("parse-button").disabled = false;
   }
 
   function selectView() {
     const links = [...document.querySelectorAll("[data-view]")];
-    const selected = links.find(link => link.getAttribute("href") === location.hash)?.dataset.view || "query";
+    if (location.hash === "#main") return;
+    const selected = links.find(link => link.getAttribute("href") === location.hash)?.dataset.view || "directory";
+    byId("project-footer").hidden = selected === "directory";
     for (const link of links) {
       const active = link.dataset.view === selected;
       byId(link.dataset.view + "-view").hidden = !active;
@@ -314,20 +411,18 @@ ORDER BY id;`;
   for (const task of researchLabs) byId("lab").add(new Option(task.lab + " · " + task.professor, task.lab));
   for (const button of document.querySelectorAll("[data-example]")) {
     button.addEventListener("click", () => {
-      const question = examples[button.dataset.example];
-      byId("question").value = question;
-      loadConditions(readQuestion(question));
+      byId("question").value = examples[button.dataset.example];
+      byId("question").focus();
     });
   }
-  byId("parse-button").addEventListener("click", () => {
-    const value = byId("question").value.trim();
-    if (!value) {
-      byId("condition-note").textContent = "질문을 입력해 주세요.";
-      byId("question").focus();
-      return;
-    }
-    loadConditions(readQuestion(value));
+  for (const button of document.querySelectorAll("[data-search-mode]")) {
+    button.addEventListener("click", () => setSearchMode(button.dataset.searchMode));
+  }
+  byId("edit-ai").addEventListener("click", () => {
+    editingAi = !editingAi;
+    setSearchMode("ai");
   });
+  byId("parse-button").addEventListener("click", searchNaturalLanguage);
   byId("question").addEventListener("keydown", event => {
     if (event.key === "Enter" && !event.shiftKey && !event.isComposing) {
       event.preventDefault();
@@ -343,6 +438,7 @@ ORDER BY id;`;
   });
   window.addEventListener("hashchange", selectView);
   selectView();
+  window.LabDirectory?.init(directory);
   window.LabFitViews?.init({ tasks, labs, demo, getConditions, evaluateTask, escapeHtml });
   initializeDatabase().catch(error => {
     byId("result-count").textContent = "조회 기능을 불러오지 못했습니다. 새로고침해 주세요.";

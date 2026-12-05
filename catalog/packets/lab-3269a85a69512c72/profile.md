@@ -44,6 +44,7 @@
 
 - **차세대 3D DRAM 개발**
   - 선이수 표기 반도체 소자 수강
+  - 공고 담당 창구 양다원 담당조교 · [공고 · 붙임 2 1쪽](<https://ece.snu.ac.kr/community/academics?bbsidx=58152&md=v>)
 
 공고 공통 기준 · 주 10시간 이상
 

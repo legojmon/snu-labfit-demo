@@ -16,7 +16,7 @@
 - **S02** [연구실 홈페이지](<https://sites.google.com/robotics.snu.ac.kr/fcp/>)
 - **교수사진** [이미지](<https://legojmon.github.io/snu-labfit-demo/catalog/media/eng/me/portrait-fc7df0d2d3d4465b161f08.webp>) · [출처](<https://me.snu.ac.kr/wp-content/uploads/sites/262/2023/12/%EB%B0%95%EC%A2%85%EC%9A%B0.png>)
 - **연구실로고** [이미지](<https://legojmon.github.io/snu-labfit-demo/catalog/media/eng/me/logo-1eb2b20fce573401ad47be.webp>) · [출처](<https://sites.google.com/sitesv-images-rt/APXyLQfs3QdzTJDsIWnCmWOciK7oNN228VGomn8Inpnr3hRaxqEo0LPI6Spf3urnxndVTnQ5zFRRPoPBleaoY3Ka0ptgUkXFQPuLxxCoyvDAO7kquolLnlvJ7YFjx1PdBr-mYtHfhNrb0g3iMTrh7owLurkOPl3yqTzUY7raA0s=w16383>)
-- **학부생 공개 문의 창구** 지도교수 메일만 · 2026-11-23 LabFit 조사 기록
+- **문의 안내** [연구실 연락처](<https://sites.google.com/robotics.snu.ac.kr/fcp/home#:~:text=Lab%20Contact>) · [출처](<https://sites.google.com/robotics.snu.ac.kr/fcp/home>)
 
 ## 공개 이메일
 

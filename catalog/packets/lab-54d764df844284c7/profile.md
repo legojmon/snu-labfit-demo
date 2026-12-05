@@ -47,8 +47,10 @@
 
 - **포토닉스 기반 양자 게이트 시뮬레이션**
   - 선이수 표기 전자물리 및 레이저
+  - 공고 담당 창구 강민 담당조교 · [공고 · 붙임 2 1쪽](<https://ece.snu.ac.kr/community/academics?bbsidx=58152&md=v>)
 - **산화물 반도체 화소 회로**
   - 선이수 표기 전자회로, 반도체소자
+  - 공고 담당 창구 김민지 담당조교 · [공고 · 붙임 2 1쪽](<https://ece.snu.ac.kr/community/academics?bbsidx=58152&md=v>)
 
 공고 공통 기준 · 주 10시간 이상
 

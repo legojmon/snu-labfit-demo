@@ -46,10 +46,13 @@
 
 - **GPU 처리량 개선을 위한 추측 디코딩**
   - 선이수 표기 기계학습의 기초 및 전기정보 응용, 딥러닝의 기초
+  - 공고 담당 창구 김현아 담당조교 · [공고 · 붙임 2 1쪽](<https://ece.snu.ac.kr/community/academics?bbsidx=58152&md=v>)
 - **모바일 통신 기반 피지컬 AI 전송 프로토콜**
   - 선이수 표기 데이터 통신망의 기초, 프로그래밍 방법론
+  - 공고 담당 창구 김반석 담당조교 · [공고 · 붙임 2 1쪽](<https://ece.snu.ac.kr/community/academics?bbsidx=58152&md=v>)
 - **언어 모델 서빙용 KV 캐시 스케줄링**
   - 선이수 표기 기계학습의 기초 및 전기정보 응용, 딥러닝의 기초
+  - 공고 담당 창구 김호준 담당조교 · [공고 · 붙임 2 1쪽](<https://ece.snu.ac.kr/community/academics?bbsidx=58152&md=v>)
 
 공고 공통 기준 · 주 10시간 이상
 

@@ -47,6 +47,7 @@
 
 - **뇌영상 연구**
   - 선이수 표기 없음
+  - 공고 담당 창구 이정빈 담당조교 · [공고 · 붙임 2 1쪽](<https://ece.snu.ac.kr/community/academics?bbsidx=58152&md=v>)
 
 공고 공통 기준 · 주 10시간 이상
 

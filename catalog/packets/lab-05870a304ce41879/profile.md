@@ -47,8 +47,10 @@
 
 - **강유전체 기반 차세대 메모리 소자**
   - 선이수 표기 없음
+  - 공고 담당 창구 임봉기 담당조교 · [공고 · 붙임 2 1쪽](<https://ece.snu.ac.kr/community/academics?bbsidx=58152&md=v>)
 - **high-k 유전체 기반 차세대 로직 소자**
   - 선이수 표기 없음
+  - 공고 담당 창구 김시훈 담당조교 · [공고 · 붙임 2 1쪽](<https://ece.snu.ac.kr/community/academics?bbsidx=58152&md=v>)
 
 공고 공통 기준 · 주 10시간 이상
 

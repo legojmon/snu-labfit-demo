@@ -16,7 +16,7 @@
 - **S02** [연구실 홈페이지](<https://hero.snu.ac.kr/>)
 - **S03** [연구성과 확인 페이지](<https://hero.snu.ac.kr/publications>)
 - **교수사진** [이미지](<https://legojmon.github.io/snu-labfit-demo/catalog/media/eng/me/portrait-cf4782bfdb633a2a08a625.webp>) · [출처](<https://me.snu.ac.kr/wp-content/uploads/sites/262/2023/12/%ED%95%9C%EA%B2%BD%EC%9B%90.png>)
-- **학부생 공개 문의 창구** 지도교수 메일만 · 2026-11-23 LabFit 조사 기록
+- **문의 안내** [학부생 지원·문의 · 지도교수](<https://hero.snu.ac.kr/join#:~:text=All%20inquiries%20are%20welcomed>) · [출처](<https://hero.snu.ac.kr/join>)
 
 ## 공개 이메일
 

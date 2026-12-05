@@ -15,7 +15,7 @@
 - **S01** [소속·연구실 공개 목록](<https://me.snu.ac.kr/%EC%82%AC%EB%9E%8C%EB%93%A4/%EA%B5%90%EC%88%98%EC%A7%84/%EA%B5%90%EC%88%98/>)
 - **S02** [연구실 홈페이지](<http://biorobotics.snu.ac.kr/>)
 - **교수사진** [이미지](<https://legojmon.github.io/snu-labfit-demo/catalog/media/eng/me/portrait-8ab82431df2f139cce40b3.webp>) · [출처](<https://me.snu.ac.kr/wp-content/uploads/sites/262/2023/12/%E1%84%8C%E1%85%A9%E1%84%80%E1%85%B2%E1%84%8C%E1%85%B5%E1%86%AB%E1%84%80%E1%85%AD%E1%84%89%E1%85%AE-.png>)
-- **학부생 공개 문의 창구** -
+- **문의 안내** [학부생 논문·UROP 문의](<https://www.biorobotics.snu.ac.kr/application#:~:text=undergraduate%20thesis>) · [출처](<https://www.biorobotics.snu.ac.kr/application>)
 
 ## 공개 이메일
 

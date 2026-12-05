@@ -44,6 +44,7 @@
 
 - **3D NAND 플래시 메모리 신뢰성**
   - 선이수 표기 반도체소자 or 반도체전자소자 A- 이상
+  - 공고 담당 창구 한인상 담당조교 · [공고 · 붙임 2 1쪽](<https://ece.snu.ac.kr/community/academics?bbsidx=58152&md=v>)
 
 공고 공통 기준 · 주 10시간 이상
 

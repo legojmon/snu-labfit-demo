@@ -44,6 +44,7 @@
 
 - **복수 참조 이미지 생성의 텍스트 기반 속성 제어**
   - 선이수 표기 신호및시스템, 확률, Generative diffusion model
+  - 공고 담당 창구 전서윤 담당조교 · [공고 · 붙임 2 1쪽](<https://ece.snu.ac.kr/community/academics?bbsidx=58152&md=v>)
 
 공고 공통 기준 · 주 10시간 이상
 

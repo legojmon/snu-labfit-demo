@@ -22,7 +22,7 @@
 
   function suggestions() {
     return LF.state.signedIn && LF.state.useProfile
-      ? ["지원 가능한 과제", "반도체 관련 과제만", "주 8시간이면?", "어디에 언제까지 내요?"]
+      ? ["지원 가능한 과제", "선이수 요건 없는 과제", "반도체 관련 과제만", "어디에 언제까지 내요?"]
       : ["전자회로와 반도체소자를 들었고 주 10시간 가능해요. 이수연 교수님 연구실 과제 있나요?",
         "선이수 요건 없는 과제", "로봇 관련 과제 있나요?", "어디에 언제까지 내요?"];
   }
@@ -66,7 +66,8 @@
     node.innerHTML = html;
     logNode.append(node);
     byId("chat-reset").hidden = false;
-    node.scrollIntoView({ block: "end", behavior: "smooth" });
+    const behavior = matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth";
+    node.scrollIntoView({ block: role === "bot" ? "start" : "end", behavior });
     return node;
   }
 
@@ -112,22 +113,58 @@
       .sort((a, b) => rank[a.result.status] - rank[b.result.status] || score(b.task) - score(a.task) || a.task.id - b.task.id);
   }
 
+  function announcementSummary() {
+    const notice = noticeRows().find(row => /전기.*정보/.test(row.학부));
+    if (!notice) return "";
+    const closed = Date.now() > deadline.getTime();
+    const room = notice.제출.match(/\d+\s*동\s*\d+\s*호/)?.[0] || notice.제출;
+    return `<section class="answer-announcement" aria-label="전기정보공학부 2026 동계 인턴십 공고">
+      <dl class="announcement-facts">
+        <div><dt>2026 동계</dt><dd>${closed ? "접수 종료" : "접수 중"}</dd></div>
+        <div><dt>마감</dt><dd>${esc(notice.마감)}</dd></div>
+        <div><dt>제출처</dt><dd>${esc(room)}</dd></div>
+        <div><dt>공통 시간</dt><dd>주 ${LF.minimumHours}시간 이상</dd></div>
+      </dl>
+      ${LF.link("공고 원문", LF.links.proposal)}
+    </section>`;
+  }
+
+  function taskContact(task) {
+    const contact = task.contactWindow;
+    if (contact?.name) {
+      const role = contact.role || "담당조교";
+      const source = contact.url && LF.link(contact.page ? `공고 · 붙임 2 ${contact.page}쪽` : "공고", contact.url);
+      return `<span class="task-contact">${esc(role)} <strong>${esc(contact.name)}</strong>${source ? ` · ${source}` : ""}</span>`;
+    }
+    return `<span class="task-contact">담당 창구 ${task.taPublic ? LF.link("공고의 붙임 2에서 확인", LF.links.proposal) : "-"}</span>`;
+  }
+
   function taskRow({ task, result }) {
     const table = result.rows.map(item => `<tr><th scope="row">${esc(item.label)}</th><td>${esc(item.requirement)}</td>
       <td>${esc(item.actual)}</td><td>${LF.statusText(item.status)}${item.detail ? `<small>${esc(item.detail)}</small>` : ""}</td></tr>`).join("");
     const inCompare = LF.state.compare.includes(task.lab);
+    const requirement = task.requirementType === "미기재" ? "-" : task.requirementText || "-";
+    const time = result.rows.find(item => item.label === "주당 시간");
+    const day = result.rows.find(item => item.label === "대면 요일");
     return `<li class="task-item">
       <button type="button" class="task-row" data-toggle-task aria-expanded="false">
         <span class="task-head"><span class="task-lab">${esc(task.professor)} · ${esc(task.lab)}</span>
-        <span class="task-title">${esc(task.title)}</span></span>
+        <span class="task-title">${esc(task.title)}</span>
+        <span class="task-conditions">
+          <span class="task-rule">${task.recommendationOnly ? "권장" : "선이수"} ${esc(requirement)}</span>
+          <span class="task-hours">${esc(time.requirement)}</span>
+          ${day ? `<span class="task-day">${esc(day.actual)} 대면 ${LF.statusText(day.status)}</span>` : ""}
+        </span></span>
         <span class="task-result">${window.LabFitUI.fitStrip(result)}${LF.statusText(result.status)}</span>
       </button>
       <div class="task-more" hidden>
         <div class="table-wrap"><table class="judge-table"><thead><tr><th scope="col">요건</th><th scope="col">제안표</th><th scope="col">내 조건</th><th scope="col">판정</th></tr></thead><tbody>${table}</tbody></table></div>
         <div class="row-actions">
-          <button type="button" data-open-task="${task.id}">과제 카드</button>
           <button type="button" data-compare-lab="${esc(task.lab)}" aria-pressed="${inCompare}">${inCompare ? "비교함에서 빼기" : "비교에 담기"}</button>
         </div>
+      </div>
+      <div class="task-shortcuts">${taskContact(task)}
+        <button type="button" class="text-button" data-open-task="${task.id}" aria-label="${esc(task.title)} 과제 카드">과제 카드</button>
       </div>
     </li>`;
   }
@@ -154,15 +191,14 @@
       ${tries.length ? `<div class="relax">${tries.map((item, index) => `<button type="button" data-relax="${index}">${esc(item.label)} → ${item.count}건</button>`).join("")}</div>` : ""}`;
   }
 
-  function answerHtml(conditions, limit = pageSize) {
-    const { matches } = LF.runLookup(conditions);
+  function answerHtml(conditions, limit = pageSize, matches = LF.runLookup(conditions).matches) {
     const rows = ordered(matches, conditions);
     const passing = rows.filter(row => row.result.status === "pass").length;
     const lead = rows.length
-      ? `<p class="answer-lead"><strong>${rows.length}건</strong>${passing && passing < rows.length ? ` · 바로 지원 가능 ${passing}건` : ""}</p>`
+      ? `<p class="answer-lead"><strong>${rows.length}건</strong>${passing && passing < rows.length ? ` · 요건 충족 ${passing}건` : ""}</p>`
       : `<p class="answer-lead"><strong>0건</strong> 조건에 맞는 과제가 없습니다.</p>`;
     const list = rows.length
-      ? `<ol class="task-list">${rows.slice(0, limit).map(taskRow).join("")}</ol>
+      ? `${announcementSummary()}<ol class="task-list">${rows.slice(0, limit).map(taskRow).join("")}</ol>
          ${rows.length > limit ? `<button type="button" class="text-button more" data-more>${rows.length - limit}건 더 보기</button>` : ""}`
       : zero(conditions);
     return lead + chips(conditions, true) + list;
@@ -185,7 +221,8 @@
     current = conditions;
     renderProfileBar();
     const id = ++counter;
-    const html = answerHtml(conditions);
+    const { matches, params, ms } = LF.runLookup(conditions);
+    const html = answerHtml(conditions, pageSize, matches);
     if (replace && latest) {
       latest.innerHTML = html;
       latest.dataset.msg = id;
@@ -194,7 +231,6 @@
       latest = add("bot", html);
       latest.dataset.msg = id;
     }
-    const { matches, params, ms } = LF.runLookup(conditions);
     LF.log({
       text, count: matches.length, ms: Math.round(ms * 10) / 10, params, sql: LF.sql,
       conditions: { lab: conditions.lab, courses: conditions.courses, pending: conditions.pending || [], hours: conditions.hours,
@@ -273,7 +309,9 @@
       if (!adding) Object.assign(next, { pending: [], fromProfile: false });
     }
     if (parsed.hours != null) { next.hours = parsed.hours; recognized = true; }
-    if (parsed.days.length) { next.days = parsed.days; recognized = true; }
+    const onlyDays = [...text.matchAll(/([월화수목금토일])요일\s*(?:에\s*)?만/g)].map(match => match[1]);
+    const days = onlyDays.length ? weekdays.filter(day => onlyDays.includes(day)) : parsed.days;
+    if (days.length) { next.days = days; recognized = true; }
     if (parsed.lab) { next.lab = parsed.lab; recognized = true; }
     else if (/(?:모든|전체|다른)\s*연구실|연구실\s*(?:상관|무관)/.test(text)) { next.lab = ""; recognized = true; }
     if (parsed.requirement !== "all") { next.requirement = parsed.requirement; recognized = true; }
@@ -285,7 +323,8 @@
 
   function intent(text) {
     if (/^(?:처음부터|초기화|리셋|새\s*대화)/.test(text)) return "reset";
-    if (/마감|제출|언제까지|어디(?:에|로)\s*(?:내|제출)|신청\s*방법|접수|지원\s*방법|신청\s*기간/.test(text)) return "notice";
+    if (/마감|제출|언제까지|어디(?:에|로)\s*(?:내|제출)|신청\s*방법|접수|지원\s*방법|신청\s*기간/.test(text) &&
+        !/선이수|요건\s*(?:없|필수|미기재)|\d+(?:\.\d+)?\s*시간|(?:들었|이수했|수강했)|(?:과제|프로젝트)(?:를|만|도)?\s*(?:추천|찾|보여|있|목록)/.test(text)) return "notice";
     return "query";
   }
 
@@ -329,7 +368,7 @@
       busy = false;
       sendButton.disabled = !LF.ready;
       filterButton.disabled = !LF.ready;
-      input.focus();
+      input.focus({ preventScroll: true });
     }
   }
 
@@ -399,7 +438,7 @@
       else {
         const rows = ordered(LF.runLookup(conditions, chosen.options).matches, conditions);
         message.querySelector(".relax")?.remove();
-        message.insertAdjacentHTML("beforeend", `<p class="answer-sub">과목 대조를 빼면 ${rows.length}건</p><ol class="task-list">${rows.map(taskRow).join("")}</ol>`);
+        message.insertAdjacentHTML("beforeend", `<p class="answer-sub">과목 대조를 빼면 ${rows.length}건</p>${announcementSummary()}<ol class="task-list">${rows.map(taskRow).join("")}</ol>`);
       }
       return;
     }

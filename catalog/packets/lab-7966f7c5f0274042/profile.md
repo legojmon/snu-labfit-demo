@@ -44,12 +44,16 @@
 
 - **로봇과 무인이동체의 클라우드 AI 영상 무선 송수신**
   - 선이수 표기 기초전자기학 및 연습, 기초회로이론 및 실험
+  - 공고 담당 창구 방승우 담당조교 · [공고 · 붙임 2 1쪽](<https://ece.snu.ac.kr/community/academics?bbsidx=58152&md=v>)
 - **6G 저궤도 위성통신용 CMOS 회로**
   - 선이수 표기 기초전자기학 및 연습, 기초회로이론 및 실험
+  - 공고 담당 창구 강동훈 담당조교 · [공고 · 붙임 2 1쪽](<https://ece.snu.ac.kr/community/academics?bbsidx=58152&md=v>)
 - **6G 통합 센싱 통신용 능동형 메타표면 및 안테나**
   - 선이수 표기 기초전자기학 및 연습, 기초회로이론 및 실험
+  - 공고 담당 창구 민건호 담당조교 · [공고 · 붙임 2 1쪽](<https://ece.snu.ac.kr/community/academics?bbsidx=58152&md=v>)
 - **AI 데이터센터용 THz 메타표면 시스템**
   - 선이수 표기 기초전자기학 및 연습, 기초회로이론 및 실험
+  - 공고 담당 창구 박민규 담당조교 · [공고 · 붙임 2 1쪽](<https://ece.snu.ac.kr/community/academics?bbsidx=58152&md=v>)
 
 공고 공통 기준 · 주 10시간 이상
 

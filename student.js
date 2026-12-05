@@ -134,6 +134,20 @@
     return links.length ? `<ul class="lab-contacts">${links.join("")}</ul>` : missing;
   }
 
+  function inquiryFallback(record, lab, professor) {
+    if (lab && LF.tasksByLab.has(lab)) return LF.link("동계 과제 담당조교 안내", LF.links.proposal);
+    const contact = LF.contactFor(record.department, record.name, professor || record.professor);
+    return contact?.contact === "연구실 창구 공개" ? esc(contact.contact) : missing;
+  }
+
+  function inquiryLinks(data, fallback) {
+    const explicit = mediaLinks(data.inquiries);
+    if (explicit !== missing) return explicit;
+    const labContact = values(data.contacts).find(item =>
+      /^(연구실 공식 문의|연구실 운영 담당 공개 업무 메일)$/.test(item?.label) && paperUrl(item.source));
+    return labContact ? LF.link("연구실 연락처", paperUrl(labContact.source)) : fallback;
+  }
+
   function paperThumbnail(paper) {
     const path = paper.thumbnail;
     if (typeof path !== "string" || !/^catalog\/packets\/lab-[0-9a-f]{16}\/paper-[0-9a-f]+\.png$/i.test(path)) return "";
@@ -150,6 +164,8 @@
       const intro = presentText(data.intro);
       const source = paperUrl(data.introSource);
       target.querySelector("[data-research-intro]").innerHTML = `${esc(intro)}${source && intro !== missing ? ` <span class="small">${LF.link("소개 근거", source)}</span>` : ""}`;
+      const inquiries = target.querySelector("[data-research-inquiries]");
+      inquiries.innerHTML = inquiryLinks(data, inquiries.innerHTML);
       target.querySelector("[data-research-videos]").innerHTML = mediaLinks(data.videos);
       target.querySelector("[data-research-faq]").innerHTML = faqList(data.faq);
       target.querySelector("[data-research-contacts]").innerHTML = contactList(data.contacts);
@@ -200,8 +216,6 @@
     const lab = entry?.lab || proposalLab(record);
     const tasks = lab ? LF.tasksByLab.get(lab) || [] : [];
     const professor = tasks[0]?.professor || record.professor;
-    const contact = LF.contactFor(record.department, record.name, record.professor) ||
-      (lab ? LF.contactFor("전기정보공학부", lab, professor) : null);
     const paper = LF.research[professor];
     const profile = LF.profiles[professor];
     const archive = researchPath(record);
@@ -239,6 +253,7 @@
           <button type="button" data-save="${esc(record.name)}" aria-pressed="${saved}">${saved ? "저장됨" : "저장"}</button>
           ${isLab ? comparisonButton(lab || recordId(record)) : ""}
         </div>
+        ${isLab ? `<section class="detail-section lab-inquiries"><h3>문의 창구</h3><div data-research-inquiries>${inquiryFallback(record, lab, professor)}</div></section>` : ""}
         ${isLab ? `<section class="detail-section lab-overview"><h3>AI 연구실 소개</h3><p data-research-intro>${archive ? "소개를 불러오는 중입니다." : missing}</p></section>` : ""}
         ${tasks.length ? `<section class="detail-section"><h3>2026 동계 과제 ${tasks.length}건</h3><ul class="plain-list">${taskRows}</ul></section>` : ""}
         ${isLab ? `<section class="detail-section"><h3>대표 논문</h3>
@@ -255,7 +270,6 @@
         <section class="detail-section"><h3>자주 묻는 질문</h3><div data-research-faq>${missing}</div></section>
         <section class="detail-section" hidden><h3>추가 공개 자료</h3><div data-research-files></div></section>
         <section class="detail-section"><h3>공개 연락처</h3>
-          ${contact ? `<p class="muted small">${esc(contact.contact)}${contact.verified ? ` · ${esc(contact.verified)} 확인` : ""}</p>` : ""}
           <div data-research-contacts>${missing}</div>
         </section>` : ""}
       </div>`);
@@ -270,6 +284,11 @@
     const result = conditions ? LF.evaluateTask(task, conditions) : null;
     const rows = LF.card(task);
     const answers = LF.questions().filter(item => item.taskId === task.id && item.answer && item.public);
+    const contact = task.contactWindow;
+    const contactUrl = paperUrl(contact?.url);
+    const contactLabel = [contact?.role, contact?.name].filter(value => typeof value === "string" && value.trim()).join(" · ");
+    const page = Number(contact?.page);
+    const proposalLabel = Number.isInteger(page) && page > 0 ? `공고 · 첨부 ${page}쪽` : "공식 공고";
     const field = (row, index) => {
       const confirmed = row.state === "승인" && row.value && !row.ai;
       return `<tr><th scope="row">${esc(LF.fieldNames[index])}</th>
@@ -281,6 +300,8 @@
         <button type="button" class="close" data-close aria-label="닫기">×</button>
       </div>
       <div class="modal-body">
+        <section class="task-contact" data-task-contact><h3>담당 창구</h3>
+          <p>${contactUrl && contactLabel ? `${esc(contactLabel)} · ${LF.link(proposalLabel, contactUrl)}` : missing}</p></section>
         ${result ? `<section><h3>내 조건 ${LF.statusText(result.status)}</h3>${window.LabFitUI?.fitStrip?.(result) || ""}<ul class="check-list">${result.rows.map(item =>
           `<li>${LF.statusText(item.status)} ${esc(item.label === "대면 요일" ? "대면 " + item.actual : item.requirement)}${item.detail ? ` <span class="muted">· ${esc(item.detail)}</span>` : ""}</li>`).join("")}</ul></section>` : ""}
         <section><h3>과제 카드</h3>
@@ -367,12 +388,13 @@
     return url && typeof paper.title === "string" ? LF.link(paper.title, url) : missing;
   }
 
-  async function fillComparison(record, intro, publication) {
+  async function fillComparison(record, intro, publication, inquiries) {
     const path = researchPath(record);
     if (!path) return;
     try {
       const data = await archiveData(path);
       if (!intro.isConnected) return;
+      inquiries.innerHTML = inquiryLinks(data, inquiries.innerHTML);
       intro.textContent = presentText(data.intro);
       const first = values(data.papers).find(paper => typeof paper?.title === "string" && paperUrl(paper.url));
       if (first) publication.innerHTML = officialPaper(first);
@@ -394,13 +416,13 @@
     });
     const fields = [
       ["소속", ({ record }) => esc(record.department || record.college || missing)],
+      ["문의 창구", ({ record, lab, task }, index) => `<div data-compare-inquiry="${index}">${inquiryFallback(record, lab, task?.professor)}</div>`],
       ["AI 연구실 소개", (entry, index) => `<p data-compare-intro="${index}">${missing}</p>`],
       ["대표 논문", ({ record, task }, index) => `<span data-compare-paper="${index}">${officialPaper(LF.research[task?.professor || record.professor])}</span>`],
       ["공식 링크", ({ record, task }) => {
         const site = officialSite(record, LF.profiles[task?.professor || record.professor]);
         return site.url ? LF.link(site.label, site.url) : missing;
       }],
-      ["학부생 문의 창구", ({ record, task }) => esc(LF.contactFor(record.department, record.name, task?.professor || record.professor)?.contact || missing)],
     ];
     if (selected.some(entry => entry.task)) {
       fields.push(["동계 과제", ({ tasks, task }, index) => {
@@ -426,7 +448,8 @@
       </div>` : `<p class="compare-empty">연구실 상세에서 비교할 곳을 담아 주세요.</p>`}`;
     selected.forEach(({ key, record }, index) => {
       view.querySelector(`[data-compare-portrait="${index}"]`).append(window.LabDirectory.card(record, key));
-      fillComparison(record, view.querySelector(`[data-compare-intro="${index}"]`), view.querySelector(`[data-compare-paper="${index}"]`));
+      fillComparison(record, view.querySelector(`[data-compare-intro="${index}"]`),
+        view.querySelector(`[data-compare-paper="${index}"]`), view.querySelector(`[data-compare-inquiry="${index}"]`));
     });
     if (previousFocus >= 0) {
       const buttons = view.querySelectorAll(".compare-remove");
